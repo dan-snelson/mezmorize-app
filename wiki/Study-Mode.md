@@ -7,7 +7,7 @@ Study Mode helps you memorize a quote line by line.
 
 ## Start
 
-1. Tap the graduation cap at the bottom right of the quote.
+1. Tap the Study button at the bottom right of the quote.
 2. The quote is laid out one phrase per row (short phrases such as names stay with their neighbor), and a virtual 3x5 index card covers part of it.
 3. Touch (click on a Mac) anywhere to move the card over the rows, and drag the grip in its corner to resize it.
 
