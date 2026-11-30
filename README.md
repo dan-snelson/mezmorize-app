@@ -10,6 +10,7 @@ It's a native app for macOS, iOS, and iPadOS, with a review-only Apple Watch com
 - [Website](https://dan-snelson.github.io/mezmorize-app/) — what Mezmorize does, features, and screenshots
 - [Join the beta on TestFlight](https://dan-snelson.github.io/mezmorize-app/testflight.html) — try it early
 - [Quotes](https://dan-snelson.github.io/mezmorize-app/quotes.html) — import quotes from the web or download ready-made collections
+- [Videos](https://dan-snelson.github.io/mezmorize-app/videos.html) — screencasts of the app in action
 - [Support](https://dan-snelson.github.io/mezmorize-app/support.html) — help and contact
 - [Privacy](https://dan-snelson.github.io/mezmorize-app/privacy.html) — what happens to your data
 

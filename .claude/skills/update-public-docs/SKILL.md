@@ -11,7 +11,7 @@ description: Bring this public site repo (website pages and GitHub wiki) up to d
 - App repo: `APP="${MEZMORIZE_APP_REPO:-../Mezmorize}"`. This skill reads it; it does not change it.
 - The wiki is generated: `scripts/wiki/generate.mjs` reads `$APP/Mezmorize/HelpView.swift` and writes `wiki/*.md`, and also copies `wiki-static/*.md`. Details in `scripts/wiki/README.md`.
 - `scripts/wiki/publish.sh` regenerates and pushes to `https://github.com/dan-snelson/mezmorize-app.wiki.git`. It commits "Sync wiki from HelpView.swift @ <sha>" and prints either "wiki updated from HelpView.swift @ <sha>" or "wiki up to date".
-- Hand-edited pages (the generator never touches them): `support.html`, `index.html`, `privacy.html`, `testflight.html`, `quotes.html`, `wiki-static/*.md`.
+- Hand-edited pages (the generator never touches them): `support.html`, `index.html`, `privacy.html`, `testflight.html`, `quotes.html`, `videos.html`, `wiki-static/*.md`.
 - Style and scope references: commits `c68d535`, `444997a`, `78eb2d1`. Run `git show` on each before writing edits or commit messages, so new work matches their voice and size. Their subjects carry app issue numbers; do not copy that part.
 
 ## Steps
