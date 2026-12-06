@@ -1,204 +1,304 @@
 {
-  "exportedAt" : "2026-12-05T08:28:50Z",
+  "exportedAt" : "2026-12-06T23:50:20Z",
   "format" : "us.snelson.mezmorize.quotes",
   "quotes" : [
     {
       "author" : "Neal A. Maxwell",
       "quote" : "[Beware of] fashionable nonjudgmentalism which excuses whatever wrong individuals do — as long as they do anything else commendable. After all, didn’t Mussolini make the trains run on time?",
       "sourceReference" : "October 2001 General Conference\nhttps://www.churchofjesuschrist.org/study/general-conference/2001/10/the-seventh-commandment-a-shield?lang=eng&id=p27#p27",
-      "sourceTitle" : "The Seventh Commandment: A Shield"
+      "sourceTitle" : "The Seventh Commandment: A Shield",
+      "tags" : [
+        "accountability"
+      ]
     },
     {
       "author" : "Erica Jong",
       "quote" : "Advice is what we ask for when we already know the answer but wish we didn’t.",
       "sourceReference" : "",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "humor"
+      ]
     },
     {
       "author" : "Ralph Waldo Emerson",
       "quote" : "All I have seen teaches me to trust the Creator for all I have not seen.",
       "sourceReference" : "",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "faith"
+      ]
     },
     {
       "author" : "G.A. Bartick",
-      "quote" : "Character cannot be developed in peace and quiet. Only through struggle can the soul be strengthened, vision cleared, ambition inspired, and success achieved. A winner is not one who never fails, but one who never quits!",
+      "quote" : "Character cannot be developed in peace and quite. Only through struggle can the soul be strengthened, vision cleared, ambition inspired, and success achieved. A winner is not one who never fails, but one who never quits!",
       "sourceReference" : "Silver Bullet Selling, pg. 242",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "C.S. Lewis",
       "quote" : "Courage is … the form of every virtue at the testing point. … Pilate was merciful till it became risky.",
       "sourceReference" : "The Screwtape Letters, rev. ed. (1982), 137–38.",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "courage"
+      ]
     },
     {
       "author" : "George E. P. Box",
       "quote" : "Essentially, all models are wrong, but some are useful.",
       "sourceReference" : "",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Ralph Waldo Emerson",
       "quote" : "Finish each day and be done with it. You have done what you could. Some blunders and absurdities no doubt crept in; forget them as soon as you can. Tomorrow is a new day; begin it well and serenely and with too high a spirit to be encumbered with your old nonsense.",
       "sourceReference" : "",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Father Alfred D'Souza",
       "quote" : "For a long time it had seemed to me that life was about to begin — real life. But there was always some obstacle in the way. Something to be got through first, some unfinished business, time still to be served, a debt to be paid. Then life would begin. At last it dawned on me that these obstacles were my life.",
       "sourceReference" : "",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "",
       "quote" : "For how knoweth a man the master whom he has not served, and who is a stranger unto him, and is far from the thoughts and intents of his heart?",
       "sourceReference" : "Mosiah 5:13\nhttps://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/5?lang=eng&id=p13#p13",
-      "sourceTitle" : "Book of Mormon"
+      "sourceTitle" : "Book of Mormon",
+      "tags" : [
+        "service"
+      ]
     },
     {
       "author" : "Spencer W. Kimball",
       "quote" : "God does notice us, and he watches over us. But it is usually through another person that he meets our needs.",
       "sourceReference" : "https://www.churchofjesuschrist.org/study/manual/teachings-spencer-w-kimball/chapter-8?lang=eng&id=p15#p15",
-      "sourceTitle" : "Selfless Service"
+      "sourceTitle" : "Selfless Service",
+      "tags" : [
+        "service"
+      ]
     },
     {
-      "author" : "Joseph Smith Jr.",
+      "author" : "Joseph Smith, Jun",
       "quote" : "God judges men according to the use they make of the light which He gives them.",
       "sourceReference" : "https://www.churchofjesuschrist.org/study/manual/teachings-joseph-smith/chapter-35?lang=eng&id=p10#p10",
-      "sourceTitle" : "Redemption for the Dead"
+      "sourceTitle" : "Redemption for the Dead",
+      "tags" : [
+        "accountability"
+      ]
     },
     {
       "author" : "Unknown",
       "quote" : "How things look on the outside of us depends on how things are on the inside of us.",
       "sourceReference" : "Riebe, Wolfgang. \"100 Quotations to make you think!.\"",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Quentin L. Cook",
       "quote" : "How we disagree is a real measure of who we are and whether we truly follow the Savior. It is appropriate to disagree, but it is not appropriate to be disagreeable.",
       "sourceReference" : "April 2010 General Conference\nhttps://www.churchofjesuschrist.org/study/general-conference/2010/04/we-follow-jesus-christ?lang=eng&id=p14#p14",
-      "sourceTitle" : "We Follow Jesus Christ"
+      "sourceTitle" : "We Follow Jesus Christ",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "David B. Paxman",
       "quote" : "I am but one. I cannot blame everyone, but I can blame someone.",
       "sourceReference" : "July 27, 2010, David B. Paxman, BYU Devotional, Zoram and I: Getting Our Stories Straight\n\nhttps://speeches.byu.edu/talks/david-b-paxman/zoram-and-i-getting-our-stories-straight/",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "humor"
+      ]
     },
     {
       "author" : "Thomas S. Monson",
       "quote" : "I believe the Savior is telling us that unless we lose ourselves in service to others, there is little purpose to our own lives. Those who live only for themselves eventually shrivel up and figuratively lose their lives, while those who lose themselves in service to others grow and flourish — and in effect save their lives.",
       "sourceReference" : "2009 October General Conference,\n\nhttps://www.churchofjesuschrist.org/study/general-conference/2009/10/what-have-i-done-for-someone-today?lang=eng&id=p9#p9",
-      "sourceTitle" : "What Have I Done for Someone Today?"
+      "sourceTitle" : "What Have I Done for Someone Today?",
+      "tags" : [
+        "service"
+      ]
     },
     {
       "author" : "David M. McConkie",
       "quote" : "It is contrary to the economy of heaven for the Lord to repeat to each of us individually what He has already revealed to us collectively.",
       "sourceReference" : "2010 October General Conference\n\nhttps://www.churchofjesuschrist.org/study/general-conference/2010/10/gospel-learning-and-teaching?lang=eng&id=p20#p20",
-      "sourceTitle" : "Gospel Learning and Teaching"
+      "sourceTitle" : "Gospel Learning and Teaching",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
-      "author" : "Joseph Smith Jr.",
+      "author" : "Joseph Smith, Jun.",
       "quote" : "Let us here observe that a religion that does not require the sacrifice of all things never has power sufficient to produce the faith necessary unto life and salvation; for, from the first existence of man, the faith necessary unto the enjoyment of life and salvation never could be obtained without the sacrifice of all earthly things.",
       "sourceReference" : "Lectures on Faith, 6:7",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "sacrifice"
+      ]
     },
     {
       "author" : "David O. McKay",
       "quote" : "Let us realize that the privilege to work is a gift, that the power to work is a blessing, that the love of work is success.",
       "sourceReference" : "Pathways to Happiness [1957], 381\n\nhttps://www.churchofjesuschrist.org/study/manual/gospel-principles/chapter-27-work-and-personal-responsibility?lang=eng&id=p31#p31",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "industry"
+      ]
     },
     {
       "author" : "L. Whitney Clayton",
       "quote" : "Marriage is a gift from God to us; the quality of our marriages is a gift from us to Him.",
       "sourceReference" : "April 2013 General Conference\n\nhttps://www.churchofjesuschrist.org/study/general-conference/2013/04/marriage-watch-and-learn?lang=eng&id=p18#p18",
-      "sourceTitle" : "Marriage: Watch and Learn"
+      "sourceTitle" : "Marriage: Watch and Learn",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Neal A. Maxwell",
       "quote" : "Men and women of Christ are constant, being the same in private as in public. We cannot keep two sets of books while heaven has but one.",
       "sourceReference" : "1990 October General Conference\n\nhttps://www.churchofjesuschrist.org/study/general-conference/1990/10/put-off-the-natural-man-and-come-off-conqueror?lang=eng&id=p36#p36",
-      "sourceTitle" : "Put Off the Natural Man, and Come Off Conqueror"
+      "sourceTitle" : "Put Off the Natural Man, and Come Off Conqueror",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
-      "author" : "Grant Colfax Tullar (authorship disputed)",
+      "author" : "Anonymous",
       "quote" : "My life is but a weaving\nBetween my Lord and me; \nI cannot choose the colors \nHe worketh steadily.\n\nOfttimes He weaveth sorrow \nAnd I, in foolish pride, \nForget that He seeth the upper, \nAnd I, the under side.\n\nNot till the loom is silent \nAnd the shuttles cease to fly, \nShall God unroll the canvas \nAnd explain the reason why.\n\nThe dark threads are as needful \nIn the Weaver’s skillful hand, \nAs the threads of gold and silver \nIn the pattern He has planned.",
       "sourceReference" : "In Sourcebook of Poetry, comp. Al Bryant, Grand Rapids, Mich.: Zondervan Publishing House, 1968, p. 664.",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "inspirational"
+      ]
     },
     {
       "author" : "Unknown",
       "quote" : "Never be afraid to try something new. Remember, amateurs built the ark. Professionals built the Titanic.",
       "sourceReference" : "Riebe, Wolfgang. \"100 Quotations to make you think!.\"",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "David O. McKay",
       "quote" : "Next to the bestowal of life itself, the right to direct that life is God’s greatest gift to man.",
       "sourceReference" : "Conference Report, Apr. 1950, p. 32",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "blessings"
+      ]
     },
     {
-      "author" : "J. E. McCulloch",
+      "author" : "J. E. McCullough",
       "quote" : "No other success can compensate for failure in the home.",
-      "sourceReference" : "Quoting J. E. McCulloch, Home: The Savior of Civilization (1924), 42; in Conference Report, Apr. 1935, 116",
-      "sourceTitle" : ""
+      "sourceReference" : "Home: The Savior of Civilization [1924], 42",
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Sydney Harris",
       "quote" : "One of the grand errors we tend to make when we are young is supposing that a person is a bundle of qualities, and we add up the individual’s good and bad qualities, like a bookkeeper working on debits and credits.\n\nIf the balance is favorable, we may decide to take the jump [into marriage]. … The world is full of unhappy men and women who married their mates because … it seemed to be a good investment.\n\nLove, however, is not an investment; it is an adventure. And when the marriage turns out to be as dull and comfortable as a sound investment, the disgruntled party soon turns elsewhere for adventure, …\n\nIgnorant people are always saying, “I wonder what he sees in her,” not realizing that what he sees in her (and what no one else can see in her) is the secret essence of love.\n\nEntering a marriage calmly and rationally is like dancing a bacchanal calmly and rationally; it is a contradiction in terms. It takes into account everything except what is important — the spirit.",
       "sourceReference" : "“And the Greatest of These Is Love,” Gordon B. Hinckley, 14 Feb 1978\n\nhttps://speeches.byu.edu/talks/gordon-b-hinckley/greatest-of-these-love/",
-      "sourceTitle" : "“Love and Marriage,” Deseret News, 18 Oct 1977"
+      "sourceTitle" : "“Love and Marriage,” Deseret News, 18 Oct 1977",
+      "tags" : [
+        "life coach",
+        "marriage"
+      ]
     },
     {
       "author" : "Boyd K. Packer",
       "quote" : "One of the great discoveries of parenthood is that we learn far more about what really matters from our children than we ever did from our parents.",
       "sourceReference" : "2012 April General Conference\n\nhttps://www.churchofjesuschrist.org/study/general-conference/2012/04/and-a-little-child-shall-lead-them?lang=eng&id=p32#p32",
-      "sourceTitle" : "And a Little Child Shall Lead Them"
+      "sourceTitle" : "And a Little Child Shall Lead Them",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
-      "author" : "Thomas A. Edison",
+      "author" : "Thomas Edison",
       "quote" : "Opportunity is missed by most people because it is dressed in overalls and looks like work.",
       "sourceReference" : "",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Thomas A. Edison",
       "quote" : "Our greatest weakness lies in giving up. The most certain way to succeed is always to try just one more time.",
       "sourceReference" : "https://www.brainyquote.com/quotes/thomas_a_edison_149049",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Edmund Burke",
       "quote" : "Our patience will achieve more than our force.",
       "sourceReference" : "",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
-      "author" : "Attributed to St. Francis of Assisi (apocryphal)",
+      "author" : "St. Francis of Assisi",
       "quote" : "Preach the Gospel at all times and when necessary use words.",
-      "sourceReference" : "No source in Francis's writings; commonly misattributed.",
-      "sourceTitle" : ""
+      "sourceReference" : "",
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Russell M. Nelson",
       "quote" : "Some people erroneously think that [our] marvelous physical attributes happened by chance or resulted from a big bang somewhere. Ask yourself, “Could an explosion in a printing shop produce a dictionary?” The likelihood is most remote. But if so, it could never heal its own torn pages or reproduce its own newer editions!",
       "sourceReference" : "2012 April General Conference\n\nhttps://www.churchofjesuschrist.org/study/general-conference/2012/04/thanks-be-to-god?lang=eng&id=p25#p25",
-      "sourceTitle" : "Thanks Be to God"
+      "sourceTitle" : "Thanks Be to God",
+      "tags" : [
+        "creation"
+      ]
     },
     {
       "author" : "James E. Talmage",
       "quote" : "Talents are not given to be buried, and then to be dug up and offered back unimproved, reeking with the smell of earth and dulled by the corrosion of disuse.",
       "sourceReference" : "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-32?lang=eng&id=p26#p26",
-      "sourceTitle" : "Jesus the Christ: Further Instruction to the Apostles"
+      "sourceTitle" : "Jesus the Christ: Further Instruction to the Apostles",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
-      "author" : "Heber J. Grant (often attributed to Ralph Waldo Emerson)",
+      "author" : "Ralph Waldo Emerson",
       "quote" : "That which we persist in doing becomes easier — not that the nature of the task has changed, but our ability to do has increased.",
-      "sourceReference" : "Original source unknown; often quoted by Heber J. Grant (Teachings of Presidents of the Church: Heber J. Grant, ch. 4)\n\nhttps://www.churchofjesuschrist.org/study/manual/teachings-heber-j-grant/chapter-4?lang=eng",
-      "sourceTitle" : ""
+      "sourceReference" : "",
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Harold B. Lee",
@@ -210,97 +310,149 @@
       "author" : "Ezra Taft Benson",
       "quote" : "The Lord works from the inside out. The world works from the outside in.\n\nThe world would take people out of the slums. Christ takes the slums out of people, and then they take themselves out of the slums.\n\nThe world would mold men by changing their environment. Christ changes men, who then change their environment.\n\nThe world would shape human behavior, but Christ can change human nature.",
       "sourceReference" : "1985 October General Conference\n\nhttps://www.churchofjesuschrist.org/study/general-conference/1985/10/born-of-god?lang=eng&id=p24#p24",
-      "sourceTitle" : "Born of God"
+      "sourceTitle" : "Born of God",
+      "tags" : [
+        "Jesus Christ",
+        "life coach"
+      ]
     },
     {
       "author" : "Jenkin Lloyd Jones",
       "quote" : "There seems to be a superstition among many thousands of our young who hold hands and smooch in the [movies] that marriage is a cottage surrounded by perpetual hollyhocks, to which a perpetually young and handsome husband comes home to a perpetually young and ravishing wife. When the hollyhocks wither and boredom and bills appear, the divorce courts are jammed.\n\nAnyone who imagines that bliss is normal is going to waste a lot of time running around shouting that he’s been robbed. The fact is that most putts don’t drop. Most beef is tough. Most children grow up to be just ordinary people. Most successful marriages require a high degree of mutual toleration. Most jobs are more often dull than otherwise. …\n\nLife is like an old-time rail journey — delays, sidetracks, smoke, dust, cinders, and jolts, interspersed only occasionally by beautiful vistas and thrilling bursts of speed. The trick is to thank the Lord for letting you have the ride.",
       "sourceReference" : "",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach",
+        "marriage"
+      ]
     },
     {
       "author" : "Gordon B. Hinckley",
-      "quote" : "There would be no Christmas if there had not been Easter.",
-      "sourceReference" : "First Presidency Christmas Devotional, 4 Dec. 1994",
-      "sourceTitle" : ""
+      "quote" : "There would be no Christmas if there was no Easter.",
+      "sourceReference" : "https://www.brainyquote.com/quotes/gordon_b_hinckley_641152",
+      "sourceTitle" : "",
+      "tags" : [
+        "Jesus Christ",
+        "life coach"
+      ]
     },
     {
       "author" : "Samuel Johnson",
-      "quote" : "Depend upon it, Sir, when a man knows he is to be hanged in a fortnight, it concentrates his mind wonderfully.",
-      "sourceReference" : "James Boswell, The Life of Samuel Johnson (1791), entry for 19 Sept. 1777",
-      "sourceTitle" : ""
+      "quote" : "There’s nothing like an imminent hanging to concentrate the mind upon a single idea!",
+      "sourceReference" : "",
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Dallin H. Oaks",
       "quote" : "To avoid all possibility of error is to avoid all possibility of growth.",
-      "sourceReference" : "Ensign, Oct. 1996, p. 62\n\nhttps://www.churchofjesuschrist.org/study/ensign/1996/10/sins-and-mistakes?lang=eng&id=p55#p55",
-      "sourceTitle" : "Sins and Mistakes"
+      "sourceReference" : "Speaking Today, Ensign, Oct. 1996\n\nhttps://www.churchofjesuschrist.org/study/ensign/1996/10/sins-and-mistakes?lang=eng&id=p55#p55",
+      "sourceTitle" : "Sins and Mistakes",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Unknown",
       "quote" : "To ignore the facts does not change the facts.",
       "sourceReference" : "Riebe, Wolfgang. \"100 Quotations to make you think!.\"",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Boyd K. Packer",
       "quote" : "True doctrine, understood, changes attitudes and behavior. The study of the doctrines of the gospel will improve behavior quicker than a study of behavior will improve behavior.",
       "sourceReference" : "2004 April General Conference\n\nhttps://www.churchofjesuschrist.org/study/general-conference/2004/04/do-not-fear?lang=eng&id=p46#p46",
-      "sourceTitle" : "Do Not Fear"
+      "sourceTitle" : "Do Not Fear",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Bruce C. Hafen",
       "quote" : "We can have eternal life if we want it, but only if there is nothing else we want more.",
       "sourceReference" : "April 2004 General Conference\n\nhttps://www.churchofjesuschrist.org/study/general-conference/2004/04/the-atonement-all-for-all?lang=eng&id=p17#p17",
-      "sourceTitle" : "The Atonement: All for All"
+      "sourceTitle" : "The Atonement: All for All",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Richard L. Evans",
       "quote" : "We can’t do everything for everyone everywhere, but we can do something for someone somewhere.",
       "sourceReference" : "https://www.churchofjesuschrist.org/study/general-conference/2003/10/the-bridge-builder?lang=eng&id=p52#p52",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach",
+        "service"
+      ]
     },
     {
       "author" : "Ralph Waldo Emerson",
       "quote" : "What I need is someone who will make me do what I can.",
       "sourceReference" : "",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "support"
+      ]
     },
     {
       "author" : "Boyd K. Packer",
       "quote" : "When a person in a position to correct another fails to do so, he is thinking of himself.",
       "sourceReference" : "2011 April General Conference\n\nhttps://www.churchofjesuschrist.org/study/general-conference/2011/04/as-many-as-i-love-i-rebuke-and-chasten?lang=eng&id=p25#p25",
-      "sourceTitle" : "\"As Many as I Love, I Rebuke and Chasten\""
+      "sourceTitle" : "\"As Many as I Love, I Rebuke and Chasten\"",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
-      "author" : "Donald L. Staheli, quoting Ezra Taft Benson",
+      "author" : "Ezra Taft Benson",
       "quote" : "When obedience ceases to be an irritant and becomes our quest, in that moment God will endow us with power.",
       "sourceReference" : "April 1998 General Conference\n\nhttps://www.churchofjesuschrist.org/study/general-conference/1998/04/obedience-lifes-great-challenge?lang=eng&id=p13#p13",
-      "sourceTitle" : "“Obedience﻿ — Life’s Great Challenge,” Donald L. Staheli"
+      "sourceTitle" : "“Obedience﻿ — Life’s Great Challenge,” Donald L. Staheli",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Thomas S. Monson",
       "quote" : "When the time for performance arrives, the time for preparation is past.",
       "sourceReference" : "April 2006 General Conference\n\nhttps://www.churchofjesuschrist.org/study/general-conference/2006/04/our-sacred-priesthood-trust?lang=eng&id=p6#p6",
-      "sourceTitle" : "Our Sacred Priesthood Trust"
+      "sourceTitle" : "Our Sacred Priesthood Trust",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Thomas S. Monson",
       "quote" : "When we deal in generalities, we shall never succeed. When we deal in specifics, we shall rarely have a failure.\n\nWhen performance is measured, performance improves. When performance is measured and reported, the rate of improvement accelerates.",
       "sourceReference" : "https://www.azquotes.com/quote/664886",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "life coach"
+      ]
     },
     {
       "author" : "Richard C. Edgley",
       "quote" : "While I don’t know everything, I know the important.\n\nI know the plain and simple gospel truths that lead to salvation and exaltation.\n\nI know that the Savior did suffer the pain of all men and that all repentant people can be cleansed from sin.\n\nAnd what I don’t know or don’t completely understand, with the powerful aid of my faith, I bridge the gap and move on.",
       "sourceReference" : "2010 October General Conference\n\nhttps://www.churchofjesuschrist.org/study/general-conference/2010/10/faith-the-choice-is-yours?lang=eng&id=p9#p9",
-      "sourceTitle" : "Faith — the Choice is Yours"
+      "sourceTitle" : "Faith — the Choice is Yours",
+      "tags" : [
+        "faith"
+      ]
     },
     {
       "author" : "Unknown",
       "quote" : "With thoughtless and impatient hands \nWe tangle up the plans\nThe Lord hath wrought. \n\nAnd when we cry in pain He saith, \n“Be quiet, man, while I untie the knot.”",
       "sourceReference" : "2009 October General Conference\n\nhttps://www.churchofjesuschrist.org/study/general-conference/2009/10/prayer-and-promptings?lang=eng&id=p57-p61#p57",
-      "sourceTitle" : "Boyd K. Packer, “Prayer and Promptings”"
+      "sourceTitle" : "Boyd K. Packer, “Prayer and Promptings”",
+      "tags" : [
+        "inspirational"
+      ]
     }
   ],
   "version" : 1
