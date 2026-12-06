@@ -10,6 +10,9 @@ header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
 nav a{margin-left:1rem}
 h1{font-size:2rem;line-height:1.2;margin:1.5rem 0 .5rem}
 h2{font-size:1.35rem;margin:2rem 0 .5rem}
+.anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;font-weight:400;opacity:0;transition:opacity .15s}
+h1:hover .anchor,h2:hover .anchor,.anchor:focus-visible{opacity:1}
+@media (hover:none){.anchor{opacity:.4}}
 .lead{font-size:1.15rem;color:var(--muted)}
 ol,ul{padding-left:1.4rem}
 li{margin:.3rem 0}
