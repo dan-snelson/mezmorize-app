@@ -1,14 +1,29 @@
 ## Tiles
 
-- The tiles are Favorites, Today, one per stage (Tomorrow, Next Week, Next Month, Next Quarter, Next Year), Completed, All, Collection Only, and Archived.
+- The tiles are Favorites, Today, Tags, one per stage (Tomorrow, Next Week, Next Month, Next Quarter, Next Year), Completed, All, Collection Only, and Archived.
 - Tomorrow lists first reviews due tomorrow. Each other stage tile lists the quotes waiting for that review.
 - A first review due today or overdue is in Today. One due later, such as a later day of a file import, is in All until the day before.
 - Each row shows the quote and one source line: the author, else the reference, else the title.
+- On iPad and Mac, the sidebar button switches the tiles from full, to narrow (icon and count only), to hidden. Each device remembers your choice. On Mac, rest the pointer on a narrow tile to see its name.
 
 ## Search and sort
 
 - Search works within the selected tile.
+- Search also matches tags.
 - Sort orders the list.
+
+## Tags
+
+- Tags group quotes by theme, such as courage or leadership. A quote can have several tags.
+- To add a tag, type it in Add Tag in the New Quote form or while you edit a quote, then press Return or type a comma. Tags you already use appear as you type: tap one to add it. Tap a tag in the form to remove it.
+- Tags ignore case: Courage and courage are one tag. A tag can have up to 50 characters, and a quote up to 20 tags.
+- The Tags tile shows how many tags you use. Open it to see every tag with its number of quotes, then pick a tag to see its quotes.
+- Quote lists show each quote’s tags under its author. Open the quote to tap one.
+- Tap a tag under a quote’s source to see the quotes with that tag.
+- To rename or delete a tag on every quote, touch and hold it in the tag list (on a Mac, Control-click it). On iPhone and iPad you can also swipe it. Renaming a tag to one you already use merges the two. Deleting a tag never deletes quotes, and it asks first.
+- Archived quotes keep their tags, but they are not listed under Tags.
+
+> **Note:** Tags never change the schedule.
 
 ## Favorites
 
@@ -18,6 +33,7 @@
 ## Archive and delete
 
 - Archiving keeps a quote's progress and is reversible.
+- Archived quotes show no review bar and no Study button. Unarchive a quote to review or study it.
 - Permanent delete is available only from the Archived tile, and it always asks first.
 
 ## Share

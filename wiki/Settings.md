@@ -14,3 +14,9 @@
 
 - In Settings → Quote Display you can choose a serif or sans-serif font and make quote text smaller or larger.
 - This changes only how an open quote looks.
+
+## Language
+
+- Mezmorize is available in English, French, German, and Spanish, and follows your device’s language.
+- To use another language for Mezmorize only, choose it for Mezmorize in system settings.
+- Your quotes, authors, and sources are never translated.

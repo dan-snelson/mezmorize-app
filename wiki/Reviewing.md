@@ -21,7 +21,7 @@ The review bar at the bottom shows:
 - The next review date
 - Mark Reviewed
 
-The Apply memory method switch is in Edit (the … menu → Edit).
+To find the Apply memory method switch, choose Edit (the pencil) in the toolbar. The switch is in the bar at the bottom.
 
 ## Self-test with Reveal
 

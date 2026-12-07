@@ -3,7 +3,8 @@ Study Mode helps you memorize a quote line by line.
 ## When it is available
 
 - When the quote is not due: after today's review is done.
-- Always, when the Apply memory method switch is off.
+- When the Apply memory method switch is off.
+- Never on an archived quote: unarchive it first.
 
 ## Start
 
