@@ -1,5 +1,5 @@
 {
-  "exportedAt" : "2026-12-06T23:50:20Z",
+  "exportedAt" : "2026-12-07T10:50:35Z",
   "format" : "us.snelson.mezmorize.quotes",
   "quotes" : [
     {
@@ -304,7 +304,10 @@
       "author" : "Harold B. Lee",
       "quote" : "The hit bird flutters!",
       "sourceReference" : "Mine Errand from the Lord: Selections from the Sermons and Writings of Boyd K. Packer (2008), 356.\n\nhttps://www.churchofjesuschrist.org/study/general-conference/2014/10/which-way-do-you-face?lang=eng&id=p16#p16",
-      "sourceTitle" : ""
+      "sourceTitle" : "",
+      "tags" : [
+        "accountability"
+      ]
     },
     {
       "author" : "Ezra Taft Benson",
