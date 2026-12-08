@@ -8,6 +8,10 @@ header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
 .brand{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:1.25rem;color:var(--fg);text-decoration:none}
 .brand img{width:32px;height:32px;border-radius:7px}
 nav a{margin-left:1rem}
+.brand{margin-right:auto}
+.langs{font-size:.9rem}
+.langs a{margin-left:.6rem;text-decoration:none}
+.langs a[aria-current]{color:var(--fg);font-weight:600}
 h1{font-size:2rem;line-height:1.2;margin:1.5rem 0 .5rem}
 h2{font-size:1.35rem;margin:2rem 0 .5rem}
 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;font-weight:400;opacity:0;transition:opacity .15s}

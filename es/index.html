@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mezmorize</title>
+<meta name="description" content="Una app nativa en SwiftUI para Mac, iPhone, iPad y Apple Watch que te ayuda a recordar citas dignas de recordar.">
+<meta name="apple-itunes-app" content="app-id=6838443115">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="en" href="https://dan-snelson.github.io/mezmorize-app/">
+<link rel="alternate" hreflang="es" href="https://dan-snelson.github.io/mezmorize-app/es/">
+<link rel="alternate" hreflang="fr" href="https://dan-snelson.github.io/mezmorize-app/fr/">
+<link rel="alternate" hreflang="de" href="https://dan-snelson.github.io/mezmorize-app/de/">
+<link rel="alternate" hreflang="x-default" href="https://dan-snelson.github.io/mezmorize-app/">
+<script src="../lightbox.js" defer></script>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><img src="../images/mezmorize_icon_128.png" alt="" width="32" height="32">Mezmorize</a>
+<nav><a href="quotes.html">Citas</a><a href="videos.html">Vídeos</a><a href="support.html">Soporte</a><a href="privacy.html">Privacidad</a></nav>
+<nav class="langs" aria-label="Idioma"><a href="../index.html" hreflang="en" lang="en" title="English">EN</a><a href="index.html" hreflang="es" lang="es" title="Español" aria-current="page">ES</a><a href="../fr/index.html" hreflang="fr" lang="fr" title="Français">FR</a><a href="../de/index.html" hreflang="de" lang="de" title="Deutsch">DE</a></nav>
+</header>
+<main>
+<figure class="shot"><img src="../screenshots/web/header/header-1200x514.png" alt="Mezmorize: cinco repasos, un año." width="1200" height="514" decoding="async"></figure>
+<h1 id="mezmorize">Mezmorize <a class="anchor" href="#mezmorize" aria-label="Enlace a esta sección">#</a></h1>
+<p class="lead">Una app nativa para Mac, iPhone y iPad, con una app complementaria para el Apple Watch, que te ayuda a recordar citas dignas de recordar con el Método de memoria de tres minutos.</p>
+<p class="app-store"><a href="https://apps.apple.com/app/mezmorize/id6838443115"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/app-store-badge-white.svg"><img src="../images/app-store-badge-black.svg" alt="Descargar en el App Store" width="144" height="48"></picture></a></p>
+<p>Gratis en el App Store para Mac, iPhone y iPad. La app complementaria para el Apple Watch se instala con la app del iPhone.</p>
+
+<figure class="shot hero"><picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/web/mac/01-todays-review-dark.png"><img src="../screenshots/web/mac/01-todays-review.png" alt="Mezmorize en el Mac: la barra lateral de mosaicos, con el mosaico Etiquetas entre Hoy y Mañana, la lista del repaso de hoy con una cita atrasada y tres para hoy, cada una con sus etiquetas bajo el autor, y ninguna cita seleccionada en la columna de detalle." width="1200" height="750" decoding="async"></picture><figcaption>El repaso de hoy muestra las citas que tocan hoy y las atrasadas.</figcaption></figure>
+
+<h2 id="the-method">El método <a class="anchor" href="#the-method" aria-label="Enlace a esta sección">#</a></h2>
+<p>El Método de memoria de tres minutos es una técnica breve de repaso espaciado: repasa algo cinco veces a lo largo de un año, y se dice que el tiempo total es de solo unos tres minutos. Mezmorize lo aplica a tu colección personal de citas.</p>
+<p>Cada cita tiene un texto y un autor; la fuente es opcional. Deja activado <strong>Aplicar el método de memoria</strong> y la cita se repasa cinco veces:</p>
+<ol>
+<li>Mañana</li>
+<li>La próxima semana</li>
+<li>El próximo mes</li>
+<li>El próximo trimestre</li>
+<li>El próximo año</li>
+</ol>
+<p>Desactívalo en las citas que ya sepas. Se quedan en tu colección, pero nunca aparecen en el repaso de hoy.</p>
+
+<h2 id="features">Funciones <a class="anchor" href="#features" aria-label="Enlace a esta sección">#</a></h2>
+<div class="card">
+<ul>
+<li><strong>Repaso de hoy:</strong> las citas que tocan hoy, y las atrasadas, aparecen solas. Los repasos perdidos nunca se omiten.</li>
+<li><strong>Barra de repaso:</strong> una cita abierta muestra un anillo de progreso, el nombre del repaso, un distintivo Para hoy o Atrasada y la fecha del próximo repaso.</li>
+<li><strong>Repasada:</strong> lee la cita, toca una vez y el próximo repaso queda programado. Luego Mezmorize pasa a la siguiente cita que toca.</li>
+<li><strong>Mostrar:</strong> muestra la cita completa, solo con las primeras letras u oculta, para ponerte a prueba. Solo es visual.</li>
+<li><strong>Modo de estudio:</strong> cuando una cita no toca (después del repaso de hoy, o siempre si el método está desactivado), el botón Estudiar inicia el modo de estudio. La cita se dispone con una frase por fila, y una tarjeta virtual de 3&times;5 la tapa. Toca (haz clic en un Mac) en cualquier lugar para mover la tarjeta sobre las filas, y arrastra el tirador de su esquina para cambiar su tamaño. Mantén pulsado para terminar el modo de estudio (pulsa Esc en un Mac). No se guarda nada y nunca cambia el plan.</li>
+<li><strong>Anterior y siguiente:</strong> recorre las citas de una lista con los botones &lsaquo; &rsaquo; o &#8984;[ y &#8984;] en un Mac, o desliza a la izquierda y a la derecha en el iPhone y el iPad.</li>
+<li><strong>Mosaicos:</strong> una barra lateral de colores agrupa tus citas: Favoritas, Hoy, Etiquetas, un mosaico por repaso, Completadas, Todas, Solo colección y Archivadas. En el iPhone, los mosaicos forman una cuadrícula de dos columnas. En el iPad y el Mac, el botón de la barra lateral cambia los mosaicos de completos a estrechos (solo icono y número) y a ocultos. Cada dispositivo recuerda tu elección. En el Mac, deja el puntero sobre un mosaico estrecho para ver su nombre. Cada mosaico de colección tiene un borde de su color.</li>
+<li><strong>Buscar y ordenar:</strong> encuentra citas por texto, autor o etiqueta dentro de un mosaico, y ordena la lista por cita, autor, fecha de creación o próximo repaso.</li>
+<li><strong>Editar en el sitio:</strong> elige Editar (el lápiz) para cambiar una cita, su autor, su fuente, sus etiquetas o el interruptor Aplicar el método de memoria justo donde la lees. OK lo guarda todo, y Cancelar pregunta antes si cambiaste algo. En un Mac, pulsa &#8984; Retorno para OK o Esc para Cancelar. Cambiar el texto nunca cambia el plan.</li>
+<li><strong>Etiquetas:</strong> agrupa citas por tema, como valor o liderazgo. Escribe una etiqueta en Añadir etiqueta en el formulario Nueva cita o mientras editas una cita. Las listas de citas muestran las etiquetas de cada cita bajo su autor. El mosaico Etiquetas muestra cada etiqueta con su número de citas: elige una para ver sus citas, o toca una etiqueta bajo la fuente de una cita abierta. Renombra o elimina una etiqueta en todas las citas desde la lista de etiquetas. Las etiquetas nunca cambian el plan.</li>
+<li><strong>Primero se archiva:</strong> archivar quita una cita de tu lista sin perder su progreso, y puedes desarchivarla. La eliminación definitiva solo está disponible en Archivadas, y siempre pregunta antes.</li>
+<li><strong>Favoritas:</strong> toca la estrella en el detalle de una cita, en el Mac, el iPhone, el iPad y el Apple Watch, para marcarla como favorita. Las citas con estrella aparecen en el mosaico Favoritas, con su número. Marcar como favorita es solo una etiqueta: nunca cambia la etapa de repaso ni las fechas de una cita. Las favoritas no se incluyen en los archivos exportados.</li>
+<li><strong>Compartir cita:</strong> envía una cita como texto sin formato mediante la hoja para compartir del sistema.</li>
+<li><strong>Importar cita desde URL:</strong> rellena el formulario de nueva cita a partir de una página web, revísalo y guárdalo. No se guarda nada hasta que guardas. También puedes compartir un enlace con Mezmorize desde Safari o Biblioteca del Evangelio.</li>
+<li><strong>Exportar e importar:</strong> comparte un conjunto de citas como un pequeño archivo .mezmorize o un archivo CSV por AirDrop, Mensajes, Mail o Archivos. Importa archivos .mezmorize, CSV o TSV, por ejemplo una hoja de cálculo de Numbers o Excel. Una vista previa te deja elegir qué citas añadir, y una importación grande se reparte en varios días. Los archivos contienen la cita, el autor, la fuente y las etiquetas, no el progreso de repaso.</li>
+<li><strong>Presentación de citas:</strong> en Ajustes, elige una fuente con o sin serifa y haz el texto de las citas más pequeño o más grande.</li>
+<li><strong>Idiomas:</strong> Mezmorize está disponible en alemán, español, francés e inglés, y usa el idioma de tu dispositivo. Para usar otro idioma solo en Mezmorize, elígelo en los ajustes del sistema. Tus citas, autores y fuentes nunca se traducen.</li>
+<li><strong>Recordatorios diarios:</strong> una notificación opcional a la hora que elijas, solo los días con citas que tocan. Muestra cuántas tocan y, si quieres, una vista previa de una cita. El globo del icono de la app muestra cuántas tocan, y al tocar un recordatorio se abre el repaso de hoy.</li>
+<li><strong>Widgets:</strong> ve cuántas citas tocan, o una cita, en tu pantalla de inicio o en el escritorio del Mac. La cita es una que toca hoy; si no, una favorita; si no, cualquiera, y cambia más o menos cada hora. Tócala para abrirla. Los widgets solo muestran información.</li>
+<li><strong>Celebraciones:</strong> una pequeña sorpresa, si la quieres. Elige un efecto en Ajustes para verlo cuando tocas Repasada. Desactivadas de forma predeterminada.</li>
+</ul>
+</div>
+
+<h2 id="platforms">Plataformas <a class="anchor" href="#platforms" aria-label="Enlace a esta sección">#</a></h2>
+<div class="card">
+<ul>
+<li><strong>Mac, iPhone y iPad:</strong> la app completa.</li>
+<li><strong>iPhone Duo:</strong> la app completa en las dos pantallas. Plegado, la pantalla exterior funciona como un iPhone. Abierto, la pantalla interior muestra uno junto a otro una barra estrecha de mosaicos, la lista y una cita. La lista termina en el pliegue, así que nada se mueve al plegar o desplegar. Conservas tu sitio, incluido el modo de estudio, al plegar o desplegar.</li>
+<li><strong>Apple Watch:</strong> una app complementaria solo para repasar que se instala junto con la app del iPhone. Ve la lista de Hoy, desliza hacia arriba o gira la corona Digital Crown para ver Favoritas, abre una cita, toca Repasada cuando le toque y toca la cita para alternar entre el texto completo, solo las primeras letras y la cita oculta. Añadir, editar, buscar y Ajustes se quedan en el Mac, el iPhone y el iPad.</li>
+</ul>
+</div>
+
+<h2 id="screenshots">Capturas de pantalla <a class="anchor" href="#screenshots" aria-label="Enlace a esta sección">#</a></h2>
+<p>Las capturas muestran la app en inglés.</p>
+<details class="platform">
+<summary>Mac</summary>
+<div class="shots">
+<figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/web/mac/02-quote-detail-dark.png"><img src="../screenshots/web/mac/02-quote-detail.png" alt="Una cita abierta en el Mac, con sus etiquetas bajo la fuente y la barra de repaso abajo, que muestra un anillo de progreso, el repaso de 1 semana, un distintivo Para hoy, la fecha del próximo repaso y un botón Repasada." loading="lazy" decoding="async" width="1200" height="750"></picture><figcaption>Abre una cita, mira la barra de repaso y toca Repasada para programar el próximo repaso.</figcaption></figure>
+<figure class="shot"><img src="../screenshots/web/mac/03-study-mode.png" alt="El modo de estudio en el Mac: la cita de Epictetus con una frase por fila, con la primera frase visible sobre una tarjeta rayada de 3x5 que tapa el resto. La lista de citas de al lado está difuminada." loading="lazy" decoding="async" width="1200" height="750"><figcaption>Modo de estudio: una tarjeta de 3&times;5 tapa el resto de la cita. Bájala para descubrir una frase cada vez.</figcaption></figure>
+<figure class="shot"><img src="../screenshots/web/mac/04-reveal-hidden.png" alt="Una cita en el Mac con las palabras cambiadas por guiones para que te pongas a prueba." loading="lazy" decoding="async" width="1200" height="750"><figcaption>Mostrar: alterna una cita entre el texto completo, las primeras letras y oculta para ponerte a prueba.</figcaption></figure>
+<figure class="shot"><img src="../screenshots/web/mac/05-search.png" alt="Búsqueda del autor Seneca en Todas en el Mac: dos citas encontradas, una con las etiquetas courage y stoicism." loading="lazy" decoding="async" width="1200" height="750"><figcaption>Busca dentro de una colección por texto, autor o etiqueta.</figcaption></figure>
+<figure class="shot"><img src="../screenshots/web/mac/06-new-quote.png" alt="El formulario de nueva cita, con campos para el texto de la cita, un autor, título y referencia opcionales, un campo Etiquetas con Añadir etiqueta y el interruptor Aplicar el método de memoria." loading="lazy" decoding="async" width="1200" height="750"><figcaption>Añade una cita con su texto, su autor, una fuente opcional y etiquetas.</figcaption></figure>
+<figure class="shot"><img src="../screenshots/web/mac/07-import-url.png" alt="La pantalla Importar desde URL, que rellena el formulario de nueva cita a partir de una página web." loading="lazy" decoding="async" width="1200" height="750"><figcaption>Importar desde URL rellena el formulario de nueva cita a partir de una página web. Revísalo y guárdalo.</figcaption></figure>
+</div>
+</details>
+
+<details class="platform">
+<summary>iPhone</summary>
+<div class="phones">
+<figure><img src="../screenshots/web/iphone/01-tiles.png" alt="Los mosaicos en el iPhone en una cuadrícula de dos columnas, cada uno con su número: Favoritas, Hoy, Etiquetas, Mañana, Próxima semana, Próximo mes, Próximo trimestre, Próximo año, Completadas, Todas, Solo colección y Archivadas, con un botón para añadir una cita." loading="lazy" decoding="async" width="460" height="1000"><figcaption>Los mosaicos agrupan tus citas. El mosaico Etiquetas muestra cuántas etiquetas usas.</figcaption></figure>
+<figure><picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/web/iphone/08-todays-review-dark.png"><img src="../screenshots/web/iphone/02-todays-review.png" alt="El repaso de hoy en el iPhone, con una cita atrasada y tres para hoy, cada una con sus etiquetas bajo el autor, y un botón para añadir una cita." loading="lazy" decoding="async" width="460" height="1000"></picture><figcaption>El repaso de hoy: las citas que tocan hoy y las atrasadas.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone/03-quote-detail.png" alt="Una cita en el iPhone con sus etiquetas bajo la fuente y la barra de repaso abajo: un anillo de progreso, el nombre del repaso, un distintivo Para hoy, la fecha del próximo repaso y un botón Repasada." loading="lazy" decoding="async" width="460" height="1000"><figcaption>Mira la barra de repaso y toca Repasada.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone/04-study-mode.png" alt="El modo de estudio en el iPhone: la cita de Epictetus con la primera frase visible sobre una tarjeta rayada de 3x5 que tapa el resto." loading="lazy" decoding="async" width="460" height="1000"><figcaption>Modo de estudio: una tarjeta de 3&times;5 tapa el resto de la cita.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone/06-search.png" alt="Búsqueda de un autor en el iPhone, con las citas encontradas sobre el campo de búsqueda." loading="lazy" decoding="async" width="460" height="1000"><figcaption>Busca por texto, autor o etiqueta.</figcaption></figure>
+</div>
+</details>
+
+<details class="platform">
+<summary>iPad</summary>
+<div class="shots">
+<figure><picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/web/ipad/07-todays-review-dark.png"><img src="../screenshots/web/ipad/01-todays-review.png" alt="El repaso de hoy en el iPad: la barra lateral de mosaicos, con el mosaico Etiquetas entre Hoy y Mañana, y la lista con una cita atrasada y tres para hoy, cada una con sus etiquetas bajo el autor." loading="lazy" decoding="async" width="1000" height="750"></picture><figcaption>El repaso de hoy: las citas que tocan hoy y las atrasadas.</figcaption></figure>
+<figure><img src="../screenshots/web/ipad/02-quote-detail.png" alt="Una cita en el iPad con sus etiquetas bajo la fuente y la barra de repaso abajo, que muestra el progreso y un botón Repasada." loading="lazy" decoding="async" width="1000" height="750"><figcaption>Mira la barra de repaso y toca Repasada.</figcaption></figure>
+<figure><img src="../screenshots/web/ipad/03-study-mode.png" alt="El modo de estudio en el iPad: la cita de Epictetus con la primera frase visible sobre una tarjeta rayada de 3x5 que tapa el resto. La columna de la lista está difuminada." loading="lazy" decoding="async" width="1000" height="750"><figcaption>Modo de estudio: una tarjeta de 3&times;5 tapa el resto de la cita. Bájala para descubrir una frase cada vez.</figcaption></figure>
+<figure><img src="../screenshots/web/ipad/05-search.png" alt="Búsqueda del autor Seneca en Todas en el iPad: dos citas encontradas, una con las etiquetas courage y stoicism." loading="lazy" decoding="async" width="1000" height="750"><figcaption>Busca por texto, autor o etiqueta.</figcaption></figure>
+</div>
+</details>
+
+<details class="platform">
+<summary>iPhone Duo</summary>
+<div class="phones">
+<figure><picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/web/iphone-duo/outer/08-todays-review-dark.png"><img src="../screenshots/web/iphone-duo/outer/02-todays-review.png" alt="El repaso de hoy en la pantalla exterior del iPhone Duo, con una cita atrasada y tres para hoy, cada una con sus etiquetas bajo el autor, y un botón para añadir una cita." loading="lazy" decoding="async" width="460" height="669"></picture><figcaption>Plegado: el repaso de hoy en la pantalla exterior.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone-duo/outer/03-quote-detail.png" alt="Una cita en la pantalla exterior del iPhone Duo con sus etiquetas bajo la fuente, la barra de repaso debajo y un botón Repasada." loading="lazy" decoding="async" width="460" height="669"><figcaption>Mira la barra de repaso y toca Repasada.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone-duo/outer/04-study-mode.png" alt="El modo de estudio en la pantalla exterior del iPhone Duo: la cita de Epictetus con la primera frase visible sobre una tarjeta rayada de 3x5 que tapa el resto." loading="lazy" decoding="async" width="460" height="669"><figcaption>Modo de estudio: una tarjeta de 3&times;5 tapa el resto de la cita.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone-duo/outer/06-search.png" alt="Búsqueda de un autor en la pantalla exterior del iPhone Duo, con las citas encontradas sobre el campo de búsqueda." loading="lazy" decoding="async" width="460" height="669"><figcaption>Busca por texto, autor o etiqueta.</figcaption></figure>
+</div>
+<div class="shots">
+<figure><img src="../screenshots/web/iphone-duo/inner/02-quote-detail.png" alt="La pantalla interior del iPhone Duo: una barra estrecha de mosaicos, con el mosaico Etiquetas, y la lista del repaso de hoy a la izquierda, y la cita de Seneca abierta a la derecha con sus etiquetas, su barra de repaso, un distintivo Para hoy y un botón Repasada." loading="lazy" decoding="async" width="1000" height="703"><figcaption>Abierto: la lista y una cita una junto a otra en la pantalla interior.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone-duo/inner/03-study-mode.png" alt="El modo de estudio en la pantalla interior del iPhone Duo: la cita de Epictetus con la primera frase visible sobre una tarjeta rayada de 3x5 que tapa el resto. La columna de la lista está difuminada." loading="lazy" decoding="async" width="1000" height="703"><figcaption>Modo de estudio: baja la tarjeta para descubrir una frase cada vez.</figcaption></figure>
+</div>
+</details>
+
+<details class="platform">
+<summary>Apple Watch</summary>
+<div class="phones">
+<figure><img src="../screenshots/web/watch/01-today.png" alt="La lista Hoy en el Apple Watch: las citas atrasadas y luego las que tocan hoy." loading="lazy" decoding="async" width="416" height="496"><figcaption>Hoy muestra las citas que tocan.</figcaption></figure>
+<figure><img src="../screenshots/web/watch/02-quote-detail.png" alt="Una cita en el Apple Watch con su autor y su progreso de repaso." loading="lazy" decoding="async" width="416" height="496"><figcaption>Abre una cita para ver su progreso.</figcaption></figure>
+<figure><img src="../screenshots/web/watch/03-reveal-hidden.png" alt="Una cita en el Apple Watch con el texto oculto." loading="lazy" decoding="async" width="416" height="496"><figcaption>Toca la cita para alternar entre el texto completo, las primeras letras y oculta.</figcaption></figure>
+</div>
+</details>
+
+<h2 id="learn-more">Más información <a class="anchor" href="#learn-more" aria-label="Enlace a esta sección">#</a></h2>
+<p>Consigue Mezmorize en el <a href="https://apps.apple.com/app/mezmorize/id6838443115">App Store</a>. ¿Quieres probar antes las próximas versiones? Únete a la beta en <a href="../testflight.html">TestFlight</a> (en inglés). ¿Necesitas ayuda? Consulta <a href="support.html">Soporte</a>. ¿Te interesa qué pasa con los datos? Lee la página de <a href="privacy.html">Privacidad</a>.</p>
+</main>
+<footer>
+<p>Mezmorize &middot; <a href="index.html">Inicio</a> &middot; <a href="https://apps.apple.com/app/mezmorize/id6838443115">App Store</a> &middot; <a href="quotes.html">Citas</a> &middot; <a href="videos.html">Vídeos</a> &middot; <a href="support.html">Soporte</a> &middot; <a href="privacy.html">Privacidad</a></p>
+<p>Esta traducción la ha generado una IA y aún no la ha revisado una persona. ¿Ves algo que mejorar? <a href="https://github.com/dan-snelson/mezmorize-app/discussions/67">Cuéntanoslo</a>.</p>
+<p>&copy; 2026 Dan K. Snelson. Todos los derechos reservados.</p>
+</footer>
+</body>
+</html>
