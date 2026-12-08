@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 #
 #  publish.sh
-#  Regenerate the wiki from the app's in-app Help (HelpView.swift) and push it to
+#  Regenerate the wiki (English, Spanish, French, German) from the app's in-app Help
+#  (HelpView.swift and Shared/Localizable.xcstrings) and push it to
 #  https://github.com/dan-snelson/mezmorize-app/wiki. Run from anywhere:
 #
 #    scripts/wiki/publish.sh
@@ -19,8 +20,10 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 app_repo="${MEZMORIZE_APP_REPO:-$repo_root/../Mezmorize}"
 wiki_url="${WIKI_REPO_URL:-https://github.com/dan-snelson/mezmorize-app.wiki.git}"
 
-# 1. Generate (stops here on any error; nothing is written unless HelpView.swift parses).
-node "$repo_root/scripts/wiki/generate.mjs" --source "$app_repo/Mezmorize/HelpView.swift"
+# 1. Generate (stops here on any error; nothing is written unless HelpView.swift parses
+#    and every Help string is translated).
+node "$repo_root/scripts/wiki/generate.mjs" --source "$app_repo/Mezmorize/HelpView.swift" \
+	--catalog "$app_repo/Shared/Localizable.xcstrings"
 app_sha="$(git -C "$app_repo" rev-parse --short HEAD)"
 
 # 2. Clone the wiki into a temporary directory.
