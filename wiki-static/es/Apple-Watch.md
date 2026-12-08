@@ -1,0 +1,1 @@
+La app complementaria para el Apple Watch es solo para repasar: ve la lista de Hoy, desliza hacia arriba o gira la corona Digital Crown para ver Favoritas, abre una cita, toca Repasada cuando le toque y toca la cita para alternar entre el texto completo, solo las primeras letras y la cita oculta. Añadir, editar, buscar y Ajustes están en el Mac, el iPhone y el iPad.

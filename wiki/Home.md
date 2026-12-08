@@ -26,6 +26,12 @@ Mezmorize applies the method to quotable quotes.
 - [Mezmorize web site](https://dan-snelson.github.io/mezmorize-app/)
 - [Support](https://dan-snelson.github.io/mezmorize-app/support.html)
 
+## Languages
+
+- [Español](es-Home)
+- [Français](fr-Home)
+- [Deutsch](de-Home)
+
 [Mezmorize](https://dan-snelson.github.io/mezmorize-app/) on GitHub.com
 
 Anonymous usage statistics use TelemetryDeck SwiftSDK, MIT License, Copyright (c) 2020 Daniel Jilg.

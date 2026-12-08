@@ -5,11 +5,13 @@
 //  in the private dan-snelson/Mezmorize repository. Run with:
 //
 //    node scripts/wiki/generate.mjs [--source <HelpView.swift>] [--out <dir>] [--static <dir>]
+//                                   [--catalog <Localizable.xcstrings>]
 //
 //  Defaults (relative to the root of this repository):
-//    --source  ../Mezmorize/Mezmorize/HelpView.swift
-//    --out     wiki
-//    --static  wiki-static
+//    --source   ../Mezmorize/Mezmorize/HelpView.swift
+//    --out      wiki
+//    --static   wiki-static
+//    --catalog  ../Mezmorize/Shared/Localizable.xcstrings
 //
 //  To push the result to the wiki, run scripts/wiki/publish.sh (it runs this script first).
 //
@@ -38,6 +40,15 @@
 //  Hand-written pages for content that is only on the site (wiki-static/*.md) are copied into
 //  the output as-is and listed after the generated pages.
 //
+//  Translations (LANGUAGES: es, fr, de)
+//    Every page is also written as <lang>-<page>.md (es-Home.md, es-Reviewing.md, …). Help text
+//    comes from the app's string catalog, keyed by the English text; "N days" in the reviews table
+//    uses its plural entry. The generator's own words and hand-written page titles are in
+//    LANGUAGES; hand-written pages are wiki-static/<lang>/*.md, one for each English one.
+//    English Home and the sidebar link each language's Home; each translated page ends with a
+//    link to its Home and a note that the translation is an AI draft. A missing translation stops
+//    the run with the language and key.
+//
 //  No dependencies: Node 18+.
 //
 
@@ -49,6 +60,7 @@ export const SITE_URL = 'https://dan-snelson.github.io/mezmorize-app/';
 export const SUPPORT_URL = `${SITE_URL}support.html`;
 export const DISCUSSIONS_URL = 'https://github.com/dan-snelson/mezmorize-app/discussions';
 export const FOOTER_TEXT = "Generated from the app's in-app Help. Do not edit on GitHub.";
+export const TRANSLATION_URL = 'https://github.com/dan-snelson/mezmorize-app/discussions/67';
 
 const CONTAINERS = new Set(['ScrollView', 'VStack', 'LazyVStack', 'Group']);
 const SKIPPED_VIEWS = new Set(['Spacer', 'Divider']);
@@ -59,6 +71,9 @@ export class GenerateError extends Error {
 		this.line = line;
 	}
 }
+
+/** A missing or unusable translation in the string catalog. */
+export class TranslationError extends GenerateError {}
 
 // ---------------------------------------------------------------------------
 // Tokenizer
@@ -387,9 +402,11 @@ function parseReviewRows(tokens, open, close, reviews) {
 		k = end;
 	}
 	if (!rows) throw new GenerateError('ForEach(reviews) does not call reviewRow', tokens[open].line);
+	// Raw keys: generate() renders them per language (English as-is, others through the catalog).
 	return reviews.map((r) => ({
 		title: overrides[r.collection]?.title ?? collectionTitle(r.collection),
-		when: overrides[r.collection]?.trailing ?? (r.days === 1 ? '1 day' : `${r.days} days`),
+		trailing: overrides[r.collection]?.trailing ?? null,
+		days: r.days,
 	}));
 }
 
@@ -535,7 +552,7 @@ export function parseHelpView(source) {
 				const first = args[0]?.tokens ?? [];
 				if (first.length === 1 && isIdent(first[0], 'reviews') && closure) {
 					requireSection('the reviews table', line);
-					emit({ kind: 'table', header: ['Review', 'When'], rows: parseReviewRows(tokens, closure.open, closure.close, reviews).map((r) => [r.title, r.when]) });
+					emit({ kind: 'reviews', rows: parseReviewRows(tokens, closure.open, closure.close, reviews) });
 					return;
 				}
 				throw new GenerateError('ForEach is only supported over `reviews`', line);
@@ -551,6 +568,103 @@ export function parseHelpView(source) {
 		if (!p.blocks.length) throw new GenerateError(`section "${p.title}" is empty`, p.line);
 	}
 	return { pages, extra, reviews };
+}
+
+// ---------------------------------------------------------------------------
+// Translations
+// ---------------------------------------------------------------------------
+
+/**
+ * Wiki languages besides English. Help text comes from the app's string catalog; only the
+ * generator's own words (headings it adds, link names, the review table header) and the titles
+ * of hand-written pages are here. Informal tú / tu / du, like the app.
+ */
+export const LANGUAGES = {
+	es: {
+		name: 'Español',
+		ui: {
+			home: 'Inicio', help: 'Ayuda', links: 'Enlaces', site: 'Sitio web de Mezmorize', support: 'Soporte',
+			review: 'Repaso', when: 'Cuándo',
+			note: `Traducción generada con IA y aún no revisada por una persona. ¿Ves algo que mejorar? [Cuéntanoslo](${TRANSLATION_URL}).`,
+		},
+		statics: { 'Apple-Watch': 'Apple Watch', Contact: 'Contacto' },
+	},
+	fr: {
+		name: 'Français',
+		ui: {
+			home: 'Accueil', help: 'Aide', links: 'Liens', site: 'Site web de Mezmorize', support: 'Assistance',
+			review: 'Révision', when: 'Quand',
+			note: `Traduction générée par IA, pas encore relue par une personne. Tu vois quelque chose à améliorer ? [Dis-le-nous](${TRANSLATION_URL}).`,
+		},
+		statics: { 'Apple-Watch': 'Apple Watch', Contact: 'Contact' },
+	},
+	de: {
+		name: 'Deutsch',
+		ui: {
+			home: 'Startseite', help: 'Hilfe', links: 'Links', site: 'Mezmorize-Website', support: 'Support',
+			review: 'Wiederholung', when: 'Wann',
+			note: `KI-Übersetzung, noch von keinem Menschen geprüft. Siehst du etwas, das besser geht? [Sag es uns](${TRANSLATION_URL}).`,
+		},
+		statics: { 'Apple-Watch': 'Apple Watch', Contact: 'Kontakt' },
+	},
+};
+
+/** The catalog key the app uses for "N days" in the five reviews table (a plural entry). */
+export const DAYS_KEY = '%lld days';
+
+/**
+ * Look up Help text in an .xcstrings catalog (parsed JSON) for one language. The key is the
+ * English source text. A missing or empty translation stops the run.
+ * Returns t(key), with t.plural(key, n) for plural entries.
+ */
+export function translator(catalog, lang) {
+	const strings = catalog?.strings;
+	if (!strings || typeof strings !== 'object') throw new TranslationError('the string catalog has no "strings"');
+	const entry = (key) => {
+		const e = strings[key];
+		if (!e) throw new TranslationError(`${lang}: "${key}" is not in the string catalog`);
+		return e;
+	};
+	const t = (key) => {
+		const e = entry(key);
+		if (e.shouldTranslate === false) return key;
+		const value = e.localizations?.[lang]?.stringUnit?.value;
+		if (!value) throw new TranslationError(`${lang}: no translation for "${key}"`);
+		return value;
+	};
+	t.plural = (key, n) => {
+		const forms = entry(key).localizations?.[lang]?.variations?.plural;
+		if (!forms) throw new TranslationError(`${lang}: no plural translation for "${key}"`);
+		const value = (forms[new Intl.PluralRules(lang).select(n)] ?? forms.other)?.stringUnit?.value;
+		if (!value) throw new TranslationError(`${lang}: no plural translation for "${key}"`);
+		return value.replace(/%(lld|ld|d)/, String(n));
+	};
+	return t;
+}
+
+const ENGLISH = {
+	text: (key) => key,
+	days: (n) => (n === 1 ? '1 day' : `${n} days`),
+	header: ['Review', 'When'],
+};
+
+/** Translate parsed blocks with tr = { text, days, header }; the reviews block becomes a table. */
+function localize(blocks, tr) {
+	return blocks.map((b) => {
+		switch (b.kind) {
+			case 'heading':
+			case 'paragraph':
+			case 'note': return { ...b, text: tr.text(b.text) };
+			case 'bullets':
+			case 'steps': return { ...b, items: b.items.map(tr.text) };
+			case 'reviews': return {
+				kind: 'table',
+				header: tr.header,
+				rows: b.rows.map((r) => [tr.text(r.title), r.trailing === null ? tr.days(r.days) : tr.text(r.trailing)]),
+			};
+			default: throw new GenerateError(`internal: unknown block kind ${b.kind}`);
+		}
+	});
 }
 
 // ---------------------------------------------------------------------------
@@ -599,12 +713,15 @@ const link = (text, target) => `[${text}](${target})`;
 /**
  * Build every wiki file from HelpView.swift source and hand-written pages.
  * staticPages: { "Apple-Watch": "markdown…", … }. Returns { "Home.md": "…", … }.
+ * With a catalog (parsed Localizable.xcstrings), every language in LANGUAGES is generated too:
+ * es-Home.md, es-Reviewing.md, …; localizedStatics: { es: { "Apple-Watch": "markdown…" }, … }.
  */
-export function generate(source, staticPages = {}) {
+export function generate(source, staticPages = {}, { catalog = null, localizedStatics = {} } = {}) {
 	const { pages, extra } = parseHelpView(source);
 	const [intro, ...rest] = pages;
 	const files = {};
 	const generated = rest.map((p) => ({ name: pageName(p.title), title: p.title, blocks: p.blocks, line: p.line }));
+	const languages = catalog ? Object.keys(LANGUAGES) : [];
 
 	const names = new Set(['Home', '_Sidebar', '_Footer']);
 	for (const p of generated) {
@@ -617,26 +734,76 @@ export function generate(source, staticPages = {}) {
 		return { name, title: staticTitle(name) };
 	});
 
-	for (const p of generated) files[`${p.name}.md`] = `${renderBlocks(p.blocks)}\n`;
+	for (const p of generated) files[`${p.name}.md`] = `${renderBlocks(localize(p.blocks, ENGLISH))}\n`;
 	for (const s of statics) files[`${s.name}.md`] = staticPages[s.name];
 
 	const allPages = [...generated, ...statics];
+	const languageLinks = languages.map((lang) => link(LANGUAGES[lang].name, `${lang}-Home`));
 	const home = [
-		renderBlocks([{ kind: 'heading', level: 2, text: intro.title }, ...intro.blocks]),
+		renderBlocks(localize([{ kind: 'heading', level: 2, text: intro.title }, ...intro.blocks], ENGLISH)),
 		'## Help',
 		allPages.map((p) => `- ${link(p.title, p.name)}`).join('\n'),
 		'## Links',
 		[`- ${link('Mezmorize web site', SITE_URL)}`, `- ${link('Support', SUPPORT_URL)}`].join('\n'),
 	];
-	if (extra.length) home.push(renderBlocks(extra));
+	if (languages.length) home.push('## Languages', languageLinks.map((l) => `- ${l}`).join('\n'));
+	if (extra.length) home.push(renderBlocks(localize(extra, ENGLISH)));
 	files['Home.md'] = `${home.join('\n\n')}\n`;
 
 	files['_Sidebar.md'] = `${[
 		`- ${link('Home', 'Home')}`,
 		...allPages.map((p) => `- ${link(p.title, p.name)}`),
 		`- ${link('Discussions', DISCUSSIONS_URL)}`,
+		...(languages.length ? ['', languageLinks.join(' · ')] : []),
 	].join('\n')}\n`;
 	files['_Footer.md'] = `${FOOTER_TEXT} ${link('Mezmorize web site', SITE_URL)} · ${link('Discussions', DISCUSSIONS_URL)}\n`;
+
+	for (const lang of languages) {
+		Object.assign(files, generateLanguage(lang, { intro, generated, statics, extra, catalog, staticPages: localizedStatics[lang] ?? {} }));
+	}
+	return files;
+}
+
+/**
+ * One language's pages: <lang>-Home.md and <lang>-<English page name>.md for every generated and
+ * hand-written page. Each page but Home ends with a link to its Home and the AI-draft note
+ * (the one _Sidebar.md is English).
+ */
+function generateLanguage(lang, { intro, generated, statics, extra, catalog, staticPages }) {
+	const { ui, statics: staticTitles } = LANGUAGES[lang];
+	const t = translator(catalog, lang);
+	const tr = { text: t, days: (n) => t.plural(DAYS_KEY, n), header: [ui.review, ui.when] };
+	const prefix = `${lang}-`;
+	const files = {};
+
+	for (const name of Object.keys(staticPages)) {
+		if (!statics.some((s) => s.name === name)) throw new GenerateError(`wiki-static/${lang}/${name}.md has no English page wiki-static/${name}.md`);
+	}
+	const pages = [
+		...generated.map((p) => ({ name: prefix + p.name, title: t(p.title), body: renderBlocks(localize(p.blocks, tr)) })),
+		...statics.map((s) => {
+			if (!(s.name in staticPages)) throw new GenerateError(`wiki-static/${lang}/${s.name}.md is missing`);
+			if (!staticTitles[s.name]) throw new GenerateError(`no ${lang} title for wiki-static/${s.name}.md (LANGUAGES.${lang}.statics)`);
+			return { name: prefix + s.name, title: staticTitles[s.name], body: staticPages[s.name].trimEnd() };
+		}),
+	];
+	const note = `*${ui.note}*`;
+	for (const p of pages) files[`${p.name}.md`] = `${p.body}\n\n---\n\n${link(ui.home, `${prefix}Home`)} · ${note}\n`;
+
+	const home = [
+		renderBlocks(localize([{ kind: 'heading', level: 2, text: intro.title }, ...intro.blocks], tr)),
+		`## ${ui.help}`,
+		pages.map((p) => `- ${link(p.title, p.name)}`).join('\n'),
+		`## ${ui.links}`,
+		[
+			`- ${link(ui.site, `${SITE_URL}${lang}/`)}`,
+			`- ${link(ui.support, `${SITE_URL}${lang}/support.html`)}`,
+			`- ${link('English', 'Home')}`,
+		].join('\n'),
+	];
+	if (extra.length) home.push(renderBlocks(localize(extra, tr)));
+	home.push(note);
+	files[`${prefix}Home.md`] = `${home.join('\n\n')}\n`;
 	return files;
 }
 
@@ -649,6 +816,7 @@ export function parseArgs(argv, root) {
 		source: path.resolve(root, '../Mezmorize/Mezmorize/HelpView.swift'),
 		out: path.resolve(root, 'wiki'),
 		static: path.resolve(root, 'wiki-static'),
+		catalog: path.resolve(root, '../Mezmorize/Shared/Localizable.xcstrings'),
 	};
 	for (let k = 0; k < argv.length; k++) {
 		const flag = argv[k].replace(/^--/, '');
@@ -665,17 +833,30 @@ export function main(argv = process.argv.slice(2)) {
 	if (!fs.existsSync(options.source)) throw new Error(`HelpView.swift not found at ${options.source} (use --source)`);
 	const source = fs.readFileSync(options.source, 'utf8');
 
-	const staticPages = {};
-	if (fs.existsSync(options.static)) {
-		for (const file of fs.readdirSync(options.static).filter((f) => f.endsWith('.md'))) {
-			staticPages[file.slice(0, -3)] = fs.readFileSync(path.join(options.static, file), 'utf8');
-		}
+	if (!fs.existsSync(options.catalog)) throw new Error(`Localizable.xcstrings not found at ${options.catalog} (use --catalog)`);
+	let catalog;
+	try {
+		catalog = JSON.parse(fs.readFileSync(options.catalog, 'utf8'));
+	} catch (error) {
+		throw new Error(`${options.catalog}: ${error.message}`);
 	}
+
+	const readPages = (dir) => {
+		const pages = {};
+		if (!fs.existsSync(dir)) return pages;
+		for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.md'))) {
+			pages[file.slice(0, -3)] = fs.readFileSync(path.join(dir, file), 'utf8');
+		}
+		return pages;
+	};
+	const staticPages = readPages(options.static);
+	const localizedStatics = Object.fromEntries(Object.keys(LANGUAGES).map((lang) => [lang, readPages(path.join(options.static, lang))]));
 
 	let files;
 	try {
-		files = generate(source, staticPages);
+		files = generate(source, staticPages, { catalog, localizedStatics });
 	} catch (error) {
+		if (error instanceof TranslationError) throw new Error(`${options.catalog}: ${error.message}`);
 		if (error instanceof GenerateError) throw new Error(`${options.source}: ${error.message}`);
 		throw error;
 	}

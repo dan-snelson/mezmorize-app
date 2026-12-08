@@ -4,7 +4,8 @@
 //
 //  The fixture (fixtures/HelpView.sample.swift) is a small HelpView that uses every helper the
 //  generator reads, Swift string escapes, a multi-line literal, inline Markdown, and the five
-//  reviews table. The expected Markdown below is exact.
+//  reviews table. The expected Markdown below is exact. fixtures/Localizable.sample.xcstrings
+//  translates every fixture string (real Spanish; "fr …" / "de …" placeholders).
 //
 
 import test from 'node:test';
@@ -100,6 +101,111 @@ test('fixture generates the exact Markdown for every page', () => {
 	for (const [name, content] of Object.entries(expected)) assert.equal(files[name], content, name);
 });
 
+// Translations: the fixture catalog has real Spanish and "fr …" / "de …" placeholders.
+
+const catalogPath = path.join(here, 'fixtures', 'Localizable.sample.xcstrings');
+const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+const staticPages = { Contact: 'Email us.\n' };
+const localizedStatics = { es: { Contact: 'es email.\n' }, fr: { Contact: 'fr email.\n' }, de: { Contact: 'de email.\n' } };
+const NOTE_ES = `*Traducción generada con IA y aún no revisada por una persona. ¿Ves algo que mejorar? [Cuéntanoslo](${G.TRANSLATION_URL}).*`;
+const PAGE_END_ES = `\n---\n\n[Inicio](es-Home) · ${NOTE_ES}\n`;
+
+const expectedEs = {
+	'es-Home.md': [
+		'## Qué es',
+		'',
+		'Un *método* para citas "memorables".',
+		'',
+		'## Ayuda',
+		'',
+		'- [Los cinco repasos](es-The-Five-Reviews)',
+		'- [Añadir citas](es-Getting-Quotes-In)',
+		'- [Sincronización con iCloud](es-iCloud-Sync)',
+		'- [Contacto](es-Contact)',
+		'',
+		'## Enlaces',
+		'',
+		`- [Sitio web de Mezmorize](${SITE}es/)`,
+		`- [Soporte](${SITE}es/support.html)`,
+		'- [English](Home)',
+		'',
+		'[Mezmorize](https://example.com/) en GitHub.com',
+		'',
+		NOTE_ES,
+		'',
+	].join('\n'),
+	'es-The-Five-Reviews.md': [
+		'| Repaso | Cuándo |',
+		'| --- | --- |',
+		'| Hoy | día añadido |',
+		'| Próxima semana | 7 días |',
+		'| Próximo año | 365 días |',
+		'',
+		'Se cuenta desde el día en que la añades.',
+		PAGE_END_ES,
+	].join('\n'),
+	'es-iCloud-Sync.md': `Las citas se sincronizan con iCloud.\n${PAGE_END_ES}`,
+	'es-Contact.md': `es email.\n${PAGE_END_ES}`,
+};
+
+test('with a catalog, every language gets a translated copy of every page', () => {
+	const files = G.generate(fixture, staticPages, { catalog, localizedStatics });
+	const english = Object.keys(expected).filter((f) => !f.startsWith('_'));
+	const langs = Object.keys(G.LANGUAGES);
+	assert.deepEqual(langs, ['es', 'fr', 'de']);
+	const want = [...Object.keys(expected), ...langs.flatMap((l) => english.map((f) => `${l}-${f}`))].sort();
+	assert.deepEqual(Object.keys(files).sort(), want);
+	for (const [name, content] of Object.entries(expectedEs)) assert.equal(files[name], content, name);
+	assert.match(files['de-Getting-Quotes-In.md'], /^## de Capture\n\n1\. de Tap \+/);
+	assert.match(files['fr-The-Five-Reviews.md'], /\| fr Next Week \| 7 jours \|/);
+});
+
+test('with a catalog, English pages are unchanged and Home and the sidebar link each language', () => {
+	const files = G.generate(fixture, staticPages, { catalog, localizedStatics });
+	for (const name of ['The-Five-Reviews.md', 'Getting-Quotes-In.md', 'iCloud-Sync.md', 'Contact.md', '_Footer.md']) {
+		assert.equal(files[name], expected[name], name);
+	}
+	assert.equal(files['Home.md'], expected['Home.md'].replace(
+		'\n[Mezmorize](https://example.com/)',
+		'\n## Languages\n\n- [Español](es-Home)\n- [Français](fr-Home)\n- [Deutsch](de-Home)\n\n[Mezmorize](https://example.com/)',
+	));
+	assert.equal(files['_Sidebar.md'], `${expected['_Sidebar.md']}\n[Español](es-Home) · [Français](fr-Home) · [Deutsch](de-Home)\n`);
+});
+
+test('a missing translation stops the run and names the language and key', () => {
+	const copy = structuredClone(catalog);
+	delete copy.strings['Capture'].localizations.fr;
+	assert.throws(() => G.generate(fixture, staticPages, { catalog: copy, localizedStatics }), (error) => {
+		assert.ok(error instanceof G.TranslationError);
+		assert.match(error.message, /^fr: no translation for "Capture"$/);
+		return true;
+	});
+	const missing = structuredClone(catalog);
+	delete missing.strings['Short form'];
+	assert.throws(() => G.generate(fixture, staticPages, { catalog: missing, localizedStatics }), /es: "Short form" is not in the string catalog/);
+});
+
+test('hand-written pages need a copy in every language, and nothing extra', () => {
+	assert.throws(
+		() => G.generate(fixture, staticPages, { catalog, localizedStatics: { ...localizedStatics, fr: {} } }),
+		/wiki-static\/fr\/Contact\.md is missing/,
+	);
+	assert.throws(
+		() => G.generate(fixture, staticPages, { catalog, localizedStatics: { ...localizedStatics, de: { Contact: 'x', Extra: 'y' } } }),
+		/wiki-static\/de\/Extra\.md has no English page/,
+	);
+});
+
+test('translator picks plural forms and keeps untranslatable keys', () => {
+	const es = G.translator(catalog, 'es');
+	assert.equal(es.plural(G.DAYS_KEY, 1), '1 día');
+	assert.equal(es.plural(G.DAYS_KEY, 30), '30 días');
+	assert.equal(G.translator(catalog, 'fr').plural(G.DAYS_KEY, 0), '0 jour');
+	assert.equal(G.translator(catalog, 'de').plural(G.DAYS_KEY, 90), '90 Tage');
+	assert.equal(es('Mezmorize'), 'Mezmorize');
+	assert.throws(() => es.plural('Save.', 2), /es: no plural translation for "Save\."/);
+});
+
 /** Replace one line of the fixture and expect generation to fail on that line. */
 function withLine(find, replace) {
 	assert.ok(fixture.includes(find), `fixture contains ${find}`);
@@ -158,20 +264,34 @@ test('main writes the pages, replaces old ones, and writes nothing on failure', 
 		fs.mkdirSync(statics);
 		fs.writeFileSync(path.join(out, 'Old-Page.md'), 'stale\n');
 		fs.writeFileSync(path.join(statics, 'Contact.md'), 'Email us.\n');
+		for (const lang of Object.keys(G.LANGUAGES)) {
+			fs.mkdirSync(path.join(statics, lang));
+			fs.writeFileSync(path.join(statics, lang, 'Contact.md'), `${lang} email.\n`);
+		}
+		const args = ['--source', fixturePath, '--out', out, '--static', statics, '--catalog', catalogPath];
 		const log = console.log;
 		console.log = () => {};
 		try {
-			G.main(['--source', fixturePath, '--out', out, '--static', statics]);
+			G.main(args);
 		} finally {
 			console.log = log;
 		}
-		assert.deepEqual(fs.readdirSync(out).sort(), Object.keys(expected).sort());
-		assert.equal(fs.readFileSync(path.join(out, 'Home.md'), 'utf8'), expected['Home.md']);
+		const expectedFiles = Object.keys(G.generate(fixture, staticPages, { catalog, localizedStatics })).sort();
+		assert.deepEqual(fs.readdirSync(out).sort(), expectedFiles);
+		assert.equal(fs.readFileSync(path.join(out, 'Home.md'), 'utf8'), G.generate(fixture, staticPages, { catalog, localizedStatics })['Home.md']);
+		assert.equal(fs.readFileSync(path.join(out, 'es-Contact.md'), 'utf8'), expectedEs['es-Contact.md']);
 
 		const broken = path.join(dir, 'Broken.swift');
 		fs.writeFileSync(broken, withLine('note("Never changes the schedule.")', 'callout("x")'));
-		assert.throws(() => G.main(['--source', broken, '--out', out, '--static', statics]), /Broken\.swift: line \d+: unknown helper/);
-		assert.deepEqual(fs.readdirSync(out).sort(), Object.keys(expected).sort());
+		assert.throws(() => G.main(['--source', broken, ...args.slice(2)]), /Broken\.swift: line \d+: unknown helper/);
+		assert.deepEqual(fs.readdirSync(out).sort(), expectedFiles);
+
+		const thin = path.join(dir, 'Thin.xcstrings');
+		const copy = structuredClone(catalog);
+		delete copy.strings['Save.'].localizations.de;
+		fs.writeFileSync(thin, JSON.stringify(copy));
+		assert.throws(() => G.main([...args.slice(0, -1), thin]), /Thin\.xcstrings: de: no translation for "Save\."/);
+		assert.deepEqual(fs.readdirSync(out).sort(), expectedFiles);
 	} finally {
 		fs.rmSync(dir, { recursive: true, force: true });
 	}
