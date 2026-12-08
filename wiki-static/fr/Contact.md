@@ -1,0 +1,1 @@
+Écris à [support@snelson.us](mailto:support@snelson.us) pour toute question, tout problème ou toute idée. Tu peux aussi ouvrir un ticket sur [GitHub](https://github.com/dan-snelson/mezmorize-app/issues). Ne publie pas d’informations personnelles dans les tickets publics.

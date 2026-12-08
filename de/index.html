@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mezmorize</title>
+<meta name="description" content="Eine native SwiftUI-App für Mac, iPhone, iPad und Apple Watch, mit der du dir zitierwürdige Zitate merkst.">
+<meta name="apple-itunes-app" content="app-id=6838443115">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="en" href="https://dan-snelson.github.io/mezmorize-app/">
+<link rel="alternate" hreflang="es" href="https://dan-snelson.github.io/mezmorize-app/es/">
+<link rel="alternate" hreflang="fr" href="https://dan-snelson.github.io/mezmorize-app/fr/">
+<link rel="alternate" hreflang="de" href="https://dan-snelson.github.io/mezmorize-app/de/">
+<link rel="alternate" hreflang="x-default" href="https://dan-snelson.github.io/mezmorize-app/">
+<script src="../lightbox.js" defer></script>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><img src="../images/mezmorize_icon_128.png" alt="" width="32" height="32">Mezmorize</a>
+<nav><a href="quotes.html">Zitate</a><a href="videos.html">Videos</a><a href="support.html">Support</a><a href="privacy.html">Datenschutz</a></nav>
+<nav class="langs" aria-label="Sprache"><a href="../index.html" hreflang="en" lang="en" title="English">EN</a><a href="../es/index.html" hreflang="es" lang="es" title="Español">ES</a><a href="../fr/index.html" hreflang="fr" lang="fr" title="Français">FR</a><a href="index.html" hreflang="de" lang="de" title="Deutsch" aria-current="page">DE</a></nav>
+</header>
+<main>
+<figure class="shot"><img src="../screenshots/web/header/header-1200x514.png" alt="Mezmorize: fünf Wiederholungen, ein Jahr." width="1200" height="514" decoding="async"></figure>
+<h1 id="mezmorize">Mezmorize <a class="anchor" href="#mezmorize" aria-label="Link zu diesem Abschnitt">#</a></h1>
+<p class="lead">Eine native App für Mac, iPhone und iPad, mit einer Begleit-App für die Apple Watch, mit der du dir merkenswerte Zitate mit der Drei-Minuten-Gedächtnismethode einprägst.</p>
+<p class="app-store"><a href="https://apps.apple.com/app/mezmorize/id6838443115"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/app-store-badge-white.svg"><img src="../images/app-store-badge-black.svg" alt="Laden im App Store" width="144" height="48"></picture></a></p>
+<p>Kostenlos im App Store für Mac, iPhone und iPad. Die Begleit-App für die Apple Watch wird mit der iPhone-App installiert.</p>
+
+<figure class="shot hero"><picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/web/mac/01-todays-review-dark.png"><img src="../screenshots/web/mac/01-todays-review.png" alt="Mezmorize auf dem Mac: die Kachel-Seitenleiste mit der Kachel „Tags“ zwischen „Heute“ und „Morgen“, die Liste der heutigen Wiederholung mit einem überfälligen und drei heute fälligen Zitaten, jedes mit seinen Tags unter dem Autor, und kein ausgewähltes Zitat in der Detailspalte." width="1200" height="750" decoding="async"></picture><figcaption>Die heutige Wiederholung listet die heute fälligen und alle überfälligen Zitate.</figcaption></figure>
+
+<h2 id="the-method">Die Methode <a class="anchor" href="#the-method" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Die Drei-Minuten-Gedächtnismethode ist eine kurze Technik der verteilten Wiederholung: Wiederhole etwas fünfmal im Lauf eines Jahres, und insgesamt soll das nur etwa drei Minuten dauern. Mezmorize wendet sie auf deine persönliche Zitatsammlung an.</p>
+<p>Jedes Zitat hat einen Text und einen Autor; eine Quelle ist optional. Lass <strong>Gedächtnismethode anwenden</strong> eingeschaltet, und das Zitat wird fünfmal wiederholt:</p>
+<ol>
+<li>Morgen</li>
+<li>Nächste Woche</li>
+<li>Nächsten Monat</li>
+<li>Nächstes Quartal</li>
+<li>Nächstes Jahr</li>
+</ol>
+<p>Schalte den Schalter bei Zitaten aus, die du schon kannst. Sie bleiben in deiner Sammlung, erscheinen aber nie in der heutigen Wiederholung.</p>
+
+<h2 id="features">Funktionen <a class="anchor" href="#features" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<div class="card">
+<ul>
+<li><strong>Heutige Wiederholung:</strong> Heute fällige und überfällige Zitate erscheinen von selbst. Verpasste Wiederholungen werden nie übersprungen.</li>
+<li><strong>Wiederholungsleiste:</strong> Ein geöffnetes Zitat zeigt einen Fortschrittsring, den Namen der Wiederholung, einen Hinweis „Heute“ oder „Überfällig“ und das Datum der nächsten Wiederholung.</li>
+<li><strong>Wiederholt:</strong> Lies das Zitat, tippe einmal, und die nächste Wiederholung ist geplant. Mezmorize geht dann zum nächsten fälligen Zitat.</li>
+<li><strong>Aufdecken:</strong> Zeige das Zitat ganz, nur mit Anfangsbuchstaben oder ausgeblendet, um dich selbst zu testen. Nur Anzeige.</li>
+<li><strong>Lernmodus:</strong> Wenn ein Zitat nicht fällig ist (nach der heutigen Wiederholung oder immer, wenn die Methode aus ist), startet die Taste „Lernen“ den Lernmodus. Das Zitat wird mit einer Phrase pro Zeile dargestellt, und eine virtuelle Karteikarte (3&times;5) verdeckt es. Tippe (klicke auf dem Mac) irgendwo, um die Karte über die Zeilen zu bewegen, und ziehe am Griff in ihrer Ecke, um die Größe zu ändern. Halte den Finger gedrückt, um den Lernmodus zu beenden (auf dem Mac Esc drücken). Nichts wird gesichert, und der Plan ändert sich nie.</li>
+<li><strong>Vorheriges und nächstes:</strong> Blättere mit den Tasten &lsaquo; &rsaquo; oder auf dem Mac mit &#8984;[ und &#8984;] durch die Zitate einer Liste, oder streiche auf iPhone und iPad nach links und rechts.</li>
+<li><strong>Kacheln:</strong> Eine bunte Seitenleiste gruppiert deine Zitate: Favoriten, Heute, Tags, eine Kachel pro Wiederholung, Abgeschlossen, Alle, Nur Sammlung und Archiviert. Auf dem iPhone bilden die Kacheln ein zweispaltiges Raster. Auf iPad und Mac wechselt die Seitenleistentaste die Kacheln von voll zu schmal (nur Symbol und Anzahl) zu ausgeblendet. Jedes Gerät merkt sich deine Wahl. Halte auf dem Mac den Zeiger über eine schmale Kachel, um ihren Namen zu sehen. Jede Sammlungskachel hat einen Rahmen in ihrer Farbe.</li>
+<li><strong>Suchen und sortieren:</strong> Finde Zitate in einer Kachel nach Text, Autor oder Tag, und sortiere die Liste nach Zitat, Autor, Erstellungsdatum oder nächster Wiederholung.</li>
+<li><strong>Direkt bearbeiten:</strong> Wähle „Bearbeiten“ (den Stift), um ein Zitat, seinen Autor, seine Quelle, seine Tags oder den Schalter „Gedächtnismethode anwenden“ genau dort zu ändern, wo du es liest. „Fertig“ sichert alles, und „Abbrechen“ fragt zuerst nach, wenn du etwas geändert hast. Drücke auf dem Mac &#8984; Return für „Fertig“ oder Esc für „Abbrechen“. Textänderungen ändern nie den Plan.</li>
+<li><strong>Tags:</strong> Gruppiere Zitate nach Thema, etwa Mut oder Führung. Gib ein Tag im Formular „Neues Zitat“ oder beim Bearbeiten eines Zitats in „Tag hinzufügen“ ein. Zitatlisten zeigen die Tags jedes Zitats unter seinem Autor. Die Kachel „Tags“ listet jedes Tag mit seiner Anzahl an Zitaten: Wähle eines, um seine Zitate zu sehen, oder tippe auf ein Tag unter der Quelle eines geöffneten Zitats. Benenne ein Tag in der Tag-Liste bei allen Zitaten um oder lösche es. Tags ändern nie den Plan.</li>
+<li><strong>Erst archivieren:</strong> Archivieren nimmt ein Zitat aus deiner Liste, ohne seinen Fortschritt zu verlieren, und du kannst es wieder aus dem Archiv holen. Endgültiges Löschen geht nur in „Archiviert“ und fragt immer zuerst nach.</li>
+<li><strong>Favoriten:</strong> Tippe im Detail eines Zitats auf den Stern, auf Mac, iPhone, iPad und Apple Watch, um es als Favorit zu markieren. Markierte Zitate erscheinen mit ihrer Anzahl in der Kachel „Favoriten“. Ein Favorit ist nur eine Markierung: Er ändert nie die Wiederholungsstufe oder die Daten eines Zitats. Favoriten sind nicht in exportierten Dateien enthalten.</li>
+<li><strong>Zitat teilen:</strong> Sende ein Zitat als reinen Text über das Teilen-Menü des Systems.</li>
+<li><strong>Zitat von URL importieren:</strong> Fülle das Formular für ein neues Zitat aus einer Webseite aus, prüfe es und sichere es. Vorher wird nichts gesichert. Du kannst auch einen Link aus Safari oder Archiv Kirchenliteratur mit Mezmorize teilen.</li>
+<li><strong>Exportieren und importieren:</strong> Teile eine Auswahl von Zitaten als kleine .mezmorize-Datei oder als CSV-Datei per AirDrop, Nachrichten, Mail oder Dateien. Importiere .mezmorize-, CSV- oder TSV-Dateien, zum Beispiel eine Tabelle aus Numbers oder Excel. In einer Vorschau wählst du, welche Zitate hinzukommen, und ein großer Import wird auf mehrere Tage verteilt. Dateien enthalten Zitat, Autor, Quelle und Tags, nicht den Fortschritt.</li>
+<li><strong>Zitatanzeige:</strong> Wähle in den Einstellungen eine Schrift mit oder ohne Serifen und verkleinere oder vergrößere den Zitattext.</li>
+<li><strong>Sprachen:</strong> Mezmorize gibt es auf Deutsch, Englisch, Französisch und Spanisch; es folgt der Sprache deines Geräts. Um nur für Mezmorize eine andere Sprache zu verwenden, wähle sie in den Systemeinstellungen. Deine Zitate, Autoren und Quellen werden nie übersetzt.</li>
+<li><strong>Tägliche Erinnerungen:</strong> eine optionale Mitteilung zu einer Uhrzeit deiner Wahl, nur an Tagen mit fälligen Zitaten. Sie zeigt, wie viele fällig sind, und auf Wunsch eine Zitatvorschau. Das Kennzeichen am App-Symbol zeigt die Anzahl fälliger Zitate, und ein Tipp auf eine Erinnerung öffnet die heutige Wiederholung.</li>
+<li><strong>Widgets:</strong> Sieh auf dem Home-Bildschirm oder dem Mac-Schreibtisch, wie viele Zitate fällig sind, oder ein Zitat. Das Zitat ist ein fälliges, sonst ein Favorit, sonst ein beliebiges, und es wechselt etwa stündlich. Tippe darauf, um es zu öffnen. Widgets zeigen nur an.</li>
+<li><strong>Animationen:</strong> eine kleine Überraschung, wenn du möchtest. Wähle in den Einstellungen einen Effekt, der bei „Wiederholt“ abgespielt wird. Standardmäßig aus.</li>
+</ul>
+</div>
+
+<h2 id="platforms">Plattformen <a class="anchor" href="#platforms" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<div class="card">
+<ul>
+<li><strong>Mac, iPhone und iPad:</strong> die vollständige App.</li>
+<li><strong>iPhone Duo:</strong> die vollständige App auf beiden Displays. Zugeklappt funktioniert das äußere Display wie ein iPhone. Aufgeklappt zeigt das innere Display eine schmale Kachelleiste, die Liste und ein Zitat nebeneinander. Die Liste endet am Falz, sodass sich beim Zu- und Aufklappen nichts verschiebt. Deine Position, auch der Lernmodus, bleibt beim Zu- und Aufklappen erhalten.</li>
+<li><strong>Apple Watch:</strong> eine Begleit-App nur zum Wiederholen, die zusammen mit der iPhone-App installiert wird. Sieh dir die Liste „Heute“ an, streiche nach oben oder drehe die Digital Crown für „Favoriten“, öffne ein Zitat, tippe auf „Wiederholt“, wenn es fällig ist, und tippe auf das Zitat, um zwischen vollem Text, nur Anfangsbuchstaben und ausgeblendet zu wechseln. Hinzufügen, Bearbeiten, Suchen und die Einstellungen bleiben auf Mac, iPhone und iPad.</li>
+</ul>
+</div>
+
+<h2 id="screenshots">Bildschirmfotos <a class="anchor" href="#screenshots" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Die Bildschirmfotos zeigen die App auf Englisch.</p>
+<details class="platform">
+<summary>Mac</summary>
+<div class="shots">
+<figure class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/web/mac/02-quote-detail-dark.png"><img src="../screenshots/web/mac/02-quote-detail.png" alt="Ein geöffnetes Zitat auf dem Mac, mit seinen Tags unter der Quelle und der Wiederholungsleiste unten, die einen Fortschrittsring, die 1-Woche-Wiederholung, einen Hinweis „Heute“, das Datum der nächsten Wiederholung und eine Taste „Wiederholt“ zeigt." loading="lazy" decoding="async" width="1200" height="750"></picture><figcaption>Öffne ein Zitat, sieh dir die Wiederholungsleiste an und tippe auf „Wiederholt“, um die nächste Wiederholung zu planen.</figcaption></figure>
+<figure class="shot"><img src="../screenshots/web/mac/03-study-mode.png" alt="Der Lernmodus auf dem Mac: das Zitat von Epictetus mit einer Phrase pro Zeile, die erste Phrase sichtbar über einer linierten Karteikarte (3x5), die den Rest verdeckt. Die Zitatliste daneben ist unscharf." loading="lazy" decoding="async" width="1200" height="750"><figcaption>Lernmodus: Eine Karteikarte (3&times;5) verdeckt den Rest des Zitats. Schieb sie nach unten, um eine Phrase nach der anderen aufzudecken.</figcaption></figure>
+<figure class="shot"><img src="../screenshots/web/mac/04-reveal-hidden.png" alt="Ein Zitat auf dem Mac, dessen Wörter durch Striche ersetzt sind, damit du dich selbst testen kannst." loading="lazy" decoding="async" width="1200" height="750"><figcaption>Aufdecken: Wechsle bei einem Zitat zwischen vollem Text, Anfangsbuchstaben und ausgeblendet, um dich selbst zu testen.</figcaption></figure>
+<figure class="shot"><img src="../screenshots/web/mac/05-search.png" alt="Suche nach dem Autor Seneca in „Alle“ auf dem Mac: zwei passende Zitate, eines mit den Tags courage und stoicism." loading="lazy" decoding="async" width="1200" height="750"><figcaption>Suche in einer Sammlung nach Text, Autor oder Tag.</figcaption></figure>
+<figure class="shot"><img src="../screenshots/web/mac/06-new-quote.png" alt="Das Formular für ein neues Zitat mit Feldern für den Zitattext, einen optionalen Autor, Titel und Verweis, einem Feld „Tags“ mit „Tag hinzufügen“ und dem Schalter „Gedächtnismethode anwenden“." loading="lazy" decoding="async" width="1200" height="750"><figcaption>Füge ein Zitat mit Text, Autor, optionaler Quelle und Tags hinzu.</figcaption></figure>
+<figure class="shot"><img src="../screenshots/web/mac/07-import-url.png" alt="Der Bildschirm „Von URL importieren“, der das Formular für ein neues Zitat aus einer Webseite ausfüllt." loading="lazy" decoding="async" width="1200" height="750"><figcaption>„Von URL importieren“ füllt das Formular für ein neues Zitat aus einer Webseite aus. Prüfe es und sichere es dann.</figcaption></figure>
+</div>
+</details>
+
+<details class="platform">
+<summary>iPhone</summary>
+<div class="phones">
+<figure><img src="../screenshots/web/iphone/01-tiles.png" alt="Die Kacheln auf dem iPhone in einem zweispaltigen Raster, jede mit ihrer Anzahl: Favoriten, Heute, Tags, Morgen, Nächste Woche, Nächster Monat, Nächstes Quartal, Nächstes Jahr, Abgeschlossen, Alle, Nur Sammlung und Archiviert, mit einer Taste zum Hinzufügen eines Zitats." loading="lazy" decoding="async" width="460" height="1000"><figcaption>Die Kacheln gruppieren deine Zitate. Die Kachel „Tags“ zeigt, wie viele Tags du verwendest.</figcaption></figure>
+<figure><picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/web/iphone/08-todays-review-dark.png"><img src="../screenshots/web/iphone/02-todays-review.png" alt="Die heutige Wiederholung auf dem iPhone mit einem überfälligen und drei heute fälligen Zitaten, jedes mit seinen Tags unter dem Autor, und einer Taste zum Hinzufügen eines Zitats." loading="lazy" decoding="async" width="460" height="1000"></picture><figcaption>Die heutige Wiederholung: heute fällige und überfällige Zitate.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone/03-quote-detail.png" alt="Ein Zitat auf dem iPhone mit seinen Tags unter der Quelle und der Wiederholungsleiste unten: ein Fortschrittsring, der Name der Wiederholung, ein Hinweis „Heute“, das Datum der nächsten Wiederholung und eine Taste „Wiederholt“." loading="lazy" decoding="async" width="460" height="1000"><figcaption>Sieh dir die Wiederholungsleiste an und tippe dann auf „Wiederholt“.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone/04-study-mode.png" alt="Der Lernmodus auf dem iPhone: das Zitat von Epictetus, die erste Phrase sichtbar über einer linierten Karteikarte (3x5), die den Rest verdeckt." loading="lazy" decoding="async" width="460" height="1000"><figcaption>Lernmodus: Eine Karteikarte (3&times;5) verdeckt den Rest des Zitats.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone/06-search.png" alt="Suche nach einem Autor auf dem iPhone, die passenden Zitate über dem Suchfeld." loading="lazy" decoding="async" width="460" height="1000"><figcaption>Suche nach Text, Autor oder Tag.</figcaption></figure>
+</div>
+</details>
+
+<details class="platform">
+<summary>iPad</summary>
+<div class="shots">
+<figure><picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/web/ipad/07-todays-review-dark.png"><img src="../screenshots/web/ipad/01-todays-review.png" alt="Die heutige Wiederholung auf dem iPad: die Kachel-Seitenleiste mit der Kachel „Tags“ zwischen „Heute“ und „Morgen“, und die Liste mit einem überfälligen und drei heute fälligen Zitaten, jedes mit seinen Tags unter dem Autor." loading="lazy" decoding="async" width="1000" height="750"></picture><figcaption>Die heutige Wiederholung: heute fällige und überfällige Zitate.</figcaption></figure>
+<figure><img src="../screenshots/web/ipad/02-quote-detail.png" alt="Ein Zitat auf dem iPad mit seinen Tags unter der Quelle und der Wiederholungsleiste unten, die den Fortschritt und eine Taste „Wiederholt“ zeigt." loading="lazy" decoding="async" width="1000" height="750"><figcaption>Sieh dir die Wiederholungsleiste an und tippe dann auf „Wiederholt“.</figcaption></figure>
+<figure><img src="../screenshots/web/ipad/03-study-mode.png" alt="Der Lernmodus auf dem iPad: das Zitat von Epictetus, die erste Phrase sichtbar über einer linierten Karteikarte (3x5), die den Rest verdeckt. Die Listenspalte ist unscharf." loading="lazy" decoding="async" width="1000" height="750"><figcaption>Lernmodus: Eine Karteikarte (3&times;5) verdeckt den Rest des Zitats. Schieb sie nach unten, um eine Phrase nach der anderen aufzudecken.</figcaption></figure>
+<figure><img src="../screenshots/web/ipad/05-search.png" alt="Suche nach dem Autor Seneca in „Alle“ auf dem iPad: zwei passende Zitate, eines mit den Tags courage und stoicism." loading="lazy" decoding="async" width="1000" height="750"><figcaption>Suche nach Text, Autor oder Tag.</figcaption></figure>
+</div>
+</details>
+
+<details class="platform">
+<summary>iPhone Duo</summary>
+<div class="phones">
+<figure><picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/web/iphone-duo/outer/08-todays-review-dark.png"><img src="../screenshots/web/iphone-duo/outer/02-todays-review.png" alt="Die heutige Wiederholung auf dem äußeren Display des iPhone Duo mit einem überfälligen und drei heute fälligen Zitaten, jedes mit seinen Tags unter dem Autor, und einer Taste zum Hinzufügen eines Zitats." loading="lazy" decoding="async" width="460" height="669"></picture><figcaption>Zugeklappt: die heutige Wiederholung auf dem äußeren Display.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone-duo/outer/03-quote-detail.png" alt="Ein Zitat auf dem äußeren Display des iPhone Duo mit seinen Tags unter der Quelle, der Wiederholungsleiste darunter und einer Taste „Wiederholt“." loading="lazy" decoding="async" width="460" height="669"><figcaption>Sieh dir die Wiederholungsleiste an und tippe dann auf „Wiederholt“.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone-duo/outer/04-study-mode.png" alt="Der Lernmodus auf dem äußeren Display des iPhone Duo: das Zitat von Epictetus, die erste Phrase sichtbar über einer linierten Karteikarte (3x5), die den Rest verdeckt." loading="lazy" decoding="async" width="460" height="669"><figcaption>Lernmodus: Eine Karteikarte (3&times;5) verdeckt den Rest des Zitats.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone-duo/outer/06-search.png" alt="Suche nach einem Autor auf dem äußeren Display des iPhone Duo, die passenden Zitate über dem Suchfeld." loading="lazy" decoding="async" width="460" height="669"><figcaption>Suche nach Text, Autor oder Tag.</figcaption></figure>
+</div>
+<div class="shots">
+<figure><img src="../screenshots/web/iphone-duo/inner/02-quote-detail.png" alt="Das innere Display des iPhone Duo: links eine schmale Kachelleiste mit der Kachel „Tags“ und die Liste der heutigen Wiederholung, rechts das geöffnete Zitat von Seneca mit seinen Tags, seiner Wiederholungsleiste, einem Hinweis „Heute“ und einer Taste „Wiederholt“." loading="lazy" decoding="async" width="1000" height="703"><figcaption>Aufgeklappt: die Liste und ein Zitat nebeneinander auf dem inneren Display.</figcaption></figure>
+<figure><img src="../screenshots/web/iphone-duo/inner/03-study-mode.png" alt="Der Lernmodus auf dem inneren Display des iPhone Duo: das Zitat von Epictetus, die erste Phrase sichtbar über einer linierten Karteikarte (3x5), die den Rest verdeckt. Die Listenspalte ist unscharf." loading="lazy" decoding="async" width="1000" height="703"><figcaption>Lernmodus: Schieb die Karte nach unten, um eine Phrase nach der anderen aufzudecken.</figcaption></figure>
+</div>
+</details>
+
+<details class="platform">
+<summary>Apple Watch</summary>
+<div class="phones">
+<figure><img src="../screenshots/web/watch/01-today.png" alt="Die Liste „Heute“ auf der Apple Watch: zuerst überfällige, dann heute fällige Zitate." loading="lazy" decoding="async" width="416" height="496"><figcaption>„Heute“ listet die fälligen Zitate.</figcaption></figure>
+<figure><img src="../screenshots/web/watch/02-quote-detail.png" alt="Ein Zitat auf der Apple Watch mit seinem Autor und seinem Wiederholungsfortschritt." loading="lazy" decoding="async" width="416" height="496"><figcaption>Öffne ein Zitat, um seinen Fortschritt zu sehen.</figcaption></figure>
+<figure><img src="../screenshots/web/watch/03-reveal-hidden.png" alt="Ein Zitat auf der Apple Watch mit ausgeblendetem Text." loading="lazy" decoding="async" width="416" height="496"><figcaption>Tippe auf das Zitat, um zwischen vollem Text, Anfangsbuchstaben und ausgeblendet zu wechseln.</figcaption></figure>
+</div>
+</details>
+
+<h2 id="learn-more">Mehr erfahren <a class="anchor" href="#learn-more" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Hol dir Mezmorize im <a href="https://apps.apple.com/app/mezmorize/id6838443115">App Store</a>. Möchtest du kommende Versionen früher ausprobieren? Mach bei der Beta auf <a href="../testflight.html">TestFlight</a> mit (auf Englisch). Brauchst du Hilfe? Sieh dir <a href="support.html">Support</a> an. Neugierig, was mit Daten passiert? Lies die Seite <a href="privacy.html">Datenschutz</a>.</p>
+</main>
+<footer>
+<p>Mezmorize &middot; <a href="index.html">Startseite</a> &middot; <a href="https://apps.apple.com/app/mezmorize/id6838443115">App Store</a> &middot; <a href="quotes.html">Zitate</a> &middot; <a href="videos.html">Videos</a> &middot; <a href="support.html">Support</a> &middot; <a href="privacy.html">Datenschutz</a></p>
+<p>Diese Übersetzung wurde per KI erstellt und noch von keinem Menschen geprüft. Siehst du etwas, das besser geht? <a href="https://github.com/dan-snelson/mezmorize-app/discussions/67">Sag es uns</a>.</p>
+<p>&copy; 2026 Dan K. Snelson. Alle Rechte vorbehalten.</p>
+</footer>
+</body>
+</html>

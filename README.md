@@ -24,4 +24,6 @@ It's a native app for macOS, iOS, and iPadOS, with a review-only Apple Watch com
 ## About this repository
 
 This repository holds the public web site only; the app's source code isn't here.
+
+The home, Quotes, Videos, Support, and Privacy pages are also in Spanish (`es/`), French (`fr/`), and German (`de/`). The translations are AI drafts; corrections are welcome in [this discussion](https://github.com/dan-snelson/mezmorize-app/discussions/67). When an English page changes, update its three copies too. The English Privacy page prevails.
 See [LICENSE](LICENSE).

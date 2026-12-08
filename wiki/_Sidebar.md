@@ -12,3 +12,5 @@
 - [Apple Watch](Apple-Watch)
 - [Contact](Contact)
 - [Discussions](https://github.com/dan-snelson/mezmorize-app/discussions)
+
+[Español](es-Home) · [Français](fr-Home) · [Deutsch](de-Home)
