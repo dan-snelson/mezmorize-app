@@ -9,7 +9,7 @@
 2. Touche Révisée. Le bouton n’apparaît que quand la citation est à réviser.
 3. Mezmorize passe à la citation suivante à réviser. Après la dernière, la citation se ferme (sur iPhone, retour à la liste).
 
-> **Note:** Quitter une citation sans la marquer comme révisée (Retour sur iPhone, ou choisir une autre citation) ne change jamais le programme.
+> **Remarque :** Quitter une citation sans la marquer comme révisée (Retour sur iPhone, ou choisir une autre citation) ne change jamais le programme.
 
 ## La barre de révision
 
@@ -27,14 +27,14 @@ Pour trouver Appliquer la méthode de mémorisation, choisis Modifier (le crayon
 
 - Le bouton d’affichage fait alterner la citation entre texte complet, premières lettres seulement et masqué.
 
-> **Note:** Affichage uniquement. Cela ne change jamais le programme.
+> **Remarque :** Affichage uniquement. Cela ne change jamais le programme.
 
 ## Citation précédente et suivante
 
 - **Mac :** utilise les boutons < > ou ⌘[ et ⌘].
 - **iPhone et iPad :** balaie vers la gauche ou la droite.
 
-> **Note:** Cela ne change jamais le programme.
+> **Remarque :** Cela ne change jamais le programme.
 
 ## Célébrations
 

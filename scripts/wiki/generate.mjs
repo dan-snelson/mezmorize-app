@@ -584,7 +584,7 @@ export const LANGUAGES = {
 		name: 'Español',
 		ui: {
 			home: 'Inicio', help: 'Ayuda', links: 'Enlaces', site: 'Sitio web de Mezmorize', support: 'Soporte',
-			review: 'Repaso', when: 'Cuándo',
+			review: 'Repaso', when: 'Cuándo', noteLabel: 'Nota:',
 			note: `Traducción generada con IA y aún no revisada por una persona. ¿Ves algo que mejorar? [Cuéntanoslo](${TRANSLATION_URL}).`,
 		},
 		statics: { 'Apple-Watch': 'Apple Watch', Contact: 'Contacto' },
@@ -593,7 +593,7 @@ export const LANGUAGES = {
 		name: 'Français',
 		ui: {
 			home: 'Accueil', help: 'Aide', links: 'Liens', site: 'Site web de Mezmorize', support: 'Assistance',
-			review: 'Révision', when: 'Quand',
+			review: 'Révision', when: 'Quand', noteLabel: 'Remarque :',
 			note: `Traduction générée par IA, pas encore relue par une personne. Tu vois quelque chose à améliorer ? [Dis-le-nous](${TRANSLATION_URL}).`,
 		},
 		statics: { 'Apple-Watch': 'Apple Watch', Contact: 'Contact' },
@@ -602,7 +602,7 @@ export const LANGUAGES = {
 		name: 'Deutsch',
 		ui: {
 			home: 'Startseite', help: 'Hilfe', links: 'Links', site: 'Mezmorize-Website', support: 'Support',
-			review: 'Wiederholung', when: 'Wann',
+			review: 'Wiederholung', when: 'Wann', noteLabel: 'Hinweis:',
 			note: `KI-Übersetzung, noch von keinem Menschen geprüft. Siehst du etwas, das besser geht? [Sag es uns](${TRANSLATION_URL}).`,
 		},
 		statics: { 'Apple-Watch': 'Apple Watch', Contact: 'Kontakt' },
@@ -646,15 +646,16 @@ const ENGLISH = {
 	text: (key) => key,
 	days: (n) => (n === 1 ? '1 day' : `${n} days`),
 	header: ['Review', 'When'],
+	noteLabel: 'Note:',
 };
 
-/** Translate parsed blocks with tr = { text, days, header }; the reviews block becomes a table. */
+/** Translate parsed blocks with tr = { text, days, header, noteLabel }; the reviews block becomes a table. */
 function localize(blocks, tr) {
 	return blocks.map((b) => {
 		switch (b.kind) {
 			case 'heading':
-			case 'paragraph':
-			case 'note': return { ...b, text: tr.text(b.text) };
+			case 'paragraph': return { ...b, text: tr.text(b.text) };
+			case 'note': return { ...b, text: tr.text(b.text), label: tr.noteLabel };
 			case 'bullets':
 			case 'steps': return { ...b, items: b.items.map(tr.text) };
 			case 'reviews': return {
@@ -696,7 +697,7 @@ function renderBlock(b) {
 	switch (b.kind) {
 		case 'heading': return `${'#'.repeat(b.level)} ${b.text}`;
 		case 'paragraph': return b.text;
-		case 'note': return `> **Note:** ${b.text.split('\n').join('\n> ')}`;
+		case 'note': return `> **${b.label ?? 'Note:'}** ${b.text.split('\n').join('\n> ')}`;
 		case 'bullets': return b.items.map((item) => `- ${indentContinuation(item, '  ')}`).join('\n');
 		case 'steps': return b.items.map((item, k) => `${k + 1}. ${indentContinuation(item, ' '.repeat(String(k + 1).length + 2))}`).join('\n');
 		case 'table': return [
@@ -772,7 +773,7 @@ export function generate(source, staticPages = {}, { catalog = null, localizedSt
 function generateLanguage(lang, { intro, generated, statics, extra, catalog, staticPages }) {
 	const { ui, statics: staticTitles } = LANGUAGES[lang];
 	const t = translator(catalog, lang);
-	const tr = { text: t, days: (n) => t.plural(DAYS_KEY, n), header: [ui.review, ui.when] };
+	const tr = { text: t, days: (n) => t.plural(DAYS_KEY, n), header: [ui.review, ui.when], noteLabel: ui.noteLabel };
 	const prefix = `${lang}-`;
 	const files = {};
 

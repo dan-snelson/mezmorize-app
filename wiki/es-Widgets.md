@@ -5,7 +5,7 @@ Añade un widget de Mezmorize a la pantalla de inicio (iPhone, iPad) o al escrit
 - La cita es una de las que tocan hoy. Si no hay ninguna, es una favorita o, si no, cualquiera. Cambia más o menos cada hora.
 - Las citas archivadas nunca aparecen.
 
-> **Note:** Los widgets solo muestran información. Nunca cambian tu progreso de repaso ni el plan.
+> **Nota:** Los widgets solo muestran información. Nunca cambian tu progreso de repaso ni el plan.
 
 ---
 

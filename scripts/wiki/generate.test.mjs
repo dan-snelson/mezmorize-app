@@ -158,6 +158,9 @@ test('with a catalog, every language gets a translated copy of every page', () =
 	for (const [name, content] of Object.entries(expectedEs)) assert.equal(files[name], content, name);
 	assert.match(files['de-Getting-Quotes-In.md'], /^## de Capture\n\n1\. de Tap \+/);
 	assert.match(files['fr-The-Five-Reviews.md'], /\| fr Next Week \| 7 jours \|/);
+	assert.match(files['es-Getting-Quotes-In.md'], /\n> \*\*Nota:\*\* Nunca cambia el calendario\.\n/);
+	assert.match(files['fr-Getting-Quotes-In.md'], /\n> \*\*Remarque :\*\* fr Never changes the schedule\.\n/);
+	assert.match(files['de-Getting-Quotes-In.md'], /\n> \*\*Hinweis:\*\* de Never changes the schedule\.\n/);
 });
 
 test('with a catalog, English pages are unchanged and Home and the sidebar link each language', () => {

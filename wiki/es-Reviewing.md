@@ -9,7 +9,7 @@
 2. Toca Repasada. El botón solo aparece cuando toca repasar la cita.
 3. Mezmorize pasa a la siguiente cita que toca. Tras la última, la cita se cierra (en iPhone, vuelve a la lista).
 
-> **Note:** Salir de una cita sin marcarla como repasada (Atrás en iPhone, o elegir otra cita) nunca cambia el plan.
+> **Nota:** Salir de una cita sin marcarla como repasada (Atrás en iPhone, o elegir otra cita) nunca cambia el plan.
 
 ## La barra de repaso
 
@@ -27,14 +27,14 @@ Para encontrar Aplicar el método de memoria, elige Editar (el lápiz) en la bar
 
 - El botón de mostrar alterna entre el texto completo, solo las primeras letras y la cita oculta.
 
-> **Note:** Solo es visual. Nunca cambia el plan.
+> **Nota:** Solo es visual. Nunca cambia el plan.
 
 ## Cita anterior y siguiente
 
 - **Mac:** usa los botones < > o ⌘[ y ⌘].
 - **iPhone y iPad:** desliza a la izquierda o a la derecha.
 
-> **Note:** Esto nunca cambia el plan.
+> **Nota:** Esto nunca cambia el plan.
 
 ## Celebraciones
 

@@ -23,7 +23,7 @@
 - Para renombrar o eliminar una etiqueta en todas las citas, mantenla pulsada en la lista de etiquetas (en un Mac, haz clic en ella con la tecla Control pulsada). En el iPhone y el iPad también puedes deslizarla. Si renombras una etiqueta con el nombre de otra que ya usas, las dos se combinan. Eliminar una etiqueta nunca elimina citas, y siempre pregunta antes.
 - Las citas archivadas conservan sus etiquetas, pero no aparecen en Etiquetas.
 
-> **Note:** Las etiquetas nunca cambian el plan.
+> **Nota:** Las etiquetas nunca cambian el plan.
 
 ## Favoritas
 
@@ -41,7 +41,7 @@
 - El botón Compartir del detalle de la cita envía la cita, el autor y la fuente como texto sin formato mediante la hoja para compartir del sistema.
 - Si la fuente tiene un enlace web, toca (haz clic en un Mac) la fuente subrayada para abrirlo en tu navegador.
 
-> **Note:** Compartir o abrir un enlace nunca cambia el plan.
+> **Nota:** Compartir o abrir un enlace nunca cambia el plan.
 
 ---
 

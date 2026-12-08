@@ -19,7 +19,7 @@
 - Bei einem archivierten Zitat steht dort stattdessen „Zitat archivieren“. Schalte es aus und wähle „Fertig“, um das Zitat aus dem Archiv zu holen.
 - Beim Bearbeiten kannst du auch Tags hinzufügen oder entfernen (siehe „Tags“).
 
-> **Note:** Textänderungen ändern nie den Plan.
+> **Hinweis:** Textänderungen ändern nie den Plan.
 
 ## Von einer Webseite importieren
 
@@ -47,7 +47,7 @@ Du kannst auch eine .csv- oder .mezmorize-Datei mit Mezmorize teilen, zum Beispi
 - **Beitrag auf X:** der vollständige Text, der Name des Autors und der Link. Bei X fragt Mezmorize statt der Seite nur diesen einen Beitrag beim Einbettungsdienst von X (publish.x.com) ab. Ein langer Beitrag kann mit „…“ enden, weil X nur den ersten Teil weitergibt. Vervollständige den Text im Formular, bevor du sicherst.
 - **Andere Seiten:** werden importiert, so gut es geht.
 
-> **Note:** Links, die mit http beginnen, werden auf https umgestellt.
+> **Hinweis:** Links, die mit http beginnen, werden auf https umgestellt.
 
 Wenn eine Website die Anfrage blockiert, du offline bist oder kein Zitat gefunden wird, wähle „Von Hand eingeben“.
 
@@ -58,7 +58,7 @@ Wenn eine Website die Anfrage blockiert, du offline bist oder kein Zitat gefunde
 3. Wähle Mezmorize oder CSV.
 4. Wähle „Teilen …“ (AirDrop, Nachrichten, Mail, Dateien) oder „In Datei sichern …“.
 
-> **Note:** Beide Dateien enthalten nur Zitat, Autor, Quelle und Tags, nicht deinen Fortschritt oder die Einstellung „Gedächtnismethode anwenden“. Eine CSV-Datei hat die Spalten quote, author, sourceTitle, sourceReference und tags. Sie lässt sich in Numbers und Excel öffnen und wieder in Mezmorize importieren.
+> **Hinweis:** Beide Dateien enthalten nur Zitat, Autor, Quelle und Tags, nicht deinen Fortschritt oder die Einstellung „Gedächtnismethode anwenden“. Eine CSV-Datei hat die Spalten quote, author, sourceTitle, sourceReference und tags. Sie lässt sich in Numbers und Excel öffnen und wieder in Mezmorize importieren.
 
 ## Aus einer Datei importieren
 

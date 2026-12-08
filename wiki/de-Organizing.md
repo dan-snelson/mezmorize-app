@@ -23,7 +23,7 @@
 - Um ein Tag bei allen Zitaten umzubenennen oder zu löschen, halte es in der Tag-Liste gedrückt (auf dem Mac: bei gedrückter Ctrl-Taste klicken). Auf iPhone und iPad kannst du es auch zur Seite streichen. Benennst du ein Tag wie eines um, das du schon verwendest, werden beide zusammengeführt. Das Löschen eines Tags löscht nie Zitate und fragt zuerst nach.
 - Archivierte Zitate behalten ihre Tags, werden aber nicht unter „Tags“ aufgeführt.
 
-> **Note:** Tags ändern nie den Plan.
+> **Hinweis:** Tags ändern nie den Plan.
 
 ## Favoriten
 
@@ -41,7 +41,7 @@
 - Die Taste „Teilen“ im Zitatdetail sendet Zitat, Autor und Quelle als reinen Text über das Teilen-Menü des Systems.
 - Wenn die Quelle einen Weblink hat, tippe (klicke auf dem Mac) auf die unterstrichene Quelle, um ihn im Browser zu öffnen.
 
-> **Note:** Teilen oder Öffnen eines Links ändert nie den Plan.
+> **Hinweis:** Teilen oder Öffnen eines Links ändert nie den Plan.
 
 ---
 

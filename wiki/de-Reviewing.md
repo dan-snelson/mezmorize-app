@@ -9,7 +9,7 @@
 2. Tippe auf „Wiederholt“. Die Taste erscheint nur, wenn das Zitat fällig ist.
 3. Mezmorize geht zum nächsten fälligen Zitat. Nach dem letzten schließt sich das Zitat (auf dem iPhone zurück zur Liste).
 
-> **Note:** Ein Zitat zu verlassen, ohne es als wiederholt zu markieren („Zurück“ auf dem iPhone oder ein anderes Zitat wählen), ändert nie den Plan.
+> **Hinweis:** Ein Zitat zu verlassen, ohne es als wiederholt zu markieren („Zurück“ auf dem iPhone oder ein anderes Zitat wählen), ändert nie den Plan.
 
 ## Die Wiederholungsleiste
 
@@ -27,14 +27,14 @@ Um „Gedächtnismethode anwenden“ zu finden, wähle „Bearbeiten“ (den Sti
 
 - Die Aufdecken-Taste wechselt zwischen vollem Text, nur Anfangsbuchstaben und ausgeblendet.
 
-> **Note:** Nur Anzeige. Der Plan ändert sich nie.
+> **Hinweis:** Nur Anzeige. Der Plan ändert sich nie.
 
 ## Vorheriges und nächstes Zitat
 
 - **Mac:** Nutze die Tasten < > oder ⌘[ und ⌘].
 - **iPhone und iPad:** Streiche nach links oder rechts.
 
-> **Note:** Das ändert nie den Plan.
+> **Hinweis:** Das ändert nie den Plan.
 
 ## Animationen
 

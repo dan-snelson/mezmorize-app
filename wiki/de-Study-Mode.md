@@ -22,7 +22,7 @@ Der Lernmodus hilft dir, ein Zitat Zeile für Zeile einzuprägen.
 
 - Beim Lernen wechselt die Aufdecken-Taste die Zeilen weiterhin zwischen vollem Text, Anfangsbuchstaben und ausgeblendet.
 
-> **Note:** Nichts wird gesichert. Der Lernmodus ändert nie deinen Fortschritt oder den Plan.
+> **Hinweis:** Nichts wird gesichert. Der Lernmodus ändert nie deinen Fortschritt oder den Plan.
 
 ---
 

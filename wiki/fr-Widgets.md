@@ -5,7 +5,7 @@ Ajoute un widget Mezmorize à ton écran d’accueil (iPhone, iPad) ou à ton bu
 - La citation est à réviser aujourd’hui. S’il n’y en a pas, c’est un favori, sinon n’importe laquelle. Elle change environ toutes les heures.
 - Les citations archivées n’apparaissent jamais.
 
-> **Note:** Les widgets affichent seulement. Ils ne changent jamais ta progression ni le programme.
+> **Remarque :** Les widgets affichent seulement. Ils ne changent jamais ta progression ni le programme.
 
 ---
 

@@ -19,7 +19,7 @@
 - Pour une citation archivée, un interrupteur Archiver la citation le remplace. Désactive-le et choisis OK pour désarchiver la citation.
 - Pendant la modification, tu peux aussi ajouter ou retirer des tags (voir Tags).
 
-> **Note:** Modifier le texte ne change jamais le programme.
+> **Remarque :** Modifier le texte ne change jamais le programme.
 
 ## Importer d’une page web
 
@@ -47,7 +47,7 @@ Tu peux aussi partager un fichier .csv ou .mezmorize avec Mezmorize, par exemple
 - **Publication sur X :** le texte complet, le nom de l’auteur et le lien. Pour X, Mezmorize demande cette seule publication au service d’intégration de X (publish.x.com) au lieu de la page. Une longue publication peut se terminer par « … », car X n’en partage que le début. Complète le texte dans le formulaire avant d’enregistrer.
 - **Autres pages :** importées au mieux.
 
-> **Note:** Les liens qui commencent par http passent en https.
+> **Remarque :** Les liens qui commencent par http passent en https.
 
 Si un site bloque la requête, si tu es hors ligne ou si aucune citation n’est trouvée, choisis Saisir à la main.
 
@@ -58,7 +58,7 @@ Si un site bloque la requête, si tu es hors ligne ou si aucune citation n’est
 3. Choisis Mezmorize ou CSV.
 4. Choisis Partager… (AirDrop, Messages, Mail, Fichiers) ou Enregistrer dans un fichier….
 
-> **Note:** Chaque fichier contient seulement la citation, l’auteur, la source et les tags, pas ta progression ni le réglage Appliquer la méthode de mémorisation. Un fichier CSV contient les colonnes quote, author, sourceTitle, sourceReference et tags. Il s’ouvre dans Numbers et Excel, et tu peux le réimporter dans Mezmorize.
+> **Remarque :** Chaque fichier contient seulement la citation, l’auteur, la source et les tags, pas ta progression ni le réglage Appliquer la méthode de mémorisation. Un fichier CSV contient les colonnes quote, author, sourceTitle, sourceReference et tags. Il s’ouvre dans Numbers et Excel, et tu peux le réimporter dans Mezmorize.
 
 ## Importer d’un fichier
 

@@ -19,7 +19,7 @@
 - En una cita archivada, un interruptor Archivar cita ocupa su lugar. Desactívalo y elige OK para desarchivar la cita.
 - Mientras editas también puedes añadir o quitar etiquetas (consulta Etiquetas).
 
-> **Note:** Cambiar el texto nunca cambia el plan.
+> **Nota:** Cambiar el texto nunca cambia el plan.
 
 ## Importar desde una página web
 
@@ -47,7 +47,7 @@ También puedes compartir un archivo .csv o .mezmorize con Mezmorize, por ejempl
 - **Publicación en X:** el texto completo, el nombre del autor y el enlace. Para las publicaciones de X, Mezmorize pide esa única publicación al servicio de inserción de X (publish.x.com) en lugar de la página. Una publicación larga puede terminar en “…” porque X solo comparte su primera parte. Completa el texto en el formulario antes de guardar.
 - **Otras páginas:** se importan lo mejor posible.
 
-> **Note:** Los enlaces que empiezan por http se cambian a https.
+> **Nota:** Los enlaces que empiezan por http se cambian a https.
 
 Si un sitio bloquea la solicitud, no tienes conexión o no se encuentra ninguna cita, elige Escribir a mano.
 
@@ -58,7 +58,7 @@ Si un sitio bloquea la solicitud, no tienes conexión o no se encuentra ninguna 
 3. Elige Mezmorize o CSV.
 4. Elige Compartir… (AirDrop, Mensajes, Mail, Archivos) o Guardar en archivo….
 
-> **Note:** Cada archivo contiene solo la cita, el autor, la fuente y las etiquetas, no tu progreso de repaso ni el ajuste Aplicar el método de memoria. Un archivo CSV tiene las columnas quote, author, sourceTitle, sourceReference y tags. Se abre en Numbers y Excel, y puedes volver a importarlo en Mezmorize.
+> **Nota:** Cada archivo contiene solo la cita, el autor, la fuente y las etiquetas, no tu progreso de repaso ni el ajuste Aplicar el método de memoria. Un archivo CSV tiene las columnas quote, author, sourceTitle, sourceReference y tags. Se abre en Numbers y Excel, y puedes volver a importarlo en Mezmorize.
 
 ## Importar desde un archivo
 

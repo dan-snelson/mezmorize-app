@@ -22,7 +22,7 @@ El modo de estudio te ayuda a memorizar una cita línea a línea.
 
 - Mientras estudias, el botón de mostrar sigue alternando las filas entre texto completo, primeras letras y ocultas.
 
-> **Note:** No se guarda nada. El modo de estudio nunca cambia tu progreso de repaso ni el plan.
+> **Nota:** No se guarda nada. El modo de estudio nunca cambia tu progreso de repaso ni el plan.
 
 ---
 

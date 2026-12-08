@@ -23,7 +23,7 @@
 - Pour renommer ou supprimer un tag sur toutes les citations, touche-le de façon prolongée dans la liste des tags (sur Mac, clique dessus en maintenant la touche Contrôle). Sur iPhone et iPad, tu peux aussi le balayer. Renommer un tag avec le nom d’un tag que tu utilises déjà fusionne les deux. Supprimer un tag ne supprime jamais de citations, et une confirmation est toujours demandée.
 - Les citations archivées gardent leurs tags, mais n’apparaissent pas dans Tags.
 
-> **Note:** Les tags ne changent jamais le programme.
+> **Remarque :** Les tags ne changent jamais le programme.
 
 ## Favoris
 
@@ -41,7 +41,7 @@
 - Le bouton Partager du détail envoie la citation, l’auteur et la source en texte brut via la feuille de partage du système.
 - Si la source a un lien web, touche (clique sur Mac) la source soulignée pour l’ouvrir dans ton navigateur.
 
-> **Note:** Partager ou ouvrir un lien ne change jamais le programme.
+> **Remarque :** Partager ou ouvrir un lien ne change jamais le programme.
 
 ---
 

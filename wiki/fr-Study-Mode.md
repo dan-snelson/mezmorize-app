@@ -22,7 +22,7 @@ Le mode Étude t’aide à mémoriser une citation ligne par ligne.
 
 - Pendant l’étude, le bouton d’affichage fait toujours alterner les lignes entre texte complet, premières lettres et masqué.
 
-> **Note:** Rien n’est enregistré. Le mode Étude ne change jamais ta progression ni le programme.
+> **Remarque :** Rien n’est enregistré. Le mode Étude ne change jamais ta progression ni le programme.
 
 ---
 

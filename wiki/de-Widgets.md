@@ -5,7 +5,7 @@ Füge dem Home-Bildschirm (iPhone, iPad) oder Schreibtisch (Mac) ein Mezmorize-W
 - Das Zitat ist heute fällig. Ist keines fällig, ist es ein Favorit, sonst ein beliebiges. Es wechselt etwa stündlich.
 - Archivierte Zitate erscheinen nie.
 
-> **Note:** Widgets zeigen nur an. Sie ändern nie deinen Fortschritt oder den Plan.
+> **Hinweis:** Widgets zeigen nur an. Sie ändern nie deinen Fortschritt oder den Plan.
 
 ---
 
