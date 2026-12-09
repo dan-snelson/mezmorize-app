@@ -1,0 +1,16 @@
+- Pour ouvrir Statistiques, choisis Aide → Statistiques sur un Mac, ou le menu … → Statistiques sur iPhone et iPad.
+- Statistiques affiche ta série de révisions, les révisions faites, les citations mémorisées, les révisions prévues dans les 7 prochains jours, les citations ajoutées ce mois-ci et cette année, et tes auteurs et tags principaux. Les citations archivées ne sont pas comptées.
+
+> **Remarque :** Ouvrir Statistiques ne change jamais le programme.
+
+## Série de révisions
+
+- Ta série compte les jours d’affilée où tu as terminé la révision du jour : plus rien à réviser, et au moins une citation marquée comme révisée ce jour-là.
+- Un jour sans rien à réviser n’allonge pas ta série et ne la casse pas. Un jour avec des citations à réviser que tu ne termines pas la casse.
+- Aujourd’hui ne casse jamais ta série avant la fin de la journée.
+- Les révisions sur l’Apple Watch comptent dès que Mezmorize s’ouvre à nouveau sur ton iPhone, iPad ou Mac.
+- Ta série se synchronise grâce à iCloud sur ton Mac, iPhone et iPad.
+
+---
+
+[Accueil](fr-Home) · *Traduction générée par IA, pas encore relue par une personne. Tu vois quelque chose à améliorer ? [Dis-le-nous](https://github.com/dan-snelson/mezmorize-app/discussions/67).*
