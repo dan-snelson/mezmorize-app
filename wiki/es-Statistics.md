@@ -1,0 +1,16 @@
+- Para abrir Estadísticas, elige Ayuda → Estadísticas en un Mac, o el menú … → Estadísticas en el iPhone y el iPad.
+- Estadísticas muestra tu racha de repasos, los repasos hechos, las citas memorizadas, los repasos pendientes de los próximos 7 días, las citas añadidas este mes y este año, y tus autores y etiquetas principales. Las citas archivadas no se cuentan.
+
+> **Nota:** Abrir Estadísticas nunca cambia el plan.
+
+## Racha de repasos
+
+- Tu racha cuenta los días seguidos en los que terminaste el repaso de hoy: nada pendiente y al menos una cita marcada como repasada ese día.
+- Un día sin nada pendiente ni suma a tu racha ni la rompe. Un día con citas pendientes que no terminas la rompe.
+- Hoy nunca rompe tu racha antes de que termine el día.
+- Los repasos en el Apple Watch cuentan en cuanto Mezmorize vuelve a abrirse en tu iPhone, iPad o Mac.
+- Tu racha se sincroniza mediante iCloud en tu Mac, iPhone y iPad.
+
+---
+
+[Inicio](es-Home) · *Traducción generada con IA y aún no revisada por una persona. ¿Ves algo que mejorar? [Cuéntanoslo](https://github.com/dan-snelson/mezmorize-app/discussions/67).*

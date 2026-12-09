@@ -12,6 +12,7 @@ Mezmorize aplica el método a citas dignas de recordar.
 - [Los cinco repasos](es-The-Five-Reviews)
 - [Añadir citas](es-Getting-Quotes-In)
 - [Repasar](es-Reviewing)
+- [Estadísticas](es-Statistics)
 - [Modo de estudio](es-Study-Mode)
 - [Widgets](es-Widgets)
 - [Organizar](es-Organizing)

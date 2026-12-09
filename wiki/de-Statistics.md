@@ -1,0 +1,16 @@
+- Um die Statistik zu öffnen, wähle auf dem Mac Hilfe → Statistik oder auf iPhone und iPad das Menü … → Statistik.
+- Die Statistik zeigt deine Wiederholungsserie, erledigte Wiederholungen, eingeprägte Zitate, die fälligen Wiederholungen der nächsten 7 Tage, die diesen Monat und dieses Jahr hinzugefügten Zitate sowie deine häufigsten Autoren und Tags. Archivierte Zitate werden nicht gezählt.
+
+> **Hinweis:** Das Öffnen der Statistik ändert den Plan nie.
+
+## Wiederholungsserie
+
+- Deine Serie zählt die Tage in Folge, an denen du die heutige Wiederholung abgeschlossen hast: nichts mehr zu wiederholen und mindestens ein Zitat an diesem Tag als wiederholt markiert.
+- Ein Tag ohne fällige Zitate verlängert deine Serie nicht und unterbricht sie nicht. Ein Tag mit fälligen Zitaten, den du nicht abschließt, unterbricht sie.
+- Der heutige Tag unterbricht deine Serie nie, bevor er vorbei ist.
+- Wiederholungen auf der Apple Watch zählen, sobald Mezmorize das nächste Mal auf deinem iPhone, iPad oder Mac läuft.
+- Deine Serie wird über iCloud auf Mac, iPhone und iPad synchronisiert.
+
+---
+
+[Startseite](de-Home) · *KI-Übersetzung, noch von keinem Menschen geprüft. Siehst du etwas, das besser geht? [Sag es uns](https://github.com/dan-snelson/mezmorize-app/discussions/67).*

@@ -3,6 +3,7 @@
 - [The five reviews](The-Five-Reviews)
 - [Getting quotes in](Getting-Quotes-In)
 - [Reviewing](Reviewing)
+- [Statistics](Statistics)
 - [Study Mode](Study-Mode)
 - [Widgets](Widgets)
 - [Organizing](Organizing)

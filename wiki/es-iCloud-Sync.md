@@ -1,5 +1,5 @@
 - Tus citas se sincronizan mediante tu cuenta privada de iCloud en tu Mac, iPhone, iPad y Apple Watch.
-- Las Celebraciones y la fuente de Presentación de citas también se sincronizan. El tamaño del texto y los ajustes de Recordatorios y Privacidad se quedan en cada dispositivo.
+- Las Celebraciones, la fuente de Presentación de citas y tu racha de repasos también se sincronizan. El tamaño del texto y los ajustes de Recordatorios y Privacidad se quedan en cada dispositivo.
 - Ajustes → iCloud muestra si iCloud está disponible en este dispositivo y, si no, por qué.
 - Cuando iCloud no está disponible, las citas se quedan en este dispositivo y se sincronizan cuando lo está.
 
