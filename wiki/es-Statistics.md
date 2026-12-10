@@ -4,15 +4,17 @@
 - Memorizada cuenta las citas que terminaron los cinco repasos, de las citas con Aplicar el método de memoria activado más las citas completadas.
 - Próximos 7 días muestra cuántas citas están pendientes cada día. Hoy incluye las citas atrasadas. Solo se cuentan las citas no archivadas con Aplicar el método de memoria activado.
 - Últimos 7 días muestra cuántas sesiones del modo de estudio hiciste cada día, en tu Mac, iPhone y iPad. Una sesión cuenta cuando el modo de estudio lleva 5 segundos activado.
+- Las citas importadas de un archivo cuentan como añadidas el día en que está programado su primer repaso, así que una importación grande puede contarse a lo largo de varios días.
 
 > **Nota:** Abrir Estadísticas nunca cambia el plan.
 
 ## Racha de repasos
 
 - Tu racha cuenta los días seguidos en los que terminaste el repaso de hoy: nada pendiente y al menos una cita marcada como repasada ese día.
+- Una cita marcada como repasada sigue contando para ese día aunque después la archives o desactives su método.
 - Un día sin nada pendiente ni suma a tu racha ni la rompe. Un día con citas pendientes que no terminas la rompe.
 - Hoy nunca rompe tu racha antes de que termine el día.
-- Los repasos en el Apple Watch cuentan en cuanto Mezmorize vuelve a abrirse en tu iPhone, iPad o Mac.
+- Los repasos en el Apple Watch cuentan en cuanto Mezmorize vuelve a sincronizarse en tu iPhone, iPad o Mac.
 - Tu racha se sincroniza mediante iCloud en tu Mac, iPhone y iPad.
 
 ---

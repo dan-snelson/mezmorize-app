@@ -4,15 +4,17 @@
 - „Eingeprägt“ zählt Zitate, die alle fünf Wiederholungen abgeschlossen haben, von den Zitaten mit eingeschaltetem „Gedächtnismethode anwenden“ plus den abgeschlossenen Zitaten.
 - „Nächste 7 Tage“ zeigt, wie viele Zitate an jedem Tag fällig sind. Heute enthält überfällige Zitate. Gezählt werden nur nicht archivierte Zitate mit eingeschaltetem „Gedächtnismethode anwenden“.
 - „Letzte 7 Tage“ zeigt, wie viele Lerneinheiten im Lernmodus du an jedem Tag hattest, auf Mac, iPhone und iPad. Eine Lerneinheit zählt, sobald der Lernmodus 5 Sekunden lang an ist.
+- Aus einer Datei importierte Zitate gelten als an dem Tag hinzugefügt, an dem ihre erste Wiederholung geplant ist. Ein großer Import kann daher über mehrere Tage gezählt werden.
 
 > **Hinweis:** Das Öffnen der Statistik ändert den Plan nie.
 
 ## Wiederholungsserie
 
 - Deine Serie zählt die Tage in Folge, an denen du die heutige Wiederholung abgeschlossen hast: nichts mehr zu wiederholen und mindestens ein Zitat an diesem Tag als wiederholt markiert.
+- Ein als wiederholt markiertes Zitat zählt für diesen Tag weiter, auch wenn du es danach archivierst oder seine Methode ausschaltest.
 - Ein Tag ohne fällige Zitate verlängert deine Serie nicht und unterbricht sie nicht. Ein Tag mit fälligen Zitaten, den du nicht abschließt, unterbricht sie.
 - Der heutige Tag unterbricht deine Serie nie, bevor er vorbei ist.
-- Wiederholungen auf der Apple Watch zählen, sobald Mezmorize das nächste Mal auf deinem iPhone, iPad oder Mac läuft.
+- Wiederholungen auf der Apple Watch zählen, sobald Mezmorize das nächste Mal auf deinem iPhone, iPad oder Mac synchronisiert.
 - Deine Serie wird über iCloud auf Mac, iPhone und iPad synchronisiert.
 
 ---

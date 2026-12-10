@@ -4,15 +4,17 @@
 - Mémorisée compte les citations qui ont terminé les cinq révisions, sur les citations avec Appliquer la méthode de mémorisation activé plus les citations terminées.
 - 7 prochains jours indique combien de citations sont à réviser chaque jour. Aujourd’hui inclut les citations en retard. Seules les citations non archivées avec Appliquer la méthode de mémorisation activé sont comptées.
 - 7 derniers jours indique combien de séances en mode Étude tu as faites chaque jour, sur ton Mac, iPhone et iPad. Une séance compte dès que le mode Étude est activé depuis 5 secondes.
+- Les citations importées depuis un fichier comptent comme ajoutées le jour où leur première révision est prévue : une grande importation peut donc être comptée sur plusieurs jours.
 
 > **Remarque :** Ouvrir Statistiques ne change jamais le programme.
 
 ## Série de révisions
 
 - Ta série compte les jours d’affilée où tu as terminé la révision du jour : plus rien à réviser, et au moins une citation marquée comme révisée ce jour-là.
+- Une citation marquée comme révisée compte toujours pour ce jour-là, même si tu l’archives ou désactives sa méthode ensuite.
 - Un jour sans rien à réviser n’allonge pas ta série et ne la casse pas. Un jour avec des citations à réviser que tu ne termines pas la casse.
 - Aujourd’hui ne casse jamais ta série avant la fin de la journée.
-- Les révisions sur l’Apple Watch comptent dès que Mezmorize s’ouvre à nouveau sur ton iPhone, iPad ou Mac.
+- Les révisions sur l’Apple Watch comptent dès que Mezmorize se synchronise à nouveau sur ton iPhone, iPad ou Mac.
 - Ta série se synchronise grâce à iCloud sur ton Mac, iPhone et iPad.
 
 ---

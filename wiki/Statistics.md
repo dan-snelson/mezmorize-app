@@ -4,6 +4,7 @@
 - Memorized counts quotes that finished all five reviews, out of quotes with Applies Memory Method on plus Completed quotes.
 - Next 7 Days shows how many quotes are due each day. Today includes overdue quotes. Only quotes with Applies Memory Method on that are not archived are counted.
 - Past 7 Days shows how many Study Mode sessions you had each day, on your Mac, iPhone, and iPad. A session counts once Study Mode has been on for 5 seconds.
+- Quotes imported from a file count as added on the day their first review is scheduled, so a large import can be counted over several days.
 
 > **Note:** Opening Statistics never changes the schedule.
 
@@ -13,5 +14,5 @@
 - A quote marked reviewed still counts for that day if you archive it or turn off its method afterward.
 - A day with nothing due neither adds to your streak nor breaks it. A day with quotes due that you don’t finish breaks it.
 - Today never breaks your streak before the day is over.
-- Reviews on Apple Watch count once Mezmorize next runs on your iPhone, iPad, or Mac.
+- Reviews on Apple Watch count once Mezmorize next syncs on your iPhone, iPad, or Mac.
 - Your streak syncs through iCloud across your Mac, iPhone, and iPad.
