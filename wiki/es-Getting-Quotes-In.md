@@ -6,7 +6,7 @@
 
 - Aplicar el método de memoria está activado de forma predeterminada, y el primer repaso es hoy.
 - Desactívalo en las citas que ya sepas. Se quedan en tu colección (Solo colección) y nunca aparecen en Hoy.
-- Si tu colección está vacía, elige Añadir citas iniciales para añadir dos citas de ejemplo que toca repasar hoy, para que pruebes un repaso enseguida. Con una colección vacía, los mosaicos Todas y Hoy muestran un 2 gris claro, una vista previa de las dos citas iniciales.
+- Si tu colección está vacía, elige Añadir citas iniciales para añadir tres citas de ejemplo que toca repasar hoy, para que pruebes un repaso enseguida. Con una colección vacía, los mosaicos Todas y Hoy muestran un 3 gris claro, una vista previa de las tres citas iniciales.
 
 ## Editar una cita
 

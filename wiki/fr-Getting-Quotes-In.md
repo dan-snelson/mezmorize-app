@@ -6,7 +6,7 @@
 
 - Appliquer la méthode de mémorisation est activé par défaut, et la première révision a lieu aujourd’hui.
 - Désactive-la pour les citations que tu connais déjà. Elles restent dans ta collection (Collection seule) et n’apparaissent jamais dans Aujourd’hui.
-- Si ta collection est vide, choisis Ajouter des citations de départ pour ajouter deux exemples à réviser aujourd’hui et essayer tout de suite une révision. Dans une collection vide, les tuiles Toutes et Aujourd’hui affichent un 2 gris clair, un aperçu des deux citations de départ.
+- Si ta collection est vide, choisis Ajouter des citations de départ pour ajouter trois exemples à réviser aujourd’hui et essayer tout de suite une révision. Dans une collection vide, les tuiles Toutes et Aujourd’hui affichent un 3 gris clair, un aperçu des trois citations de départ.
 
 ## Modifier une citation
 
