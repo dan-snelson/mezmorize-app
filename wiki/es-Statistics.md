@@ -1,5 +1,6 @@
 - Para abrir Estadísticas, elige Ayuda → Estadísticas en un Mac, o el menú … → Estadísticas en el iPhone y el iPad.
-- Estadísticas muestra tu racha de repasos, los repasos completados, las citas memorizadas, los repasos pendientes de los próximos 7 días, las citas añadidas este mes y este año, y tus autores y etiquetas principales. Las citas archivadas no se cuentan, salvo en tu racha.
+- Estadísticas muestra tu racha de repasos, tu progreso, los repasos completados, las citas memorizadas, los repasos pendientes de los próximos 7 días, las citas añadidas este mes y este año, y tus autores y etiquetas principales. Las citas archivadas no se cuentan, salvo en tu racha.
+- El progreso es la parte de los repasos que has completado: cada cita necesita cinco, así que cada vez que tocas Repasada avanza. Cuenta las citas con Aplicar el método de memoria activado, las citas completadas y las citas con esa opción desactivada que se repasaron al menos una vez. Llega al 100 % cuando todas están completadas.
 
 > **Nota:** Abrir Estadísticas nunca cambia el plan.
 
