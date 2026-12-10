@@ -22,4 +22,4 @@ Study Mode helps you memorize a quote line by line.
 
 - While you study, the reveal button still switches the rows between full text, first letters only, and hidden.
 
-> **Note:** Nothing is saved. Study Mode never changes your review progress or the schedule.
+> **Note:** Statistics counts a session once Study Mode has been on for 5 seconds. Nothing else is saved, and Study Mode never changes your review progress or the schedule.
