@@ -7,6 +7,7 @@
 ## Review streak
 
 - Your streak counts the days in a row you finished Today’s Review: nothing left to review, and at least one quote marked reviewed that day.
+- A quote marked reviewed still counts for that day if you archive it or turn off its method afterward.
 - A day with nothing due neither adds to your streak nor breaks it. A day with quotes due that you don’t finish breaks it.
 - Today never breaks your streak before the day is over.
 - Reviews on Apple Watch count once Mezmorize next runs on your iPhone, iPad, or Mac.
