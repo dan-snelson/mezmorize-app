@@ -1,5 +1,5 @@
 - Um die Statistik zu öffnen, wähle auf dem Mac Hilfe → Statistik oder auf iPhone und iPad das Menü … → Statistik.
-- Die Statistik zeigt deine Wiederholungsserie, erledigte Wiederholungen, eingeprägte Zitate, die fälligen Wiederholungen der nächsten 7 Tage, die diesen Monat und dieses Jahr hinzugefügten Zitate sowie deine häufigsten Autoren und Tags. Archivierte Zitate werden nicht gezählt.
+- Die Statistik zeigt deine Wiederholungsserie, abgeschlossene Wiederholungen, eingeprägte Zitate, die fälligen Wiederholungen der nächsten 7 Tage, die diesen Monat und dieses Jahr hinzugefügten Zitate sowie deine häufigsten Autoren und Tags. Archivierte Zitate werden nicht gezählt, außer in deiner Serie.
 
 > **Hinweis:** Das Öffnen der Statistik ändert den Plan nie.
 
