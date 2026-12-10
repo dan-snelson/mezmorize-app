@@ -1,6 +1,7 @@
 - To open Statistics, choose Help → Statistics on a Mac, or the … menu → Statistics on iPhone and iPad.
-- Statistics shows your review streak, your progress, reviews completed, quotes memorized, reviews due in the next 7 days, quotes added this month and this year, and your top authors and tags. Archived quotes are left out of all but your streak.
+- Statistics shows your review streak, your progress, reviews completed, quotes memorized, reviews due in the next 7 days, Study Mode sessions in the past 7 days, quotes added this month and this year, and your top authors and tags. Archived quotes are left out of all but your streak and Study Mode sessions.
 - Progress is the share of reviews you have completed: each quote needs five, so every Mark Reviewed moves it forward. It counts quotes with Applies Memory Method on, Completed quotes, and quotes with it turned off that were reviewed at least once. It reaches 100% when every one of them is Completed.
+- Past 7 Days shows how many Study Mode sessions you had each day, on your Mac, iPhone, and iPad. A session counts once Study Mode has been on for 5 seconds.
 
 > **Note:** Opening Statistics never changes the schedule.
 
