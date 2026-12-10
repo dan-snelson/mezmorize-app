@@ -46,11 +46,14 @@ body:
       options:
         - Review experience
         - Scheduling
+        - Statistics
         - Import sources
         - Organization (tiles, search, sort)
+        - Tags
         - Sharing
         - Platforms
         - Notifications
+        - Widgets
         - Apple Watch
         - Other
     validations:
