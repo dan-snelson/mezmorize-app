@@ -1,5 +1,5 @@
 - To open Statistics, choose Help → Statistics on a Mac, or the … menu → Statistics on iPhone and iPad.
-- Statistics shows your review streak, reviews done, quotes memorized, reviews due in the next 7 days, quotes added this month and this year, and your top authors and tags. Archived quotes are left out.
+- Statistics shows your review streak, reviews completed, quotes memorized, reviews due in the next 7 days, quotes added this month and this year, and your top authors and tags. Archived quotes are left out of all but your streak.
 
 > **Note:** Opening Statistics never changes the schedule.
 
