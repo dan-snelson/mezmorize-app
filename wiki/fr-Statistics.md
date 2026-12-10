@@ -1,5 +1,6 @@
 - Pour ouvrir Statistiques, choisis Aide → Statistiques sur un Mac, ou le menu … → Statistiques sur iPhone et iPad.
-- Statistiques affiche ta série de révisions, les révisions terminées, les citations mémorisées, les révisions prévues dans les 7 prochains jours, les citations ajoutées ce mois-ci et cette année, et tes auteurs et tags principaux. Les citations archivées ne sont pas comptées, sauf dans ta série.
+- Statistiques affiche ta série de révisions, ta progression, les révisions terminées, les citations mémorisées, les révisions prévues dans les 7 prochains jours, les citations ajoutées ce mois-ci et cette année, et tes auteurs et tags principaux. Les citations archivées ne sont pas comptées, sauf dans ta série.
+- La progression est la part des révisions que tu as terminées : chaque citation en demande cinq, donc chaque appui sur Révisée la fait avancer. Elle compte les citations avec Appliquer la méthode de mémorisation activé, les citations terminées et celles où ce réglage est désactivé qui ont été révisées au moins une fois. Elle atteint 100 % quand toutes sont terminées.
 
 > **Remarque :** Ouvrir Statistiques ne change jamais le programme.
 

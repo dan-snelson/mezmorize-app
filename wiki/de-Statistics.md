@@ -1,5 +1,6 @@
 - Um die Statistik zu öffnen, wähle auf dem Mac Hilfe → Statistik oder auf iPhone und iPad das Menü … → Statistik.
-- Die Statistik zeigt deine Wiederholungsserie, abgeschlossene Wiederholungen, eingeprägte Zitate, die fälligen Wiederholungen der nächsten 7 Tage, die diesen Monat und dieses Jahr hinzugefügten Zitate sowie deine häufigsten Autoren und Tags. Archivierte Zitate werden nicht gezählt, außer in deiner Serie.
+- Die Statistik zeigt deine Wiederholungsserie, deinen Fortschritt, abgeschlossene Wiederholungen, eingeprägte Zitate, die fälligen Wiederholungen der nächsten 7 Tage, die diesen Monat und dieses Jahr hinzugefügten Zitate sowie deine häufigsten Autoren und Tags. Archivierte Zitate werden nicht gezählt, außer in deiner Serie.
+- Der Fortschritt ist der Anteil der Wiederholungen, die du abgeschlossen hast: Jedes Zitat braucht fünf, also bringt ihn jeder Tipp auf „Wiederholt“ ein Stück voran. Er zählt Zitate mit eingeschaltetem „Gedächtnismethode anwenden“, abgeschlossene Zitate und Zitate, bei denen es ausgeschaltet ist und die mindestens einmal wiederholt wurden. Er erreicht 100 %, wenn alle davon abgeschlossen sind.
 
 > **Hinweis:** Das Öffnen der Statistik ändert den Plan nie.
 
