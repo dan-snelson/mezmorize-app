@@ -1,6 +1,8 @@
 - Para abrir Estadísticas, elige Ayuda → Estadísticas en un Mac, o el menú … → Estadísticas en el iPhone y el iPad.
 - Estadísticas muestra tu racha de repasos, tu progreso, los repasos completados, las citas memorizadas, los repasos pendientes de los próximos 7 días, las sesiones del modo de estudio de los últimos 7 días, las citas añadidas este mes y este año, y tus autores y etiquetas principales. Las citas archivadas no se cuentan, salvo en tu racha y en las sesiones de estudio.
 - El progreso es la parte de los repasos que has completado: cada cita necesita cinco, así que cada vez que tocas Repasada avanza. Cuenta las citas con Aplicar el método de memoria activado, las citas completadas y las citas con esa opción desactivada que se repasaron al menos una vez. Llega al 100 % cuando todas están completadas.
+- Memorizada cuenta las citas que terminaron los cinco repasos, de las citas con Aplicar el método de memoria activado más las citas completadas.
+- Próximos 7 días muestra cuántas citas están pendientes cada día. Hoy incluye las citas atrasadas. Solo se cuentan las citas no archivadas con Aplicar el método de memoria activado.
 - Últimos 7 días muestra cuántas sesiones del modo de estudio hiciste cada día, en tu Mac, iPhone y iPad. Una sesión cuenta cuando el modo de estudio lleva 5 segundos activado.
 
 > **Nota:** Abrir Estadísticas nunca cambia el plan.
