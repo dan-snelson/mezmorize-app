@@ -1,0 +1,257 @@
+{
+  "exportedAt": "2026-12-16T19:05:45Z",
+  "format": "us.snelson.mezmorize.quotes",
+  "version": 1,
+  "quotes": [
+    {
+      "author": "",
+      "quote": "Ye are the light of the world. Let your light so shine.",
+      "sourceReference": "Matthew 5:14–16\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=eng&id=p14-p16#p14-p16",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "example",
+        "discipleship"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+      "sourceReference": "Matthew 11:28–30\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/matt/11?lang=eng&id=p28-p30#p28-p30",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "Jesus Christ",
+        "comfort"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "Thou art the Christ, the Son of the living God. Upon this rock I will build my church.",
+      "sourceReference": "Matthew 16:15–19\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/matt/16?lang=eng&id=p15-p19#p15-p19",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "Jesus Christ",
+        "church",
+        "revelation"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "Thou shalt love the Lord thy God... and thy neighbour as thyself.",
+      "sourceReference": "Matthew 22:36–39\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/matt/22?lang=eng&id=p36-p39#p36-p39",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "love",
+        "commandments"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "Go ye therefore, and teach all nations... baptizing them.",
+      "sourceReference": "Matthew 28:19–20\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/matt/28?lang=eng&id=p19-p20#p19-p20",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "missionary work",
+        "baptism"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "A spirit hath not flesh and bones, as ye see me have.",
+      "sourceReference": "Luke 24:36–39\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/luke/24?lang=eng&id=p36-p39#p36-p39",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "resurrection",
+        "Jesus Christ"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God.",
+      "sourceReference": "John 3:5\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/john/3?lang=eng&id=p5#p5",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "baptism",
+        "Holy Ghost"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "I am the way, the truth, and the life.",
+      "sourceReference": "John 14:6\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/john/14?lang=eng&id=p6#p6",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "Jesus Christ",
+        "truth"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "If ye love me, keep my commandments.",
+      "sourceReference": "John 14:15\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/john/14?lang=eng&id=p15#p15",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "obedience",
+        "love"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "This is life eternal, that they might know thee the only true God, and Jesus Christ.",
+      "sourceReference": "John 17:3\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/john/17?lang=eng&id=p3#p3",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "eternal life",
+        "Jesus Christ"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "Repent, and be baptized every one of you in the name of Jesus Christ.",
+      "sourceReference": "Acts 2:36–38\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=eng&id=p36-p38#p36-p38",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "repentance",
+        "baptism"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "The times of restitution of all things.",
+      "sourceReference": "Acts 3:19–21\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/acts/3?lang=eng&id=p19-p21#p19-p21",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "restoration"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "Your body is the temple of the Holy Ghost.",
+      "sourceReference": "1 Corinthians 6:19–20\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/6?lang=eng&id=p19-p20#p19-p20",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "Holy Ghost",
+        "body"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "As in Adam all die, even so in Christ shall all be made alive.",
+      "sourceReference": "1 Corinthians 15:20–22\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/15?lang=eng&id=p20-p22#p20-p22",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "resurrection",
+        "Jesus Christ"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "There is a natural body, and there is a spiritual body.",
+      "sourceReference": "1 Corinthians 15:40–42\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/15?lang=eng&id=p40-p42#p40-p42",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "resurrection",
+        "eternal life"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "The fruit of the Spirit is love, joy, peace...",
+      "sourceReference": "Galatians 5:22–23\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/gal/5?lang=eng&id=p22-p23#p22-p23",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "Holy Ghost",
+        "spiritual gifts",
+        "love"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "He gave some, apostles; and some, prophets; and some, evangelists...",
+      "sourceReference": "Ephesians 4:11–14\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/eph/4?lang=eng&id=p11-p14#p11-p14",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "church organization",
+        "priesthood",
+        "service"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "I can do all things through Christ which strengtheneth me.",
+      "sourceReference": "Philippians 4:13\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/philip/4?lang=eng&id=p13#p13",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "Jesus Christ",
+        "strength"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "The day of Christ is at hand.",
+      "sourceReference": "2 Thessalonians 2:1–3\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/2-thes/2?lang=eng&id=p1-p3#p1-p3",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "Second Coming"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "All scripture is given by inspiration of God.",
+      "sourceReference": "2 Timothy 3:15–17\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/2-tim/3?lang=eng&id=p15-p17#p15-p17",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "scripture",
+        "inspiration"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "We have had fathers of our flesh... and be in subjection unto the Father of spirits.",
+      "sourceReference": "Hebrews 12:9\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/heb/12?lang=eng&id=p9#p9",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "Godhead"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "If any of you lack wisdom, let him ask of God.",
+      "sourceReference": "James 1:5–6\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/james/1?lang=eng&id=p5-p6#p5-p6",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "prayer",
+        "revelation",
+        "wisdom"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "Faith without works is dead.",
+      "sourceReference": "James 2:17–18\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/james/2?lang=eng&id=p17-p18#p17-p18",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "faith",
+        "works"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "The gospel was preached also to them that are dead.",
+      "sourceReference": "1 Peter 4:6\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/1-pet/4?lang=eng&id=p6#p6",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "salvation for the dead"
+      ]
+    },
+    {
+      "author": "",
+      "quote": "The books were opened... and the dead were judged.",
+      "sourceReference": "Revelation 20:12\nhttps://www.churchofjesuschrist.org/study/scriptures/nt/rev/20?lang=eng&id=p12#p12",
+      "sourceTitle": "New Testament",
+      "tags": [
+        "judgment",
+        "resurrection"
+      ]
+    }
+  ]
+}
