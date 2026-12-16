@@ -63,15 +63,22 @@ body:
       options:
         - Today's Review
         - Mark Reviewed and scheduling
+        - Statistics and streak
         - Capture and edit
         - Import Quote from URL
+        - Share sheet import
         - Tile sidebar, search, and sort
+        - Tags
         - Reveal (Full, First Letters, Hidden)
+        - Study Mode
         - Share Quote
         - Archive and delete
         - Reminders and notifications
-        - Export and import (.mezmorize files)
+        - Export and import (.mezmorize and CSV files)
         - Settings, Quote Display, and celebrations
+        - iCloud Sync
+        - Telemetry
+        - Widgets
         - Apple Watch
         - Help
         - Other / not sure

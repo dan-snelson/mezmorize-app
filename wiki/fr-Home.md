@@ -12,6 +12,7 @@ Mezmorize applique la méthode aux citations mémorables.
 - [Les cinq révisions](fr-The-Five-Reviews)
 - [Ajouter des citations](fr-Getting-Quotes-In)
 - [Réviser](fr-Reviewing)
+- [Statistiques](fr-Statistics)
 - [Mode Étude](fr-Study-Mode)
 - [Widgets](fr-Widgets)
 - [Organiser](fr-Organizing)

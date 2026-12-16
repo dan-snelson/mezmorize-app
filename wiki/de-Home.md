@@ -12,6 +12,7 @@ Mezmorize wendet die Methode auf merkenswerte Zitate an.
 - [Die fünf Wiederholungen](de-The-Five-Reviews)
 - [Zitate hinzufügen](de-Getting-Quotes-In)
 - [Wiederholen](de-Reviewing)
+- [Statistik](de-Statistics)
 - [Lernmodus](de-Study-Mode)
 - [Widgets](de-Widgets)
 - [Ordnen](de-Organizing)

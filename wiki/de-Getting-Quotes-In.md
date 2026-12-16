@@ -6,7 +6,7 @@
 
 - „Gedächtnismethode anwenden“ ist standardmäßig eingeschaltet, und die erste Wiederholung ist heute.
 - Schalte sie bei Zitaten aus, die du schon kannst. Sie bleiben in deiner Sammlung („Nur Sammlung“) und erscheinen nie in „Heute“.
-- Wenn deine Sammlung leer ist, wähle „Startzitate hinzufügen“, um zwei heute fällige Beispielzitate hinzuzufügen und gleich eine Wiederholung auszuprobieren. Bei leerer Sammlung zeigen die Kacheln „Alle“ und „Heute“ eine hellgraue 2 als Vorschau auf die zwei Startzitate.
+- Wenn deine Sammlung leer ist, wähle „Startzitate hinzufügen“, um drei heute fällige Beispielzitate hinzuzufügen und gleich eine Wiederholung auszuprobieren. Bei leerer Sammlung zeigen die Kacheln „Alle“ und „Heute“ eine hellgraue 3 als Vorschau auf die drei Startzitate.
 
 ## Ein Zitat bearbeiten
 

@@ -6,7 +6,7 @@
 
 - Applies Memory Method is on by default, and the first review is today.
 - Turn it off for quotes you already know. They stay in your collection (Collection Only) and never appear in Today.
-- When your collection is empty, choose Add Starter Quotes to add two sample quotes that are due today, so you can try a review right away. On an empty collection, the All and Today tiles show a light gray 2, a preview of the two starter quotes.
+- When your collection is empty, choose Add Starter Quotes to add three sample quotes that are due today, so you can try a review right away. On an empty collection, the All and Today tiles show a light gray 3, a preview of the three starter quotes.
 
 ## Edit a quote
 
