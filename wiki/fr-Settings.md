@@ -4,6 +4,7 @@
 - Après l’enregistrement de ta première citation, l’app demande l’autorisation.
 - Change l’heure, désactive l’aperçu ou désactive les rappels dans Réglages (⌘, sur Mac ; menu … → Réglages sur iPhone et iPad).
 - Toucher un rappel ouvre Aujourd’hui, et la pastille de l’icône indique le nombre de citations à réviser.
+- Les révisions sur un autre appareil mettent à jour la pastille de l’icône et les widgets quand iCloud se synchronise en arrière-plan. Cela peut être retardé ou ne pas se faire, et ouvrir Mezmorize les met toujours à jour.
 - Les rappels restent sur ton appareil.
 
 ## Noter Mezmorize

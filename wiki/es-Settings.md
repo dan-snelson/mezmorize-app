@@ -4,6 +4,7 @@
 - Tras guardar tu primera cita, pide permiso.
 - Cambia la hora, desactiva la vista previa de la cita o desactiva los recordatorios en Ajustes (⌘, en un Mac; menú … → Ajustes en iPhone y iPad).
 - Al tocar un recordatorio se abre Hoy, y el globo del icono de la app muestra cuántas citas tocan.
+- Los repasos en otro dispositivo actualizan el globo del icono de la app y los widgets cuando iCloud se sincroniza en segundo plano. Puede tardar o no ocurrir, y abrir Mezmorize siempre los actualiza.
 - Los recordatorios son locales de tu dispositivo.
 
 ## Valorar Mezmorize

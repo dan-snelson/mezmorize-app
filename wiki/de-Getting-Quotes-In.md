@@ -4,7 +4,7 @@
 2. Gib das Zitat und den Autor ein. Die Quelle ist optional.
 3. Sichere.
 
-- „Gedächtnismethode anwenden“ ist standardmäßig eingeschaltet, und die erste Wiederholung ist heute.
+- „Gedächtnismethode anwenden“ ist standardmäßig eingeschaltet. Die erste Wiederholung ist heute und noch einmal am Tag, nachdem du sie zum ersten Mal machst.
 - Schalte sie bei Zitaten aus, die du schon kannst. Sie bleiben in deiner Sammlung („Nur Sammlung“) und erscheinen nie in „Heute“.
 - Wenn deine Sammlung leer ist, wähle „Startzitate hinzufügen“, um drei heute fällige Beispielzitate hinzuzufügen und gleich eine Wiederholung auszuprobieren. Bei leerer Sammlung zeigen die Kacheln „Alle“ und „Heute“ eine hellgraue 3 als Vorschau auf die drei Startzitate.
 

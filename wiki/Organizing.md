@@ -1,7 +1,7 @@
 ## Tiles
 
 - The tiles are Favorites, Today, Tags, one per stage (Tomorrow, Next Week, Next Month, Next Quarter, Next Year), Completed, All, Collection Only, and Archived.
-- Tomorrow lists first reviews due tomorrow. Each other stage tile lists the quotes waiting for that review.
+- Tomorrow lists first reviews due tomorrow, including quotes you first reviewed today. Each other stage tile lists the quotes waiting for that review.
 - A first review due today or overdue is in Today. One due later, such as a later day of a file import, is in All until the day before.
 - Each row shows the quote and one source line: the author, else the reference, else the title.
 - On iPad and Mac, the sidebar button switches the tiles from full, to narrow (icon and count only), to hidden. Each device remembers your choice. On Mac, rest the pointer on a narrow tile to see its name.
@@ -38,7 +38,7 @@
 
 ## Share
 
-- The Share button in the quote detail sends the quote, author, and source as plain text through the system share sheet.
+- The Share button in the quote detail sends the quote, author, and source as text, plus a .mezmorize file of the quote and its tags, through the system share sheet. Anyone with Mezmorize can open the file to import the quote.
 - When the source has a web link, tap (click on a Mac) the underlined source to open it in your browser.
 
 > **Note:** Sharing or opening a link never changes the schedule.

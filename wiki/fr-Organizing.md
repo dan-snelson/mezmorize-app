@@ -1,7 +1,7 @@
 ## Tuiles
 
 - Les tuiles sont Favoris, Aujourd’hui, Tags, une par étape (Demain, Semaine prochaine, Mois prochain, Trimestre prochain, Année prochaine), Terminées, Toutes, Collection seule et Archivées.
-- Demain affiche les premières révisions de demain. Chaque autre tuile d’étape affiche les citations en attente de cette révision.
+- Demain affiche les premières révisions de demain, y compris les citations que tu as révisées pour la première fois aujourd’hui. Chaque autre tuile d’étape affiche les citations en attente de cette révision.
 - Une première révision du jour ou en retard est dans Aujourd’hui. Une révision plus tardive, par exemple après l’importation d’un fichier, est dans Toutes jusqu’à la veille.
 - Chaque ligne affiche la citation et une ligne de source : l’auteur, sinon la référence, sinon le titre.
 - Sur iPad et Mac, le bouton de la barre latérale fait passer les tuiles de complètes à étroites (icône et nombre seulement), puis masquées. Chaque appareil se souvient de ton choix. Sur Mac, laisse le pointeur sur une tuile étroite pour voir son nom.
@@ -38,7 +38,7 @@
 
 ## Partager
 
-- Le bouton Partager du détail envoie la citation, l’auteur et la source en texte brut via la feuille de partage du système.
+- Le bouton Partager du détail envoie la citation, l’auteur et la source en texte, avec un fichier .mezmorize contenant la citation et ses tags, via la feuille de partage du système. Toute personne qui a Mezmorize peut ouvrir le fichier pour importer la citation.
 - Si la source a un lien web, touche (clique sur Mac) la source soulignée pour l’ouvrir dans ton navigateur.
 
 > **Remarque :** Partager ou ouvrir un lien ne change jamais le programme.

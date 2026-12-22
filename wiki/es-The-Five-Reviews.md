@@ -1,12 +1,14 @@
 | Repaso | Cuándo |
 | --- | --- |
-| Hoy | día añadido |
+| Hoy, luego mañana | día añadido, día tras el repaso |
 | Próxima semana | 7 días |
 | Próximo mes | 30 días |
 | Próximo trimestre | 90 días |
 | Próximo año | 365 días |
 
-Cada fecha se cuenta desde el día en que añadiste la cita. Un repaso tardío no retrasa los siguientes. Tras el quinto repaso, la cita pasa a Completadas.
+El primer repaso toca el día en que añades una cita, y otra vez al día siguiente de hacerlo. Los dos cuentan como un solo repaso.
+
+Cada una de las demás fechas se cuenta desde el día en que añadiste la cita. Un repaso tardío no retrasa los siguientes. Tras el quinto repaso, la cita pasa a Completadas.
 
 ---
 
