@@ -4,6 +4,7 @@
 - Nachdem du dein erstes Zitat gesichert hast, fragt die App um Erlaubnis.
 - Ändere die Uhrzeit, schalte die Zitatvorschau oder die Erinnerungen in den Einstellungen aus (⌘, auf dem Mac; Menü … → Einstellungen auf iPhone und iPad).
 - Ein Tipp auf eine Erinnerung öffnet „Heute“, und das Kennzeichen am App-Symbol zeigt, wie viele Zitate fällig sind.
+- Wiederholungen auf einem anderen Gerät aktualisieren das Kennzeichen am App-Symbol und die Widgets, wenn iCloud im Hintergrund synchronisiert. Das kann sich verzögern oder ausbleiben, und das Öffnen von Mezmorize aktualisiert sie immer.
 - Erinnerungen bleiben auf deinem Gerät.
 
 ## Mezmorize bewerten

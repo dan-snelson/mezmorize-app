@@ -1,7 +1,7 @@
 ## Mosaicos
 
 - Los mosaicos son Favoritas, Hoy, Etiquetas, uno por etapa (Mañana, Próxima semana, Próximo mes, Próximo trimestre, Próximo año), Completadas, Todas, Solo colección y Archivadas.
-- Mañana muestra los primeros repasos de mañana. Cada uno de los demás mosaicos de etapa muestra las citas que esperan ese repaso.
+- Mañana muestra los primeros repasos de mañana, incluidas las citas que repasaste por primera vez hoy. Cada uno de los demás mosaicos de etapa muestra las citas que esperan ese repaso.
 - Un primer repaso para hoy o atrasado está en Hoy. Uno posterior, como un día posterior de una importación de archivo, está en Todas hasta el día anterior.
 - Cada fila muestra la cita y una línea de fuente: el autor o, si falta, la referencia o el título.
 - En iPad y Mac, el botón de la barra lateral cambia los mosaicos de completos a estrechos (solo icono y número) y a ocultos. Cada dispositivo recuerda tu elección. En Mac, deja el puntero sobre un mosaico estrecho para ver su nombre.
@@ -38,7 +38,7 @@
 
 ## Compartir
 
-- El botón Compartir del detalle de la cita envía la cita, el autor y la fuente como texto sin formato mediante la hoja para compartir del sistema.
+- El botón Compartir del detalle de la cita envía la cita, el autor y la fuente como texto, junto con un archivo .mezmorize con la cita y sus etiquetas, mediante la hoja para compartir del sistema. Quien tenga Mezmorize puede abrir el archivo para importar la cita.
 - Si la fuente tiene un enlace web, toca (haz clic en un Mac) la fuente subrayada para abrirlo en tu navegador.
 
 > **Nota:** Compartir o abrir un enlace nunca cambia el plan.

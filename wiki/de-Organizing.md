@@ -1,7 +1,7 @@
 ## Kacheln
 
 - Die Kacheln sind Favoriten, Heute, Tags, eine pro Stufe (Morgen, Nächste Woche, Nächster Monat, Nächstes Quartal, Nächstes Jahr), Abgeschlossen, Alle, Nur Sammlung und Archiviert.
-- „Morgen“ zeigt die morgen fälligen ersten Wiederholungen. Jede andere Stufenkachel zeigt die Zitate, die auf diese Wiederholung warten.
+- „Morgen“ zeigt die morgen fälligen ersten Wiederholungen, auch für Zitate, die du heute zum ersten Mal wiederholt hast. Jede andere Stufenkachel zeigt die Zitate, die auf diese Wiederholung warten.
 - Eine heute fällige oder überfällige erste Wiederholung steht in „Heute“. Eine spätere, etwa nach einem Dateiimport, steht bis zum Tag davor in „Alle“.
 - Jede Zeile zeigt das Zitat und eine Quellenzeile: den Autor, sonst den Verweis, sonst den Titel.
 - Auf iPad und Mac wechselt die Seitenleistentaste die Kacheln von voll zu schmal (nur Symbol und Anzahl) zu ausgeblendet. Jedes Gerät merkt sich deine Wahl. Halte auf dem Mac den Zeiger über eine schmale Kachel, um ihren Namen zu sehen.
@@ -38,7 +38,7 @@
 
 ## Teilen
 
-- Die Taste „Teilen“ im Zitatdetail sendet Zitat, Autor und Quelle als reinen Text über das Teilen-Menü des Systems.
+- Die Taste „Teilen“ im Zitatdetail sendet Zitat, Autor und Quelle als Text und dazu eine .mezmorize-Datei mit dem Zitat und seinen Tags über das Teilen-Menü des Systems. Wer Mezmorize hat, kann die Datei öffnen, um das Zitat zu importieren.
 - Wenn die Quelle einen Weblink hat, tippe (klicke auf dem Mac) auf die unterstrichene Quelle, um ihn im Browser zu öffnen.
 
 > **Hinweis:** Teilen oder Öffnen eines Links ändert nie den Plan.

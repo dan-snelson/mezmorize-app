@@ -4,7 +4,7 @@
 2. Escribe la cita y el autor. La fuente es opcional.
 3. Guarda.
 
-- Aplicar el método de memoria está activado de forma predeterminada, y el primer repaso es hoy.
+- Aplicar el método de memoria está activado de forma predeterminada. El primer repaso es hoy, y otra vez al día siguiente de hacerlo.
 - Desactívalo en las citas que ya sepas. Se quedan en tu colección (Solo colección) y nunca aparecen en Hoy.
 - Si tu colección está vacía, elige Añadir citas iniciales para añadir tres citas de ejemplo que toca repasar hoy, para que pruebes un repaso enseguida. Con una colección vacía, los mosaicos Todas y Hoy muestran un 3 gris claro, una vista previa de las tres citas iniciales.
 

@@ -4,6 +4,7 @@
 - After you save your first quote it asks for permission.
 - Change the time, turn the quote preview off, or turn reminders off in Settings (⌘, on a Mac, the … menu → Settings on iPhone and iPad).
 - Tapping a reminder opens Today, and the app icon badge shows how many quotes are due.
+- Reviews on another device update the app icon badge and widgets when iCloud syncs in the background. That can be delayed or skipped, and opening Mezmorize always updates them.
 - Reminders are local to your device.
 
 ## Rate Mezmorize
