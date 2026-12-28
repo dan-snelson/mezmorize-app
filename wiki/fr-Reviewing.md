@@ -21,7 +21,7 @@ La barre de révision en bas affiche :
 - La date de la prochaine révision
 - Révisée
 
-Pour trouver Appliquer la méthode de mémorisation, choisis Modifier (le crayon) dans la barre d’outils. Le commutateur se trouve dans la barre du bas.
+Pour trouver **Appliquer la méthode de mémorisation**, choisis Modifier (le crayon) dans la barre d’outils. Le commutateur se trouve dans la barre du bas.
 
 ## Teste-toi avec l’affichage
 

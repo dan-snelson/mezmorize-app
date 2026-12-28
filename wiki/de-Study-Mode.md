@@ -3,7 +3,7 @@ Der Lernmodus hilft dir, ein Zitat Zeile für Zeile einzuprägen.
 ## Wann er verfügbar ist
 
 - Wenn das Zitat nicht fällig ist: nach der heutigen Wiederholung.
-- Wenn „Gedächtnismethode anwenden“ ausgeschaltet ist.
+- Wenn **Gedächtnismethode anwenden** ausgeschaltet ist.
 - Nie bei einem archivierten Zitat: hol es zuerst aus dem Archiv.
 
 ## Starten

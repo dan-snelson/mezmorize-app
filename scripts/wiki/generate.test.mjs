@@ -246,6 +246,17 @@ test('#if around Help content fails', () => {
 	assert.throws(() => G.generate(source), /conditional compilation/);
 });
 
+test('a conditional Button is skipped, but conditional Help content fails', () => {
+	assert.ok(fixture.includes('if let onGettingStarted {'));
+	assert.doesNotMatch(Object.values(G.generate(fixture)).join('\n'), /Getting Started/);
+	const source = withLine('                    Divider()', '                    if showsMore {\n                        paragraph("Sometimes.")\n                    }');
+	assert.throws(() => G.generate(source), (error) => {
+		assert.equal(error.line, lineOf(source, 'paragraph("Sometimes.")'));
+		assert.match(error.message, /conditional Help content/);
+		return true;
+	});
+});
+
 test('helpers outside a section fail', () => {
 	const source = withLine('paragraph("[Mezmorize]', 'subhead("Stray")\n                paragraph("[Mezmorize]');
 	assert.throws(() => G.generate(source), /subhead outside a section/);

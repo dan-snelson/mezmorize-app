@@ -21,7 +21,7 @@ La barra de repaso de la parte inferior muestra:
 - La fecha del próximo repaso
 - Repasada
 
-Para encontrar Aplicar el método de memoria, elige Editar (el lápiz) en la barra de herramientas. El interruptor está en la barra inferior.
+Para encontrar **Aplicar el método de memoria**, elige Editar (el lápiz) en la barra de herramientas. El interruptor está en la barra inferior.
 
 ## Ponte a prueba con Mostrar
 

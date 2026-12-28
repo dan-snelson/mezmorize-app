@@ -21,7 +21,7 @@ Die Wiederholungsleiste unten zeigt:
 - Das Datum der nächsten Wiederholung
 - Wiederholt
 
-Um „Gedächtnismethode anwenden“ zu finden, wähle „Bearbeiten“ (den Stift) in der Symbolleiste. Der Schalter ist in der Leiste unten.
+Um **Gedächtnismethode anwenden** zu finden, wähle „Bearbeiten“ (den Stift) in der Symbolleiste. Der Schalter ist in der Leiste unten.
 
 ## Selbsttest mit Aufdecken
 

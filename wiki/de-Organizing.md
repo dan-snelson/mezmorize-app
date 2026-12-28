@@ -15,8 +15,10 @@
 ## Tags
 
 - Tags gruppieren Zitate nach Thema, etwa Mut oder Führung. Ein Zitat kann mehrere Tags haben.
-- Um ein Tag hinzuzufügen, gib es im Formular „Neues Zitat“ oder beim Bearbeiten eines Zitats in „Tag hinzufügen“ ein und drücke dann Return oder tippe ein Komma. Beim Tippen erscheinen Tags, die du schon verwendest: Tippe auf eines, um es hinzuzufügen. Tippe im Formular auf ein Tag, um es zu entfernen.
-- Bei Tags spielt die Groß- und Kleinschreibung keine Rolle: Mut und mut sind ein Tag. Ein Tag kann bis zu 50 Zeichen haben, ein Zitat bis zu 20 Tags.
+- Um ein Tag hinzuzufügen, gib es im Formular „Neues Zitat“ oder „Zitat importieren“ oder beim Bearbeiten eines Zitats in „Tag hinzufügen“ ein und drücke dann Return oder tippe ein Komma. Beim Tippen erscheinen Tags, die du schon verwendest: Tippe auf eines, um es hinzuzufügen. Tippe im Formular auf ein Tag, um es zu entfernen.
+- Auf Geräten mit Apple Intelligence erscheint „Tags vorschlagen“ neben der Überschrift „Tags“ in den Formularen „Neues Zitat“ und „Zitat importieren“ und beim Bearbeiten eines Zitats. Damit werden bis zu fünf passende Tags hinzugefügt: zuerst solche, die du schon verwendest, dann höchstens zwei neue. Tippe auf ein Tag, um es zu entfernen. Nichts wird gesichert, bevor du „Sichern“ oder „Fertig“ wählst.
+- „Tags vorschlagen“ arbeitet auf deinem Gerät: Weder das Zitat noch deine Tags werden dafür gesendet. Die Taste ist ausgeblendet, wenn Apple Intelligence deaktiviert oder nicht bereit ist oder deine Sprache nicht unterstützt.
+- Bei Tags spielt die Groß- und Kleinschreibung keine Rolle: Mut und mut sind ein Tag. Ein Tag kann bis zu 50 Zeichen haben, ein Zitat bis zu 20 Tags. Tags, die nicht mehr passen, bleiben in „Tag hinzufügen“, bis du ein anderes entfernst.
 - Die Kachel „Tags“ zeigt, wie viele Tags du verwendest. Öffne sie, um alle Tags mit ihrer Anzahl an Zitaten zu sehen, und wähle dann ein Tag, um seine Zitate zu sehen.
 - Zitatlisten zeigen die Tags jedes Zitats unter seinem Autor. Öffne das Zitat, um auf eines zu tippen.
 - Tippe auf ein Tag unter der Quelle eines Zitats, um die Zitate mit diesem Tag zu sehen.

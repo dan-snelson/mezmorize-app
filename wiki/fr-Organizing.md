@@ -15,8 +15,10 @@
 ## Tags
 
 - Les tags regroupent les citations par thème, comme le courage ou le leadership. Une citation peut avoir plusieurs tags.
-- Pour ajouter un tag, saisis-le dans Ajouter un tag, dans le formulaire Nouvelle citation ou pendant la modification d’une citation, puis appuie sur Retour ou tape une virgule. Les tags que tu utilises déjà apparaissent pendant la saisie : touches-en un pour l’ajouter. Touche un tag dans le formulaire pour le retirer.
-- Les tags ne tiennent pas compte des majuscules : Courage et courage sont un seul tag. Un tag peut compter jusqu’à 50 caractères, et une citation jusqu’à 20 tags.
+- Pour ajouter un tag, saisis-le dans Ajouter un tag, dans les formulaires Nouvelle citation ou Importer une citation ou pendant la modification d’une citation, puis appuie sur Retour ou tape une virgule. Les tags que tu utilises déjà apparaissent pendant la saisie : touches-en un pour l’ajouter. Touche un tag dans le formulaire pour le retirer.
+- Sur les appareils avec Apple Intelligence, Suggérer des tags apparaît à côté du titre Tags dans les formulaires Nouvelle citation et Importer une citation, et pendant la modification d’une citation. Il ajoute jusqu’à cinq tags adaptés à la citation : d’abord ceux que tu utilises déjà, puis deux nouveaux au maximum. Touche un tag pour le retirer. Rien n’est enregistré tant que tu n’as pas choisi Enregistrer ou OK.
+- Suggérer des tags fonctionne sur ton appareil : il n’envoie ni la citation ni tes tags nulle part. Le bouton est masqué lorsque Apple Intelligence est désactivé, n’est pas prêt ou ne prend pas en charge ta langue.
+- Les tags ne tiennent pas compte des majuscules : Courage et courage sont un seul tag. Un tag peut compter jusqu’à 50 caractères, et une citation jusqu’à 20 tags. Les tags en trop restent dans Ajouter un tag jusqu’à ce que tu en retires un autre.
 - La tuile Tags indique combien de tags tu utilises. Ouvre-la pour voir chaque tag avec son nombre de citations, puis choisis un tag pour voir ses citations.
 - Les listes de citations affichent les tags de chaque citation sous son auteur. Ouvre la citation pour en toucher un.
 - Touche un tag sous la source d’une citation pour voir les citations avec ce tag.

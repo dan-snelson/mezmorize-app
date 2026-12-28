@@ -4,18 +4,18 @@
 2. Saisis la citation et l’auteur. La source est facultative.
 3. Enregistre.
 
-- Appliquer la méthode de mémorisation est activé par défaut. La première révision a lieu aujourd’hui, puis de nouveau le lendemain du jour où tu la fais.
+- **Appliquer la méthode de mémorisation** est activé par défaut. La première révision a lieu aujourd’hui, puis de nouveau le lendemain du jour où tu la fais.
 - Désactive-la pour les citations que tu connais déjà. Elles restent dans ta collection (Collection seule) et n’apparaissent jamais dans Aujourd’hui.
 - Si ta collection est vide, choisis Ajouter des citations de départ pour ajouter trois exemples à réviser aujourd’hui et essayer tout de suite une révision. Dans une collection vide, les tuiles Toutes et Aujourd’hui affichent un 3 gris clair, un aperçu des trois citations de départ.
 
 ## Modifier une citation
 
 1. Ouvre la citation et choisis Modifier (le crayon) dans la barre d’outils.
-2. Modifie la citation, l’auteur, le titre ou la référence, ou active ou désactive Appliquer la méthode de mémorisation.
+2. Modifie la citation, l’auteur, le titre ou la référence, ou active ou désactive **Appliquer la méthode de mémorisation**.
 3. Choisis OK (la coche) pour tout enregistrer, ou Annuler (la croix) pour abandonner tes modifications. Si tu as modifié quelque chose, Annuler demande d’abord. Sur Mac, tu peux appuyer sur ⌘ Retour pour OK ou sur Esc pour Annuler.
 
 - Pendant la modification, tu ne peux ni choisir une autre citation ni revenir en arrière. Choisis d’abord OK ou Annuler.
-- Pendant la modification, Appliquer la méthode de mémorisation remplace la barre de révision, et le mode Étude est désactivé.
+- Pendant la modification, **Appliquer la méthode de mémorisation** remplace la barre de révision, et le mode Étude est désactivé.
 - Pour une citation archivée, un interrupteur Archiver la citation le remplace. Désactive-le et choisis OK pour désarchiver la citation.
 - Pendant la modification, tu peux aussi ajouter ou retirer des tags (voir Tags).
 
@@ -23,7 +23,7 @@
 
 ## Importer d’une page web
 
-Colle l’URL d’une page web au lieu de saisir. Cela fonctionne mieux avec un lien vers une seule citation ou un seul verset.
+Colle l’URL d’une page web au lieu de saisir. Cela fonctionne mieux avec un lien vers une seule citation, ou vers un verset, une plage de versets ou un chapitre d’Écriture.
 
 Ou partage un lien avec Mezmorize depuis Safari, Médiathèque de l’Évangile ou toute app : choisis Mezmorize dans la feuille de partage (le menu Partager sur Mac). La page est téléchargée et le formulaire s’y affiche. Touche Enregistrer pour ajouter la citation, ou Annuler pour ne rien ajouter.
 
@@ -42,6 +42,7 @@ Tu peux aussi partager un fichier .csv ou .mezmorize avec Mezmorize, par exemple
 
 - **Page de citation :** la citation, l’auteur et le lien (et le livre, si la page l’indique).
 - **Verset d’Écriture (ou plage de versets) :** le texte, le volume et une référence comme 1 Nephi 3:7. L’auteur reste vide.
+- **Un chapitre ou document d’Écriture entier :** si un lien d’Écriture n’indique aucun verset, choisis Importer tout le chapitre. Tous les versets ou paragraphes vont dans une seule citation, avec une ligne vide entre eux. Un chapitre reçoit le volume et une référence comme 1 Nephi 3. Un document sans versets, comme The Living Christ, reçoit son titre et son auteur si la page l’indique.
 - **Lien vers un cantique :** toutes les strophes, un vers par ligne, l’auteur des paroles et un titre avec le recueil et le numéro du cantique. Un refrain est gardé une seule fois, à sa première apparition. Le cantique entier est toujours importé.
 - **Un ou plusieurs paragraphes d’un discours de conférence générale, d’un article de magazine ou d’un manuel :** le texte, avec une ligne vide entre les paragraphes, l’orateur comme auteur, le titre et une référence comme October 2026 general conference avec le lien. Utilise Copier le lien ou Partager dans Médiathèque de l’Évangile, ou l’icône de lien à côté du paragraphe sur le site. Sur iPhone et iPad, tu peux aussi sélectionner du texte du paragraphe dans Safari et partager la page ; sur Mac, copie plutôt le lien du paragraphe. Les discours entiers ne sont pas importés.
 - **Publication sur X :** le texte complet, le nom de l’auteur et le lien. Pour X, Mezmorize demande cette seule publication au service d’intégration de X (publish.x.com) au lieu de la page. Une longue publication peut se terminer par « … », car X n’en partage que le début. Complète le texte dans le formulaire avant d’enregistrer.
@@ -58,7 +59,7 @@ Si un site bloque la requête, si tu es hors ligne ou si aucune citation n’est
 3. Choisis Mezmorize ou CSV.
 4. Choisis Partager… (AirDrop, Messages, Mail, Fichiers) ou Enregistrer dans un fichier….
 
-> **Remarque :** Chaque fichier contient seulement la citation, l’auteur, la source et les tags, pas ta progression ni le réglage Appliquer la méthode de mémorisation. Un fichier CSV contient les colonnes quote, author, sourceTitle, sourceReference et tags. Il s’ouvre dans Numbers et Excel, et tu peux le réimporter dans Mezmorize.
+> **Remarque :** Chaque fichier contient seulement la citation, l’auteur, la source et les tags, pas ta progression ni le réglage **Appliquer la méthode de mémorisation**. Un fichier CSV contient les colonnes quote, author, sourceTitle, sourceReference et tags. Il s’ouvre dans Numbers et Excel, et tu peux le réimporter dans Mezmorize.
 
 ## Importer d’un fichier
 

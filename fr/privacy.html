@@ -21,7 +21,7 @@
 </header>
 <main>
 <h1 id="privacy">Confidentialité <a class="anchor" href="#privacy" aria-label="Lien vers cette section">#</a></h1>
-<p>Dernière mise à jour : 10 décembre 2026</p>
+<p>Dernière mise à jour : 27 décembre 2026</p>
 <p><em>Ceci est une traduction de la <a href="../privacy.html">politique de confidentialité en anglais</a>. En cas de différence, la version anglaise prévaut.</em></p>
 <h2 id="who-we-are">Qui nous sommes <a class="anchor" href="#who-we-are" aria-label="Lien vers cette section">#</a></h2>
 <p>Mezmorize est conçu par Dan K. Snelson. Pour toute question sur la confidentialité, écris à <a href="mailto:support@snelson.us">support@snelson.us</a>.</p>
@@ -30,15 +30,16 @@
 <li>Tes citations et tes données de révision restent sur tes appareils et dans ton compte iCloud privé.</li>
 <li>Il n’y a aucun compte à créer.</li>
 <li>Tes citations ne sont jamais envoyées au développeur ni à un service de statistiques.</li>
-<li>Mezmorize envoie des décomptes d’utilisation anonymes par défaut. Tu peux le désactiver dans Réglages. Il n’y a ni pistage ni publicité.</li>
-<li>Mezmorize n’utilise le réseau que pour synchroniser tes citations via ton compte iCloud privé, quand tu importes une citation depuis une adresse web ou partages un lien avec Mezmorize et, sauf si tu le désactives, pour envoyer des décomptes d’utilisation anonymes.</li>
+<li>Mezmorize envoie des décomptes d’utilisation anonymes par défaut, mais seulement si aucune règle d’âge ne s’applique ou si ta tranche d’âge est de 13 ans ou plus. Tu peux le désactiver dans Réglages. Il n’y a ni pistage ni publicité.</li>
+<li>Là où des règles d’âge s’appliquent, Mezmorize demande à Apple ta tranche d’âge, uniquement pour savoir si l’app peut envoyer des décomptes d’utilisation. La tranche d’âge n’est jamais enregistrée ni envoyée.</li>
+<li>Mezmorize n’utilise le réseau que pour synchroniser tes citations via ton compte iCloud privé, quand tu importes une citation depuis une adresse web ou partages un lien avec Mezmorize et, quand ils sont autorisés et que tu ne les as pas désactivés, pour envoyer des décomptes d’utilisation anonymes.</li>
 </ul>
 <h2 id="import-quote">Importer une citation <a class="anchor" href="#import-quote" aria-label="Lien vers cette section">#</a></h2>
 <p>Quand tu choisis Importer une citation et saisis une adresse web, ou partages un lien avec Mezmorize depuis la feuille de partage, Mezmorize télécharge cette seule page, uniquement quand tu le demandes. Pour une publication sur X, Mezmorize demande cette seule publication au service d’intégration de X (publish.x.com) au lieu de la page. Il n’y a ni exploration ni cache. La page sert temporairement à remplir le formulaire. Rien n’est enregistré si tu n’enregistres pas la citation.</p>
 <h2 id="reminders">Rappels <a class="anchor" href="#reminders" aria-label="Lien vers cette section">#</a></h2>
 <p>Les rappels quotidiens de révision sont des notifications créées sur ton appareil. Aucun serveur n’intervient, et rien sur tes citations n’est envoyé nulle part.</p>
 <h2 id="usage-data">Données d’utilisation <a class="anchor" href="#usage-data" aria-label="Lien vers cette section">#</a></h2>
-<p>Mezmorize envoie des décomptes d’utilisation anonymes via <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>, un service de statistiques respectueux de la vie privée qui traite ces données pour notre compte. C’est <strong>activé</strong> par défaut.</p>
+<p>Mezmorize envoie des décomptes d’utilisation anonymes via <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>, un service de statistiques respectueux de la vie privée qui traite ces données pour notre compte. C’est <strong>activé</strong> par défaut, mais rien n’est envoyé si la vérification de l’âge décrite plus bas ne le permet pas.</p>
 <p><strong>Ce qui est envoyé :</strong></p>
 <ul>
 <li>Les citations ajoutées, et si elles ont été saisies, importées ou partagées.</li>
@@ -52,6 +53,7 @@
 </ul>
 <p><strong>L’identifiant :</strong> un identifiant d’appareil haché, propre à l’app. Il est haché sur ton appareil puis à nouveau sur les serveurs de TelemetryDeck, si bien que ni TelemetryDeck ni le développeur ne peuvent retrouver l’identifiant d’origine. Il n’est pas lié à toi. Dans les termes de confidentialité de l’App Store, Mezmorize collecte des données d’identifiant d’appareil et d’interaction avec le produit, non liées à toi, utilisées uniquement pour les statistiques et jamais pour le pistage.</p>
 <p><strong>Ce qui n’est jamais envoyé :</strong> le texte des citations, les auteurs, les sources, les adresses web, le texte de recherche ou tout ce que tu saisis.</p>
+<p><strong>Vérification de l’âge :</strong> là où des règles d’âge s’appliquent, Mezmorize demande à Apple ta tranche d’âge à chaque ouverture, uniquement pour savoir si l’app peut envoyer des décomptes d’utilisation. La tranche d’âge n’est jamais enregistrée ni envoyée. Les décomptes ne sont envoyés que si aucune règle d’âge ne s’applique ou si la tranche d’âge est de 13 ans ou plus. Si elle est inférieure à 13 ans, si tu refuses de la partager ou si elle n’est pas disponible, rien n’est envoyé. Tant que les décomptes sont bloqués, Partager des données d’utilisation anonymes ne peut pas être modifié dans Réglages, et ton choix est conservé.</p>
 <p><strong>Pour le désactiver :</strong> ouvre Réglages, trouve Confidentialité et désactive Partager des données d’utilisation anonymes. Sur Mac, choisis Mezmorize &rarr; Réglages&hellip; (&#8984;,). Sur iPhone et iPad, touche le menu <strong>&hellip;</strong>, puis Réglages. Mezmorize arrête l’envoi immédiatement.</p>
 <h2 id="retention-and-deletion">Conservation et suppression <a class="anchor" href="#retention-and-deletion" aria-label="Lien vers cette section">#</a></h2>
 <p>TelemetryDeck conserve les données d’utilisation anonymes selon ses propres conditions de conservation, décrites dans sa <a href="https://telemetrydeck.com/privacy/">politique de confidentialité</a>. Les données d’utilisation sont anonymes et ne peuvent pas être reliées à une personne, il n’existe donc aucun dossier personnel que le développeur pourrait consulter ou supprimer. Tu peux arrêter la collecte à tout moment en désactivant Partager des données d’utilisation anonymes, et l’envoi s’arrête aussitôt. Pour toute question, écris à <a href="mailto:support@snelson.us">support@snelson.us</a>.</p>

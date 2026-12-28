@@ -4,18 +4,18 @@
 2. Escribe la cita y el autor. La fuente es opcional.
 3. Guarda.
 
-- Aplicar el método de memoria está activado de forma predeterminada. El primer repaso es hoy, y otra vez al día siguiente de hacerlo.
+- **Aplicar el método de memoria** está activado de forma predeterminada. El primer repaso es hoy, y otra vez al día siguiente de hacerlo.
 - Desactívalo en las citas que ya sepas. Se quedan en tu colección (Solo colección) y nunca aparecen en Hoy.
 - Si tu colección está vacía, elige Añadir citas iniciales para añadir tres citas de ejemplo que toca repasar hoy, para que pruebes un repaso enseguida. Con una colección vacía, los mosaicos Todas y Hoy muestran un 3 gris claro, una vista previa de las tres citas iniciales.
 
 ## Editar una cita
 
 1. Abre la cita y elige Editar (el lápiz) en la barra de herramientas.
-2. Cambia la cita, el autor, el título o la referencia, o activa o desactiva Aplicar el método de memoria.
+2. Cambia la cita, el autor, el título o la referencia, o activa o desactiva **Aplicar el método de memoria**.
 3. Elige OK (la marca) para guardarlo todo, o Cancelar (la X) para descartar los cambios. Si cambiaste algo, Cancelar pregunta antes. En un Mac puedes pulsar ⌘ Retorno para OK o Esc para Cancelar.
 
 - Mientras editas no puedes elegir otra cita ni volver atrás. Elige antes OK o Cancelar.
-- Mientras editas, Aplicar el método de memoria ocupa el lugar de la barra de repaso, y el modo de estudio está desactivado.
+- Mientras editas, **Aplicar el método de memoria** ocupa el lugar de la barra de repaso, y el modo de estudio está desactivado.
 - En una cita archivada, un interruptor Archivar cita ocupa su lugar. Desactívalo y elige OK para desarchivar la cita.
 - Mientras editas también puedes añadir o quitar etiquetas (consulta Etiquetas).
 
@@ -23,7 +23,7 @@
 
 ## Importar desde una página web
 
-Pega la URL de una página web en lugar de escribir. Funciona mejor con un enlace a una sola cita o a un solo versículo.
+Pega la URL de una página web en lugar de escribir. Funciona mejor con un enlace a una sola cita, o a un versículo, intervalo o capítulo de las Escrituras.
 
 O comparte un enlace con Mezmorize desde Safari, Biblioteca del Evangelio o cualquier app: elige Mezmorize en la hoja para compartir (el menú Compartir en un Mac). La página se descarga y el formulario aparece ahí. Toca Guardar para añadir la cita, o Cancelar para no añadir nada.
 
@@ -42,6 +42,7 @@ También puedes compartir un archivo .csv o .mezmorize con Mezmorize, por ejempl
 
 - **Página de citas:** la cita, el autor y el enlace (y el libro, si la página lo indica).
 - **Versículo de las Escrituras (o un intervalo):** el texto, el volumen y una referencia como 1 Nephi 3:7. El autor queda en blanco.
+- **Un capítulo o documento completo de las Escrituras:** si un enlace a las Escrituras no indica ningún versículo, elige Importar capítulo completo. Todos los versículos o párrafos van en una sola cita, con una línea en blanco entre ellos. Un capítulo recibe el volumen y una referencia como 1 Nephi 3. Un documento sin versículos, como The Living Christ, recibe su título y su autor si la página lo indica.
 - **Enlace a un himno:** todas las estrofas, un verso por fila, el autor de la letra y un título con el libro y el número del himno. El coro se conserva una vez, donde aparece primero. Siempre se importa el himno completo.
 - **Uno o más párrafos de un discurso de la conferencia general, un artículo de revista o un manual:** el texto, con una línea en blanco entre párrafos, el discursante como autor, el título y una referencia como October 2026 general conference con el enlace. Usa Copiar enlace o Compartir en Biblioteca del Evangelio, o el icono de enlace junto al párrafo en el sitio web. En iPhone y iPad también puedes seleccionar texto del párrafo en Safari y compartir la página; en un Mac, copia el enlace del párrafo. No se importan discursos enteros.
 - **Publicación en X:** el texto completo, el nombre del autor y el enlace. Para las publicaciones de X, Mezmorize pide esa única publicación al servicio de inserción de X (publish.x.com) en lugar de la página. Una publicación larga puede terminar en “…” porque X solo comparte su primera parte. Completa el texto en el formulario antes de guardar.
@@ -58,7 +59,7 @@ Si un sitio bloquea la solicitud, no tienes conexión o no se encuentra ninguna 
 3. Elige Mezmorize o CSV.
 4. Elige Compartir… (AirDrop, Mensajes, Mail, Archivos) o Guardar en archivo….
 
-> **Nota:** Cada archivo contiene solo la cita, el autor, la fuente y las etiquetas, no tu progreso de repaso ni el ajuste Aplicar el método de memoria. Un archivo CSV tiene las columnas quote, author, sourceTitle, sourceReference y tags. Se abre en Numbers y Excel, y puedes volver a importarlo en Mezmorize.
+> **Nota:** Cada archivo contiene solo la cita, el autor, la fuente y las etiquetas, no tu progreso de repaso ni el ajuste **Aplicar el método de memoria**. Un archivo CSV tiene las columnas quote, author, sourceTitle, sourceReference y tags. Se abre en Numbers y Excel, y puedes volver a importarlo en Mezmorize.
 
 ## Importar desde un archivo
 
