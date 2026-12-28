@@ -6,6 +6,8 @@ Die Idee ist, etwas im Lauf eines Jahres fünfmal zu wiederholen. Insgesamt soll
 
 Mezmorize wendet die Methode auf merkenswerte Zitate an.
 
+Um „Erste Schritte“ erneut zu sehen, wähle auf dem Mac Hilfe → Erste Schritte oder tippe auf iPhone und iPad auf die Taste oben in der Hilfe.
+
 ## Hilfe
 
 - [Warum es funktionieren soll](de-Why-It-Is-Said-To-Work)

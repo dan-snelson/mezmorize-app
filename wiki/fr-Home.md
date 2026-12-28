@@ -6,6 +6,8 @@ L’idée est de réviser quelque chose cinq fois en un an. Le temps total serai
 
 Mezmorize applique la méthode aux citations mémorables.
 
+Pour revoir Premiers pas, choisis Aide → Premiers pas sur un Mac, ou touche le bouton en haut de l’Aide sur iPhone et iPad.
+
 ## Aide
 
 - [Pourquoi on dit que ça marche](fr-Why-It-Is-Said-To-Work)

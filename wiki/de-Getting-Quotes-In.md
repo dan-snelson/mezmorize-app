@@ -4,18 +4,18 @@
 2. Gib das Zitat und den Autor ein. Die Quelle ist optional.
 3. Sichere.
 
-- „Gedächtnismethode anwenden“ ist standardmäßig eingeschaltet. Die erste Wiederholung ist heute und noch einmal am Tag, nachdem du sie zum ersten Mal machst.
+- **Gedächtnismethode anwenden** ist standardmäßig eingeschaltet. Die erste Wiederholung ist heute und noch einmal am Tag, nachdem du sie zum ersten Mal machst.
 - Schalte sie bei Zitaten aus, die du schon kannst. Sie bleiben in deiner Sammlung („Nur Sammlung“) und erscheinen nie in „Heute“.
 - Wenn deine Sammlung leer ist, wähle „Startzitate hinzufügen“, um drei heute fällige Beispielzitate hinzuzufügen und gleich eine Wiederholung auszuprobieren. Bei leerer Sammlung zeigen die Kacheln „Alle“ und „Heute“ eine hellgraue 3 als Vorschau auf die drei Startzitate.
 
 ## Ein Zitat bearbeiten
 
 1. Öffne das Zitat und wähle „Bearbeiten“ (den Stift) in der Symbolleiste.
-2. Ändere Zitat, Autor, Titel oder Verweis, oder schalte „Gedächtnismethode anwenden“ ein oder aus.
+2. Ändere Zitat, Autor, Titel oder Verweis, oder schalte **Gedächtnismethode anwenden** ein oder aus.
 3. Wähle „Fertig“ (das Häkchen), um alles zu sichern, oder „Abbrechen“ (das X), um Änderungen zu verwerfen. Wenn du etwas geändert hast, fragt „Abbrechen“ zuerst nach. Auf dem Mac kannst du ⌘ Return für „Fertig“ oder Esc für „Abbrechen“ drücken.
 
 - Beim Bearbeiten kannst du kein anderes Zitat wählen und nicht zurückgehen. Wähle zuerst „Fertig“ oder „Abbrechen“.
-- Beim Bearbeiten ersetzt „Gedächtnismethode anwenden“ die Wiederholungsleiste, und der Lernmodus ist aus.
+- Beim Bearbeiten ersetzt **Gedächtnismethode anwenden** die Wiederholungsleiste, und der Lernmodus ist aus.
 - Bei einem archivierten Zitat steht dort stattdessen „Zitat archivieren“. Schalte es aus und wähle „Fertig“, um das Zitat aus dem Archiv zu holen.
 - Beim Bearbeiten kannst du auch Tags hinzufügen oder entfernen (siehe „Tags“).
 
@@ -23,7 +23,7 @@
 
 ## Von einer Webseite importieren
 
-Füge statt zu tippen die URL einer Webseite ein. Am besten klappt es mit einem Link zu einem einzelnen Zitat oder Schriftvers.
+Füge statt zu tippen die URL einer Webseite ein. Am besten klappt es mit einem Link zu einem einzelnen Zitat oder zu einem Schriftvers, Versbereich oder Kapitel.
 
 Oder teile einen Link aus Safari, Archiv Kirchenliteratur oder einer anderen App mit Mezmorize: Wähle Mezmorize im Teilen-Menü. Die Seite wird geladen, und das Formular erscheint dort. Tippe auf „Sichern“, um das Zitat hinzuzufügen, oder auf „Abbrechen“, um nichts hinzuzufügen.
 
@@ -42,6 +42,7 @@ Du kannst auch eine .csv- oder .mezmorize-Datei mit Mezmorize teilen, zum Beispi
 
 - **Zitatseite:** Zitat, Autor und Link (und das Buch, wenn die Seite eines nennt).
 - **Schriftvers (oder Versbereich):** der Text, der Band und eine Quellenangabe wie 1 Nephi 3:7. Der Autor bleibt leer.
+- **Ganzes Schriftkapitel oder Dokument:** Wenn ein Schriftlink keinen Vers nennt, wähle Ganzes Kapitel importieren. Alle Verse oder Absätze kommen in ein Zitat, mit einer Leerzeile dazwischen. Ein Kapitel erhält den Band und eine Quellenangabe wie 1 Nephi 3. Ein Dokument ohne Verse, etwa The Living Christ, erhält seinen Titel und den Autor, wenn die Seite einen nennt.
 - **Link zu einem Kirchenlied:** alle Strophen, ein Vers pro Zeile, der Textautor und ein Titel mit Buch und Nummer des Lieds. Ein Refrain erscheint einmal, an seiner ersten Stelle. Es wird immer das ganze Lied importiert.
 - **Ein oder mehrere Absätze einer Generalkonferenzansprache, eines Zeitschriftenartikels oder eines Leitfadens:** der Text mit einer Leerzeile zwischen Absätzen, der Sprecher als Autor, der Titel und eine Quellenangabe wie October 2026 general conference mit dem Link. Nutze „Link kopieren“ oder „Teilen“ in der App Archiv Kirchenliteratur oder das Linksymbol neben dem Absatz auf der Website. Auf iPhone und iPad kannst du in Safari auch Text im Absatz auswählen und die Seite teilen; kopiere auf einem Mac stattdessen den Link des Absatzes. Ganze Ansprachen werden nicht importiert.
 - **Beitrag auf X:** der vollständige Text, der Name des Autors und der Link. Bei X fragt Mezmorize statt der Seite nur diesen einen Beitrag beim Einbettungsdienst von X (publish.x.com) ab. Ein langer Beitrag kann mit „…“ enden, weil X nur den ersten Teil weitergibt. Vervollständige den Text im Formular, bevor du sicherst.
@@ -58,7 +59,7 @@ Wenn eine Website die Anfrage blockiert, du offline bist oder kein Zitat gefunde
 3. Wähle Mezmorize oder CSV.
 4. Wähle „Teilen …“ (AirDrop, Nachrichten, Mail, Dateien) oder „In Datei sichern …“.
 
-> **Hinweis:** Beide Dateien enthalten nur Zitat, Autor, Quelle und Tags, nicht deinen Fortschritt oder die Einstellung „Gedächtnismethode anwenden“. Eine CSV-Datei hat die Spalten quote, author, sourceTitle, sourceReference und tags. Sie lässt sich in Numbers und Excel öffnen und wieder in Mezmorize importieren.
+> **Hinweis:** Beide Dateien enthalten nur Zitat, Autor, Quelle und Tags, nicht deinen Fortschritt oder die Einstellung **Gedächtnismethode anwenden**. Eine CSV-Datei hat die Spalten quote, author, sourceTitle, sourceReference und tags. Sie lässt sich in Numbers und Excel öffnen und wieder in Mezmorize importieren.
 
 ## Aus einer Datei importieren
 

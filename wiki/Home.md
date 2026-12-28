@@ -6,6 +6,8 @@ The idea is to review something five times over a year. The total review time is
 
 Mezmorize applies the method to quotable quotes.
 
+To see Getting Started again, choose Help → Getting Started on a Mac, or tap the button at the top of Help on iPhone and iPad.
+
 ## Help
 
 - [Why it is said to work](Why-It-Is-Said-To-Work)

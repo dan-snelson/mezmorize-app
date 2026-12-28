@@ -4,18 +4,18 @@
 2. Enter the quote and author. The source is optional.
 3. Save.
 
-- Applies Memory Method is on by default. The first review is today, and again the day after you first do it.
+- **Apply memory method** is on by default. The first review is today, and again the day after you first do it.
 - Turn it off for quotes you already know. They stay in your collection (Collection Only) and never appear in Today.
 - When your collection is empty, choose Add Starter Quotes to add three sample quotes that are due today, so you can try a review right away. On an empty collection, the All and Today tiles show a light gray 3, a preview of the three starter quotes.
 
 ## Edit a quote
 
 1. Open the quote and choose Edit (the pencil) in the toolbar.
-2. Change the quote, author, title, or reference, or turn the Apply memory method switch on or off.
+2. Change the quote, author, title, or reference, or turn the **Apply memory method** switch on or off.
 3. Choose Done (the checkmark) to save everything, or Cancel (the X) to discard your changes. If you changed something, Cancel asks first. On a Mac, you can press ⌘ Return for Done or Esc for Cancel.
 
 - While you edit, you can’t pick another quote or go back. Choose Done or Cancel first.
-- While you edit, the Apply memory method switch takes the place of the review bar, and Study Mode is off.
+- While you edit, the **Apply memory method** switch takes the place of the review bar, and Study Mode is off.
 - For an archived quote, an Archive quote switch takes its place. Turn it off and choose Done to unarchive the quote.
 - You can also add or remove tags while you edit (see Tags).
 
@@ -23,7 +23,7 @@
 
 ## Import from a web page
 
-Paste a web page URL instead of typing. It works best with a link to a single quote or a single scripture verse.
+Paste a web page URL instead of typing. It works best with a link to a single quote, or to a scripture verse, range, or chapter.
 
 Or share a link to Mezmorize from Safari, Gospel Library, or any app: choose Mezmorize in the Share sheet (the Share menu on a Mac). The page is fetched and the form appears there. Tap Save to add the quote, or Cancel to add nothing.
 
@@ -42,6 +42,7 @@ You can also share one .csv or .mezmorize file to Mezmorize, for example from Fi
 
 - **A quote page:** the quote, author, and link (and the book when the page names one).
 - **A scripture verse (or a range of verses):** the verse text, the volume, and a citation such as 1 Nephi 3:7. The author is left blank.
+- **A whole scripture chapter or document:** if a scripture link names no verse, choose Import Whole Chapter. Every verse or paragraph goes into one quote, with a blank line between them. A chapter gets the volume and a citation such as 1 Nephi 3. A document without verses, such as The Living Christ, gets its title and its author when the page names one.
 - **A hymn link:** all the verses, one line per row, the text author, and a title with the hymn’s book and number. A chorus is kept once, where it first appears. The whole hymn is always imported.
 - **One or more paragraphs of a general conference talk, a magazine article, or a manual:** the text, with a blank line between paragraphs, the speaker as the author, the talk title, and a citation such as October 2026 general conference with the link. Use Copy Link or Share in Gospel Library, or the link icon beside it on the website. On iPhone and iPad, you can also select text in the paragraph in Safari and share the page; on a Mac, copy the paragraph’s link instead. Whole talks aren’t imported.
 - **A post on X:** the full post text, the author’s name, and the link. For X posts, Mezmorize asks X’s embed service (publish.x.com) for that one post in place of the page. A long post may end with “…” because X shares only its first part. Finish the text in the form before you save.
@@ -58,7 +59,7 @@ If a site blocks the request, you are offline, or no quote is found, choose Ente
 3. Choose Mezmorize or CSV.
 4. Choose Share… (AirDrop, Messages, Mail, Files) or Save to File….
 
-> **Note:** Either file holds only the quote, author, source, and tags, not your review progress or your Applies Memory Method setting. A CSV file has the columns quote, author, sourceTitle, sourceReference, and tags. It opens in Numbers and Excel, and you can import it back into Mezmorize.
+> **Note:** Either file holds only the quote, author, source, and tags, not your review progress or your **Apply memory method** setting. A CSV file has the columns quote, author, sourceTitle, sourceReference, and tags. It opens in Numbers and Excel, and you can import it back into Mezmorize.
 
 ## Import from a file
 

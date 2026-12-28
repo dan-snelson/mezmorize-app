@@ -15,8 +15,10 @@
 ## Etiquetas
 
 - Las etiquetas agrupan citas por tema, como valor o liderazgo. Una cita puede tener varias etiquetas.
-- Para añadir una etiqueta, escríbela en Añadir etiqueta en el formulario Nueva cita o mientras editas una cita, y pulsa Retorno o escribe una coma. Las etiquetas que ya usas aparecen mientras escribes: toca una para añadirla. Toca una etiqueta en el formulario para quitarla.
-- Las etiquetas no distinguen mayúsculas de minúsculas: Valor y valor son una misma etiqueta. Una etiqueta puede tener hasta 50 caracteres, y una cita hasta 20 etiquetas.
+- Para añadir una etiqueta, escríbela en Añadir etiqueta en los formularios Nueva cita o Importar cita o mientras editas una cita, y pulsa Retorno o escribe una coma. Las etiquetas que ya usas aparecen mientras escribes: toca una para añadirla. Toca una etiqueta en el formulario para quitarla.
+- En los dispositivos con Apple Intelligence, Sugerir etiquetas aparece junto al título Etiquetas en los formularios Nueva cita e Importar cita y mientras editas una cita. Añade hasta cinco etiquetas adecuadas para la cita: primero las que ya usas y luego dos nuevas como máximo. Toca una etiqueta para quitarla. No se guarda nada hasta que eliges Guardar u OK.
+- Sugerir etiquetas funciona en tu dispositivo: no envía la cita ni tus etiquetas a ningún sitio. El botón se oculta cuando Apple Intelligence está desactivado, no está listo o no es compatible con tu idioma.
+- Las etiquetas no distinguen mayúsculas de minúsculas: Valor y valor son una misma etiqueta. Una etiqueta puede tener hasta 50 caracteres, y una cita hasta 20 etiquetas. Las etiquetas que no caben se quedan en Añadir etiqueta hasta que quites otra.
 - El mosaico Etiquetas muestra cuántas etiquetas usas. Ábrelo para ver cada etiqueta con su número de citas y luego elige una etiqueta para ver sus citas.
 - Las listas de citas muestran las etiquetas de cada cita bajo su autor. Abre la cita para tocar una.
 - Toca una etiqueta bajo la fuente de una cita para ver las citas con esa etiqueta.

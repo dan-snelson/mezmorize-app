@@ -27,14 +27,15 @@
 //    ForEach(reviews, …) { … reviewRow … } ... "The five reviews" table, built from the
 //                                              `reviews` array (collection + days) in HelpView
 //    ScrollView, VStack, LazyVStack, Group ... containers: their content is read, the view is not
-//    Spacer, Divider ......................... skipped
+//    Spacer, Divider, Button ................. skipped
+//    if … { … } .............................. skipped when it holds only skipped views
 //    .modifier(…) and #if around modifiers ... skipped
 //    content outside any section ............. appended to Home.md
 //
 //  Strings are LocalizedStringKey literals; their inline Markdown (**bold**, *italic*, links)
 //  is passed through unchanged. Swift escapes (\" \\ \n \t \r \0 \' \u{…}) and multi-line
 //  """ literals are decoded. Anything else (an unknown helper or view, string interpolation,
-//  raw strings, #if around content, …) stops the run with the line number. Nothing is written
+//  raw strings, #if or if around content, …) stops the run with the line number. Nothing is written
 //  unless the whole file is understood.
 //
 //  Hand-written pages for content that is only on the site (wiki-static/*.md) are copied into
@@ -63,7 +64,7 @@ export const FOOTER_TEXT = "Generated from the app's in-app Help. Do not edit on
 export const TRANSLATION_URL = 'https://github.com/dan-snelson/mezmorize-app/discussions/67';
 
 const CONTAINERS = new Set(['ScrollView', 'VStack', 'LazyVStack', 'Group']);
-const SKIPPED_VIEWS = new Set(['Spacer', 'Divider']);
+const SKIPPED_VIEWS = new Set(['Spacer', 'Divider', 'Button']);
 
 export class GenerateError extends Error {
 	constructor(message, line) {
@@ -432,8 +433,11 @@ export function parseHelpView(source) {
 
 	const pages = [];
 	const extra = [];
-	const state = { page: null, topic: false };
-	const emit = (block) => (state.page ? state.page.blocks : extra).push(block);
+	const state = { page: null, topic: false, conditional: false };
+	const emit = (block, line) => {
+		if (state.conditional) throw new GenerateError('conditional Help content (if …) is not supported', line);
+		(state.page ? state.page.blocks : extra).push(block);
+	};
 
 	function parseBlock(start, end) {
 		let k = start;
@@ -443,6 +447,10 @@ export function parseHelpView(source) {
 			if (!isIdent(t)) throw new GenerateError(`unexpected "${t.value}"`, t.line);
 			const name = t.value;
 			k++;
+			if (name === 'if') {
+				k = parseConditional(k, end, t.line);
+				continue;
+			}
 			let args = null;
 			if (isPunct(tokens[k], '(')) {
 				const c = matchBracket(tokens, k);
@@ -458,6 +466,18 @@ export function parseHelpView(source) {
 			k = skipModifiers(k, end);
 			handle(name, t.line, args ?? [], closure);
 		}
+	}
+
+	/** `if … { … }`: app controls such as a Button may be conditional; Help content may not (emit fails). */
+	function parseConditional(k, end, line) {
+		while (k < end && !isPunct(tokens[k], '{')) k = isPunct(tokens[k], '(') ? matchBracket(tokens, k) + 1 : k + 1;
+		if (k >= end) throw new GenerateError('if without content', line);
+		const close = matchBracket(tokens, k);
+		const outer = state.conditional;
+		state.conditional = true;
+		parseBlock(k + 1, close);
+		state.conditional = outer;
+		return close + 1;
 	}
 
 	/** Skip `.modifier(…) { … }` chains, and #if/#endif lines that only wrap modifiers. */
@@ -513,7 +533,7 @@ export function parseHelpView(source) {
 				requireSection(name, line);
 				if (state.topic) throw new GenerateError('topic inside a topic', line);
 				const title = stringArg(args[0], 'topic title', line);
-				emit({ kind: 'heading', level: 2, text: title });
+				emit({ kind: 'heading', level: 2, text: title }, line);
 				if (closure) {
 					arity(name, line, args, 1);
 					state.topic = true;
@@ -521,7 +541,7 @@ export function parseHelpView(source) {
 					state.topic = false;
 				} else {
 					arity(name, line, args, 2);
-					emit({ kind: 'paragraph', text: stringArg(args[1], 'topic text', line) });
+					emit({ kind: 'paragraph', text: stringArg(args[1], 'topic text', line) }, line);
 				}
 				return;
 			}
@@ -529,30 +549,30 @@ export function parseHelpView(source) {
 				requireSection(name, line);
 				noClosure(name, line, closure);
 				arity(name, line, args, 1);
-				emit({ kind: 'heading', level: 3, text: stringArg(args[0], 'subhead', line) });
+				emit({ kind: 'heading', level: 3, text: stringArg(args[0], 'subhead', line) }, line);
 				return;
 			case 'paragraph':
 			case 'Text':
 				noClosure(name, line, closure);
 				arity(name, line, args, 1);
-				emit({ kind: 'paragraph', text: stringArg(args[0], name, line) });
+				emit({ kind: 'paragraph', text: stringArg(args[0], name, line) }, line);
 				return;
 			case 'note':
 				noClosure(name, line, closure);
 				arity(name, line, args, 1);
-				emit({ kind: 'note', text: stringArg(args[0], 'note', line) });
+				emit({ kind: 'note', text: stringArg(args[0], 'note', line) }, line);
 				return;
 			case 'bullets':
 			case 'steps':
 				noClosure(name, line, closure);
 				arity(name, line, args, 1);
-				emit({ kind: name, items: stringArrayArg(args[0], name, line) });
+				emit({ kind: name, items: stringArrayArg(args[0], name, line) }, line);
 				return;
 			case 'ForEach': {
 				const first = args[0]?.tokens ?? [];
 				if (first.length === 1 && isIdent(first[0], 'reviews') && closure) {
 					requireSection('the reviews table', line);
-					emit({ kind: 'reviews', rows: parseReviewRows(tokens, closure.open, closure.close, reviews) });
+					emit({ kind: 'reviews', rows: parseReviewRows(tokens, closure.open, closure.close, reviews) }, line);
 					return;
 				}
 				throw new GenerateError('ForEach is only supported over `reviews`', line);
