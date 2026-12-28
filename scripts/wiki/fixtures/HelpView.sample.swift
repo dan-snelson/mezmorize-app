@@ -6,6 +6,8 @@
 import SwiftUI
 
 struct HelpView: View {
+    var onGettingStarted: (() -> Void)?
+
     /// The five reviews.
     private let reviews: [(collection: QuoteCollection, days: Int)] = [
         (.tomorrow, 1),
@@ -16,6 +18,11 @@ struct HelpView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
+                if let onGettingStarted {
+                    Button("Getting Started", systemImage: "sparkles", action: onGettingStarted)
+                        .buttonStyle(.bordered)
+                }
+
                 section("What it is") {
                     paragraph("A *method* for \"quotable\" quotes.")
                 }

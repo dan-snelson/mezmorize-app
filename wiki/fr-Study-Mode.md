@@ -3,7 +3,7 @@ Le mode Étude t’aide à mémoriser une citation ligne par ligne.
 ## Quand il est disponible
 
 - Quand la citation n’est pas à réviser : une fois la révision du jour faite.
-- Quand Appliquer la méthode de mémorisation est désactivé.
+- Quand **Appliquer la méthode de mémorisation** est désactivé.
 - Jamais sur une citation archivée : désarchive-la d’abord.
 
 ## Démarrer

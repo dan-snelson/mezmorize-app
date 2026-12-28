@@ -1,10 +1,11 @@
 - Pour ouvrir Statistiques, choisis Aide → Statistiques sur un Mac, ou le menu … → Statistiques sur iPhone et iPad.
 - Statistiques affiche ta série de révisions, ta progression, les révisions terminées, les citations mémorisées, les révisions prévues dans les 7 prochains jours, les séances en mode Étude des 7 derniers jours, les citations ajoutées ce mois-ci et cette année, et tes auteurs et tags principaux. Les citations archivées ne sont pas comptées, sauf dans ta série et tes séances d’étude.
-- La progression est la part des révisions que tu as terminées. Chaque citation en demande cinq ; la première compte une seule fois, même si tu la fais deux fois, la seconde le lendemain de la première. Elle compte les citations avec Appliquer la méthode de mémorisation activé, les citations terminées et celles où ce réglage est désactivé qui ont été révisées au moins une fois. Elle atteint 100 % quand toutes sont terminées.
-- Mémorisée compte les citations qui ont terminé les cinq révisions, sur les citations avec Appliquer la méthode de mémorisation activé plus les citations terminées.
-- 7 prochains jours indique combien de citations sont à réviser chaque jour. Aujourd’hui inclut les citations en retard. Seules les citations non archivées avec Appliquer la méthode de mémorisation activé sont comptées.
+- La progression est la part des révisions que tu as terminées. Chaque citation en demande cinq ; la première compte une seule fois, même si tu la fais deux fois, la seconde le lendemain de la première. Elle compte les citations avec **Appliquer la méthode de mémorisation** activé, les citations terminées et celles où ce réglage est désactivé qui ont été révisées au moins une fois. Elle atteint 100 % quand toutes sont terminées.
+- Mémorisée compte les citations qui ont terminé les cinq révisions, sur les citations avec **Appliquer la méthode de mémorisation** activé plus les citations terminées.
+- 7 prochains jours indique combien de citations sont à réviser chaque jour. Aujourd’hui inclut les citations en retard. Seules les citations non archivées avec **Appliquer la méthode de mémorisation** activé sont comptées.
 - 7 derniers jours indique combien de séances en mode Étude tu as faites chaque jour, sur ton Mac, iPhone et iPad. Une séance compte dès que le mode Étude est activé depuis 5 secondes.
 - Les citations importées depuis un fichier comptent comme ajoutées aujourd’hui jusqu’au jour où leur première révision est prévue, puis ce jour-là. Une grande importation peut donc passer dans un mois ou une année ultérieurs.
+- Choisis un nom sous Auteurs principaux pour rechercher cet auteur dans Toutes. La liste peut contenir plus de citations que le nombre affiché, car la recherche porte aussi sur le texte des citations et les tags. Choisis un tag sous Tags principaux pour voir ses citations.
 
 > **Remarque :** Ouvrir Statistiques ne change jamais le programme.
 

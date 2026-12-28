@@ -6,6 +6,8 @@ La idea es repasar algo cinco veces a lo largo de un año. Se dice que el tiempo
 
 Mezmorize aplica el método a citas dignas de recordar.
 
+Para volver a ver Primeros pasos, elige Ayuda → Primeros pasos en un Mac, o toca el botón de la parte superior de la Ayuda en el iPhone y el iPad.
+
 ## Ayuda
 
 - [Por qué se dice que funciona](es-Why-It-Is-Said-To-Work)

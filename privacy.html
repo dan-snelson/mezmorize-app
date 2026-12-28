@@ -21,7 +21,7 @@
 </header>
 <main>
 <h1 id="privacy">Privacy <a class="anchor" href="#privacy" aria-label="Link to this section">#</a></h1>
-<p>Last updated: 10 December 2026</p>
+<p>Last updated: 27 December 2026</p>
 <h2 id="who-we-are">Who we are <a class="anchor" href="#who-we-are" aria-label="Link to this section">#</a></h2>
 <p>Mezmorize is made by Dan K. Snelson. For privacy questions, email <a href="mailto:support@snelson.us">support@snelson.us</a>.</p>
 <h2 id="the-short-version">The short version <a class="anchor" href="#the-short-version" aria-label="Link to this section">#</a></h2>
@@ -29,15 +29,16 @@
 <li>Your quotes and review data stay on your devices and in your private iCloud account.</li>
 <li>There are no accounts to create.</li>
 <li>Your quotes are never sent to the developer or to analytics.</li>
-<li>Mezmorize sends anonymous usage counts by default. You can turn this off in Settings. There is no tracking and no advertising.</li>
-<li>Mezmorize uses the network only to sync your quotes through your private iCloud account, when you import a quote from a web address or share a link to Mezmorize, and, unless you turn it off, to send anonymous usage counts.</li>
+<li>Mezmorize sends anonymous usage counts by default, but only where no age rules apply or your age range is 13 or over. You can turn this off in Settings. There is no tracking and no advertising.</li>
+<li>Where age rules apply, Mezmorize asks Apple for your age range, only to decide whether it may send usage counts. The age range is never stored or sent.</li>
+<li>Mezmorize uses the network only to sync your quotes through your private iCloud account, when you import a quote from a web address or share a link to Mezmorize, and, when they are allowed and you have not turned them off, to send anonymous usage counts.</li>
 </ul>
 <h2 id="import-quote">Import Quote <a class="anchor" href="#import-quote" aria-label="Link to this section">#</a></h2>
 <p>When you choose Import Quote and enter a web address, or share a link to Mezmorize from the Share sheet, Mezmorize fetches that single page, only when you ask. For a post on X, Mezmorize asks X&rsquo;s embed service (publish.x.com) for that one post in place of the page. There is no crawling and no cache. The page is used temporarily to fill the form. Nothing is saved unless you save the quote.</p>
 <h2 id="reminders">Reminders <a class="anchor" href="#reminders" aria-label="Link to this section">#</a></h2>
 <p>Daily review reminders are notifications created on your device. No server is involved, and nothing about your quotes is sent anywhere.</p>
 <h2 id="usage-data">Usage Data <a class="anchor" href="#usage-data" aria-label="Link to this section">#</a></h2>
-<p>Mezmorize sends anonymous usage counts through <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>, a privacy-focused analytics service that processes this data on our behalf. This is <strong>on</strong> by default.</p>
+<p>Mezmorize sends anonymous usage counts through <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>, a privacy-focused analytics service that processes this data on our behalf. This is <strong>on</strong> by default, but nothing is sent unless the age check below allows it.</p>
 <p><strong>What is sent:</strong></p>
 <ul>
 <li>Quotes added, and whether they were typed, imported, or shared.</li>
@@ -51,6 +52,7 @@
 </ul>
 <p><strong>The identifier:</strong> a hashed, app-specific device identifier. It is hashed on your device and again on TelemetryDeck&rsquo;s servers, so neither TelemetryDeck nor the developer can recover the original identifier. It is not linked to you. In App Store privacy terms, Mezmorize collects Device ID and Product Interaction data, neither linked to you, used only for analytics and never for tracking.</p>
 <p><strong>What is never sent:</strong> quote text, authors, sources, web addresses, search text, or anything you type.</p>
+<p><strong>Age check:</strong> where age rules apply, Mezmorize asks Apple for your age range each time it opens, only to decide whether it may send usage counts. The age range is never stored or sent. Counts are sent only if no age rules apply or the age range is 13 or over. If the range is under 13, declined, or unavailable, nothing is sent. While counts are blocked, Share Anonymous Usage Data is disabled in Settings, and your own choice is kept.</p>
 <p><strong>To turn it off:</strong> open Settings, find Privacy, and turn off Share Anonymous Usage Data. On a Mac, choose Mezmorize &rarr; Settings&hellip; (&#8984;,). On iPhone and iPad, tap the <strong>&hellip;</strong> menu, then Settings. Mezmorize stops sending right away.</p>
 <h2 id="retention-and-deletion">Retention and deletion <a class="anchor" href="#retention-and-deletion" aria-label="Link to this section">#</a></h2>
 <p>TelemetryDeck stores anonymous usage data under its own retention terms, described in its <a href="https://telemetrydeck.com/privacy/">privacy policy</a>. Usage data is anonymous and cannot be tied to a person, so there is no personal record for the developer to look up or delete. You can stop collection at any time by turning off Share Anonymous Usage Data, and sending stops at once. If you have questions, email <a href="mailto:support@snelson.us">support@snelson.us</a>.</p>

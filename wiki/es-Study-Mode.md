@@ -3,7 +3,7 @@ El modo de estudio te ayuda a memorizar una cita línea a línea.
 ## Cuándo está disponible
 
 - Cuando la cita no toca: después de hacer el repaso de hoy.
-- Cuando Aplicar el método de memoria está desactivado.
+- Cuando **Aplicar el método de memoria** está desactivado.
 - Nunca en una cita archivada: desarchívala primero.
 
 ## Empezar

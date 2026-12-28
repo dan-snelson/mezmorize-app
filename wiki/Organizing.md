@@ -15,8 +15,10 @@
 ## Tags
 
 - Tags group quotes by theme, such as courage or leadership. A quote can have several tags.
-- To add a tag, type it in Add Tag in the New Quote form or while you edit a quote, then press Return or type a comma. Tags you already use appear as you type: tap one to add it. Tap a tag in the form to remove it.
-- Tags ignore case: Courage and courage are one tag. A tag can have up to 50 characters, and a quote up to 20 tags.
+- To add a tag, type it in Add Tag in the New Quote or Import Quote form or while you edit a quote, then press Return or type a comma. Tags you already use appear as you type: tap one to add it. Tap a tag in the form to remove it.
+- On devices with Apple Intelligence, Suggest Tags appears beside the Tags heading in the New Quote and Import Quote forms and while you edit a quote. It adds up to five tags that fit the quote: tags you already use first, then at most two new ones. Tap a tag to remove it. Nothing is saved until you choose Save or Done.
+- Suggest Tags works on your device: it does not send the quote or your tags anywhere. The button is hidden when Apple Intelligence is off, not ready, or does not support your language.
+- Tags ignore case: Courage and courage are one tag. A tag can have up to 50 characters, and a quote up to 20 tags. Tags that do not fit stay in Add Tag until you remove another tag.
 - The Tags tile shows how many tags you use. Open it to see every tag with its number of quotes, then pick a tag to see its quotes.
 - Quote lists show each quote’s tags under its author. Open the quote to tap one.
 - Tap a tag under a quote’s source to see the quotes with that tag.
